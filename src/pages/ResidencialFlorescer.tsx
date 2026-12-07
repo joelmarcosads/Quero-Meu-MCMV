@@ -270,7 +270,7 @@ const diferenciais = [
   "14 itens de lazer: piscina resort, gourmet e Playkids",
   "Condomínio fechado com portaria e circuito de TV 24h",
   "Financiamento Caixa com FGTS aceito na entrada",
-  "Matrícula de incorporação nº 1.892 — 4º CRI São Gonçalo",
+  "Sem taxa de corretagem ao comprador",
 ];
 
 const plantasData = [
@@ -569,7 +569,7 @@ export default function ResidencialFlorescer() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
                 <span className="inline-block text-xs font-bold uppercase tracking-widest text-accent mb-3">
-                  Lançamento RJ Engenharia • Vila Iara, São Gonçalo-RJ
+                  RJ Engenharia • Vila Iara, São Gonçalo-RJ • A partir de R$&nbsp;378.000
                 </span>
                 <h2 id="sobre-title" className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 leading-tight">
                   Sofisticação e Conforto no Coração de São Gonçalo
@@ -577,15 +577,14 @@ export default function ResidencialFlorescer() {
 
                 {/* Parágrafo semântico denso — GEO · LLMO · E-E-A-T */}
                 <p className="text-lg text-slate-600 mb-5 leading-relaxed" itemProp="description">
-                  O <strong>Residencial Florescer</strong> é um empreendimento da{' '}
-                  <strong>RJ Engenharia</strong> localizado na{' '}
-                  <strong itemProp="address">Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo-RJ</strong>,
-                  com matrícula de incorporação nº&nbsp;<strong>1.892</strong> registrada no{' '}
-                  <strong>4º Cartório de Registro de Imóveis de São Gonçalo</strong>.
+                  O <strong>Residencial Florescer</strong> é o novo lançamento da{' '}
+                  <strong>RJ Engenharia</strong> em <strong itemProp="address">Vila Iara, São Gonçalo-RJ</strong>.
                   Com financiamento pela <strong>Caixa Econômica Federal</strong>, oferece apartamentos de{' '}
                   <strong>2 e 3 quartos com suíte e varanda gourmet</strong> (≈ 62 a 75 m²) e{' '}
-                  <strong>coberturas exclusivas de até 165 m²</strong> com terraço privativo e 2 vagas.
-                  <strong className="text-primary"> A partir de R$&nbsp;378.000.</strong>
+                  <strong>coberturas exclusivas de até 165 m²</strong> com terraço privativo e 2 vagas de garagem.
+                  Lazer completo com piscina, espaço gourmet, academia e Playkids — condomínio fechado com
+                  portaria 24h e segurança CFTV.{' '}
+                  <strong className="text-primary">A partir de R$&nbsp;378.000.</strong>
                 </p>
 
                 <ul className="space-y-3 mb-8" aria-label="Diferenciais do Residencial Florescer">
@@ -623,7 +622,7 @@ export default function ResidencialFlorescer() {
                 <img
                   src="/area-gourmet-florescer.webp"
                   alt="Espaço gourmet do Residencial Florescer: bancada em mármore, iluminação contemporânea e churrasqueira integrada"
-                  width={1200} height={847}
+                  width={1400} height={787}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-contain"
@@ -700,8 +699,8 @@ export default function ResidencialFlorescer() {
               <figure className="relative rounded-2xl overflow-hidden shadow-lg bg-slate-100">
                 <img
                   src="/cozinha-florescer.webp"
-                  alt="Cozinha planejada do Residencial Florescer: armários escuros, bancada em mármore branco e iluminação embutida"
-                  width={1200} height={675}
+                  alt="Cozinha planejada do Residencial Florescer: armários em madeira, bancada em mármore escuro e eletrodomésticos embutidos"
+                  width={1400} height={787}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-contain"
@@ -714,7 +713,7 @@ export default function ResidencialFlorescer() {
                 <img
                   src="/piscina-florescer.webp"
                   alt="Piscina adulto e infantil com solarium e área de lazer estilo resort do Residencial Florescer, Vila Iara"
-                  width={792} height={741}
+                  width={1400} height={937}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-contain"
@@ -778,8 +777,8 @@ export default function ResidencialFlorescer() {
               <figure className="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-2xl border-2 border-white/10 bg-slate-900">
                 <img
                   src="/localizacao-florescer.webp"
-                  alt="Mapa da localização do Residencial Florescer: Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo — próximo ao Partage Shopping, Assaí, Av. Presidente Kennedy"
-                  width={1200} height={900}
+                  alt="Foto aérea da localização do Residencial Florescer: Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo — próximo ao Partage Shopping, Assaí, Av. Presidente Kennedy"
+                  width={1400} height={1062}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-contain"
@@ -988,6 +987,21 @@ export default function ResidencialFlorescer() {
             {/* Micro-copy de confiança — CRO */}
             <p className="text-xs text-slate-400 mt-5">
               🔒 Seus dados são usados apenas para contato sobre o imóvel. Sem spam.
+            </p>
+          </div>
+        </section>
+
+        {/* ══ DISCLAIMER LEGAL ════════════════════════════════════════════ */}
+        <section aria-label="Informações legais do empreendimento" className="bg-slate-900 py-6">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+            <p
+              className="text-center leading-relaxed"
+              style={{ fontSize: '8px', color: 'rgba(148,163,184,0.7)', lineHeight: '1.6' }}
+            >
+              O Residencial Florescer é um empreendimento da RJ Engenharia localizado na Rua Carlos Gianelli, 879,
+              Vila Iara, São Gonçalo-RJ, com matrícula de incorporação nº 1.892 registrada no 4º Cartório de Registro
+              de Imóveis de São Gonçalo. Imagens meramente ilustrativas. Informações sujeitas a alteração sem
+              aviso prévio. Consulte preço, condições e disponibilidade com o corretor credenciado.
             </p>
           </div>
         </section>
