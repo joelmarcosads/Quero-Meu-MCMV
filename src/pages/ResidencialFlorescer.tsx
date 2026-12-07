@@ -269,7 +269,7 @@ const diferenciais = [
   "Coberturas exclusivas de 109–165 m² com terraço e 2 vagas",
   "14 itens de lazer: piscina resort, gourmet e Playkids",
   "Condomínio fechado com portaria e circuito de TV 24h",
-  "Subsídio Caixa até R$ 55 mil — FGTS aceito na entrada",
+  "Financiamento Caixa com FGTS aceito na entrada",
   "Matrícula de incorporação nº 1.892 — 4º CRI São Gonçalo",
 ];
 
@@ -487,9 +487,14 @@ export default function ResidencialFlorescer() {
                       <strong className="text-white">Rua Carlos Gianelli, 879, Vila Iara</strong>, São Gonçalo-RJ.
                       Apartamentos de <strong className="text-white">2 e 3 quartos com suíte e varanda gourmet</strong>{' '}
                       (≈ 62–75 m²) e <strong className="text-white">coberturas até 165 m²</strong> com terraço privativo.
-                      Programa <strong className="text-white">Minha Casa Minha Vida</strong> com{' '}
-                      <strong className="text-white">subsídio Caixa de até R$&nbsp;55&nbsp;mil</strong> e FGTS aceito.
+                      Financiamento pela <strong className="text-white">Caixa Econômica Federal</strong> com FGTS aceito na entrada.
                     </p>
+                  </div>
+
+                  {/* Preço em destaque — LPO / CRO */}
+                  <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl px-5 py-3">
+                    <span className="text-slate-300 text-sm font-medium">A partir de</span>
+                    <span className="text-2xl sm:text-3xl font-black text-amber-300">R$&nbsp;378.000</span>
                   </div>
                 </div>
 
@@ -511,11 +516,11 @@ export default function ResidencialFlorescer() {
                     ))}
                   </div>
 
-                  {/* Urgência e qualificação — CRO · LPO */}
+                  {/* Destaques rápidos — CRO · LPO */}
                   <div className="grid grid-cols-3 gap-3">
                     {[
-                      { label: "Subsídio Caixa", value: "Até R$ 55 mil" },
-                      { label: "Renda Mínima", value: "R$ 2.500/mês" },
+                      { label: "Área Privativa", value: "62–75 m²" },
+                      { label: "Cobertura", value: "até 165 m²" },
                       { label: "FGTS", value: "Aceito" },
                     ].map((c, i) => (
                       <div key={i} className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-3 text-center">
@@ -524,17 +529,6 @@ export default function ResidencialFlorescer() {
                       </div>
                     ))}
                   </div>
-                </div>
-
-                {/* CTA âncora para formulário — CRO · LPO */}
-                <div className="flex flex-col sm:flex-row gap-3">
-                  <a
-                    href="#formulario"
-                    className="inline-flex items-center justify-center bg-accent hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-xl transition-all shadow-lg text-base"
-                    aria-label="Ir ao formulário de simulação do Residencial Florescer"
-                  >
-                    Simular Gratuitamente
-                  </a>
                 </div>
 
                 <p className="text-[10px] text-slate-300/70 italic border-t border-white/10 pt-3 mt-2">
@@ -588,10 +582,10 @@ export default function ResidencialFlorescer() {
                   <strong itemProp="address">Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo-RJ</strong>,
                   com matrícula de incorporação nº&nbsp;<strong>1.892</strong> registrada no{' '}
                   <strong>4º Cartório de Registro de Imóveis de São Gonçalo</strong>.
-                  Enquadrado no programa <strong>Minha Casa Minha Vida</strong> pela{' '}
-                  <strong>Caixa Econômica Federal</strong>, oferece apartamentos de{' '}
+                  Com financiamento pela <strong>Caixa Econômica Federal</strong>, oferece apartamentos de{' '}
                   <strong>2 e 3 quartos com suíte e varanda gourmet</strong> (≈ 62 a 75 m²) e{' '}
                   <strong>coberturas exclusivas de até 165 m²</strong> com terraço privativo e 2 vagas.
+                  <strong className="text-primary"> A partir de R$&nbsp;378.000.</strong>
                 </p>
 
                 <ul className="space-y-3 mb-8" aria-label="Diferenciais do Residencial Florescer">
@@ -625,14 +619,14 @@ export default function ResidencialFlorescer() {
               </div>
 
               {/* Foto Área Gourmet — DEO: caption detalhado */}
-              <figure className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <figure className="relative rounded-2xl overflow-hidden shadow-2xl bg-slate-100">
                 <img
                   src="/area-gourmet-florescer.webp"
                   alt="Espaço gourmet do Residencial Florescer: bancada em mármore, iluminação contemporânea e churrasqueira integrada"
                   width={1200} height={847}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                  className="w-full h-auto object-contain"
                   itemProp="image"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
@@ -703,27 +697,27 @@ export default function ResidencialFlorescer() {
 
             {/* Galeria com figcaption descritivos — DEO */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <figure className="relative rounded-2xl overflow-hidden shadow-lg">
+              <figure className="relative rounded-2xl overflow-hidden shadow-lg bg-slate-100">
                 <img
                   src="/cozinha-florescer.webp"
                   alt="Cozinha planejada do Residencial Florescer: armários escuros, bancada em mármore branco e iluminação embutida"
                   width={1200} height={675}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-64 object-cover"
+                  className="w-full h-auto object-contain"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
                   Cozinha Planejada — Residencial Florescer
                 </figcaption>
               </figure>
-              <figure className="relative rounded-2xl overflow-hidden shadow-lg">
+              <figure className="relative rounded-2xl overflow-hidden shadow-lg bg-slate-100">
                 <img
                   src="/piscina-florescer.webp"
                   alt="Piscina adulto e infantil com solarium e área de lazer estilo resort do Residencial Florescer, Vila Iara"
                   width={792} height={741}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-64 object-cover"
+                  className="w-full h-auto object-contain"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
                   Piscina Adulto e Infantil com Solarium
@@ -781,14 +775,14 @@ export default function ResidencialFlorescer() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
               {/* Mapa do book */}
-              <figure className="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-2xl border-2 border-white/10">
+              <figure className="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-2xl border-2 border-white/10 bg-slate-900">
                 <img
                   src="/localizacao-florescer.webp"
                   alt="Mapa da localização do Residencial Florescer: Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo — próximo ao Partage Shopping, Assaí, Av. Presidente Kennedy"
                   width={1200} height={900}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover"
+                  className="w-full h-auto object-contain"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
                   Rua Carlos Gianelli, 879, Vila Iara — São Gonçalo-RJ
@@ -976,28 +970,18 @@ export default function ResidencialFlorescer() {
               Garanta Seu Apartamento no Residencial Florescer
             </h2>
             <p className="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
-              Simule agora com Joel Marcos (CRECI&nbsp;39.583F) e descubra qual planta cabe no seu bolso usando
-              o subsídio Caixa e seu FGTS — sem taxa de corretagem ao comprador.
+              Preencha o formulário agora e Joel Marcos (CRECI&nbsp;39.583F) entra em contato para apresentar
+              as melhores condições de financiamento — sem taxa de corretagem ao comprador.
             </p>
 
-            {/* Duplo CTA — LPO: botão primário + secundário */}
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
+            {/* CTA único — redireciona para o formulário no topo */}
+            <div className="flex justify-center">
               <a
                 href="#formulario"
-                className="inline-flex items-center justify-center bg-accent hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-xl transition-all shadow-xl text-lg transform hover:-translate-y-1"
-                aria-label="Simular financiamento do Residencial Florescer gratuitamente"
+                className="inline-flex items-center justify-center bg-accent hover:bg-orange-600 text-white font-bold py-4 px-10 rounded-xl transition-all shadow-xl text-lg transform hover:-translate-y-1"
+                aria-label="Ir ao formulário e garantir seu apartamento no Residencial Florescer"
               >
-                Simular Gratuitamente
-              </a>
-              <a
-                href={`https://wa.me/5521965928399?text=${WA_MSG}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-xl transition-all shadow-xl text-lg transform hover:-translate-y-1"
-                aria-label="Enviar mensagem no WhatsApp para Joel Marcos sobre o Residencial Florescer"
-              >
-                <MessageCircle className="w-5 h-5 mr-2" aria-hidden="true" />
-                Falar no WhatsApp
+                Quero Garantir Minha Unidade
               </a>
             </div>
 
