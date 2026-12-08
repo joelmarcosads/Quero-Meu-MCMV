@@ -27,25 +27,30 @@ export default function McmvRules() {
             transition={{ duration: 0.6 }}
             className="text-center lg:text-left"
           >
+            {/* H2 — AEO: pergunta que o comprador digita (ou fala) */}
             <h2 className="text-3xl md:text-4xl font-extrabold mb-6 tracking-tight leading-tight">
-              Como funciona o Minha Casa Minha Vida com as <span className="text-accent text-transparent bg-clip-text bg-gradient-to-r from-orange-700 to-orange-600">novas regras de 2026?</span>
+              Quem pode comprar pelo Minha Casa Minha Vida em 2026?{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-orange-400">Sua família pode se qualificar</span>
             </h2>
-            
-            <p className="text-lg text-slate-300 mb-6 leading-relaxed text-justify lg:text-left">
-              O Minha Casa Minha Vida é um programa habitacional do Governo Federal que facilita a conquista do primeiro imóvel, com subsídios que podem chegar a até <strong className="text-white">R$ 55 mil</strong>* e taxas reduzidas.
+
+            {/* Dor → Solução — neuromarketing */}
+            <p className="text-lg text-slate-300 mb-6 leading-relaxed">
+              Milhares de famílias da Grande Niterói e Leste Fluminense ainda pagam aluguel sem saber que <strong className="text-white">já se qualificam</strong> para o Minha Casa Minha Vida. O programa federal libera subsídios de até <strong className="text-white">R$ 55 mil*</strong>, juros menores que o mercado e até 35 anos para pagar — com parcelas que costumam ser inferiores ao aluguel que você paga hoje.
             </p>
-            
+
+            {/* Prova social + urgência */}
             <div className="bg-slate-800/80 border border-slate-700/50 rounded-2xl p-6 mb-8 shadow-inner shadow-slate-900/50">
-              <p className="text-slate-200 leading-relaxed text-justify lg:text-left">
-                Com as <strong className="text-white">novas regras de 2026</strong>, mais famílias podem participar, graças à ampliação das faixas de renda! Sair do aluguel ficou mais fácil, dê o próximo passo e conquiste a sua casa própria.
+              <p className="text-slate-200 leading-relaxed">
+                Com as <strong className="text-white">regras ampliadas de 2026</strong>, famílias com renda de até R$ 13.000 mensais podem participar. Quanto antes você simular, mais tempo tem para aproveitar os lotes disponíveis nos lançamentos de São Gonçalo, Niterói e Maricá — <strong className="text-orange-300">as unidades se esgotam antes da entrega das chaves.</strong>
               </p>
             </div>
 
-            <a 
+            <a
               href="/#simulacao"
               className="inline-flex items-center justify-center bg-transparent border-2 border-accent text-accent hover:bg-accent hover:text-white font-bold py-3 px-8 rounded-xl transition-colors mx-auto lg:mx-0 w-full lg:w-auto"
+              aria-label="Descobrir minha vantagem no Minha Casa Minha Vida"
             >
-              Descubra sua Vantagem
+              Descobrir minha vantagem →
             </a>
           </motion.div>
 

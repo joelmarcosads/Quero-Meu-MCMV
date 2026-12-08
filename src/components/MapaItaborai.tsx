@@ -1,12 +1,12 @@
 /**
- * Mapa de localização — Itaboraí-RJ
- * Coordenadas: Rua H, nº 492, Retiro São Joaquim, Itaboraí-RJ (-22.7444, -42.8597)
+ * Mapa de área de atendimento — Grande Niterói e Leste Fluminense
+ * Centro aproximado da região atendida (-22.8268, -43.0537)
  */
 export default function MapaItaborai() {
   return (
     <section
-      aria-label="Localização do corretor Joel Marcos em Itaboraí-RJ"
-      style={{ width: '100%', background: '#f1f5f9', padding: '2.5rem 1rem' }}
+      aria-label="Área de atendimento do corretor Joel Marcos — São Gonçalo, Niterói, Maricá e Itaboraí"
+      style={{ width: '100%', background: '#f1f5f9', padding: '3rem 1rem' }}
     >
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
         <h2
@@ -18,17 +18,28 @@ export default function MapaItaborai() {
             marginBottom: '0.5rem',
           }}
         >
-          Onde nos encontrar
+          Área de atendimento
         </h2>
         <p
           style={{
             textAlign: 'center',
             color: '#475569',
-            marginBottom: '1.25rem',
+            marginBottom: '0.5rem',
             fontSize: '0.95rem',
           }}
         >
-          Rua H, nº 492 — Retiro São Joaquim, Itaboraí-RJ · CEP 24813-066
+          Joel Marcos atende presencialmente e pelo WhatsApp em toda a Grande Niterói e Leste Fluminense
+        </p>
+        <p
+          style={{
+            textAlign: 'center',
+            color: '#0056b3',
+            fontWeight: 600,
+            marginBottom: '1.5rem',
+            fontSize: '0.9rem',
+          }}
+        >
+          📍 São Gonçalo · Niterói · Maricá · Itaboraí e região
         </p>
         <div
           style={{
@@ -37,11 +48,12 @@ export default function MapaItaborai() {
             boxShadow: '0 2px 12px rgba(0,0,0,0.12)',
           }}
         >
+          {/* Mapa centralizado na Grande Niterói — zoom 11 abrange as 4 cidades */}
           <iframe
-            title="Localização Joel Marcos MCMV Itaboraí"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3686.2!2d-42.8597!3d-22.7444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQ0JzM5LjgiUyA0MsKwNTEnMzQuOSJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+            title="Área de atendimento Joel Marcos — Minha Casa Minha Vida São Gonçalo, Niterói, Maricá e Itaboraí"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d94040!2d-43.0537!3d-22.8268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1700000000001"
             width="100%"
-            height="340"
+            height="380"
             style={{ border: 0, display: 'block' }}
             allowFullScreen
             loading="lazy"

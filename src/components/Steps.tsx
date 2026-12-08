@@ -4,23 +4,23 @@ import { MessageCircle, FileText, ClipboardCheck, Key } from 'lucide-react';
 const STEPS = [
   {
     icon: <MessageCircle className="w-8 h-8 text-primary" />,
-    title: "Fale pelo WhatsApp",
-    desc: "Encontre o apartamento dos seus sonhos e conte com meu suporte durante todo o processo. Eu, Joel Marcos, acompanho você pessoalmente desde o envio dos documentos, até a análise dos bancos."
+    title: "1. Simulação gratuita",
+    desc: "Você preenche o formulário ou chama no WhatsApp. Joel Marcos analisa sua renda, FGTS e perfil e já mostra em quanto tempo você pode sair do aluguel — sem custo e sem compromisso."
   },
   {
     icon: <FileText className="w-8 h-8 text-primary" />,
-    title: "Defina os detalhes",
-    desc: "Aproveite todos os benefícios: use seu FGTS, confira seu subsídio, faça composição de renda e garanta as melhores condições para fechar negócio."
+    title: "2. Escolha o apartamento",
+    desc: "Com base no seu perfil, Joel apresenta os lançamentos disponíveis em São Gonçalo, Niterói, Maricá ou Itaboraí que melhor combinam com seu orçamento e localização ideal."
   },
   {
     icon: <ClipboardCheck className="w-8 h-8 text-primary" />,
-    title: "Aguarde a avaliação",
-    desc: "Seu cadastro será analisado pelo banco para confirmar se você atende aos requisitos do programa. Com a aprovação, é só seguir para a assinatura do contrato!"
+    title: "3. Aprovação no banco",
+    desc: "Joel cuida da documentação e acompanha a análise de crédito na Caixa Econômica Federal. A maioria dos clientes tem resposta preliminar em até 48 horas úteis após a entrega completa dos documentos."
   },
   {
     icon: <Key className="w-8 h-8 text-primary" />,
-    title: "Conquista do apê",
-    desc: "Com o contrato assinado com o banco e com a Construtora, é só aguardar a entrega das chaves e curtir o seu novo lar!"
+    title: "4. Assinatura e chaves",
+    desc: "Contrato assinado com o banco e a construtora — é só aguardar a entrega. Joel continua do seu lado até as chaves estarem na sua mão e você entrar pela primeira vez no seu lar."
   }
 ];
 
@@ -30,11 +30,12 @@ export default function Steps() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center max-w-3xl mx-auto mb-16">
+          {/* H2 — AEO: pergunta de jornada do comprador */}
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">
-            Como se inscrever no Minha Casa Minha Vida com as melhores condições
+            Como comprar seu apartamento pelo Minha Casa Minha Vida — do zero às chaves
           </h2>
-          <p className="text-lg text-slate-600 text-justify md:text-center">
-            Eu cuido de tudo para você. Veja como o processo é simples e transparente.
+          <p className="text-lg text-slate-600 text-center">
+            4 passos simples. Joel Marcos cuida de toda a burocracia para que você só precise dizer "sim".
           </p>
         </div>
 

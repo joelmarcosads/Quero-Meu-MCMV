@@ -13,23 +13,75 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Minha Casa Minha Vida em Itaboraí e Região | Quero Meu MCMV</title>
-        <meta name="description" content="Descubra quanto falta para sair do aluguel: apartamentos Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói, com subsídio de até R$ 55 mil." />
+        {/* ── SEO On-Page · AEO · GEO · LLMO ── */}
+        <title>Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ | Quero Meu MCMV</title>
+        <meta name="description" content="Pare de pagar aluguel. Conquiste seu apartamento pelo Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ com subsídio de até R$ 55 mil. Simulação gratuita com corretor CRECI." />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <link rel="canonical" href="https://queromeumcmv.com.br/" />
-<meta property="og:site_name" content="Quero Meu MCMV" />
+
+        {/* ── Open Graph / Social SEO ── */}
+        <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Minha Casa Minha Vida em Itaboraí e Região | Quero Meu MCMV" />
-        <meta property="og:description" content="Descubra quanto falta para sair do aluguel: apartamentos Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói, com subsídio de até R$ 55 mil." />
+        <meta property="og:title" content="Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ | Quero Meu MCMV" />
+        <meta property="og:description" content="Pare de pagar aluguel. Conquiste seu apartamento pelo Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ com subsídio de até R$ 55 mil. Simulação gratuita com corretor CRECI." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://queromeumcmv.com.br/" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
-        <meta property="og:image:alt" content="Quero Meu MCMV - Apartamentos e Lançamentos Minha Casa Minha Vida em Itaboraí" />
+        <meta property="og:image:alt" content="Apartamentos Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ — Quero Meu MCMV" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+
+        {/* ── Twitter Card ── */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Minha Casa Minha Vida em Itaboraí e Região | Quero Meu MCMV" />
-        <meta name="twitter:description" content="Descubra quanto falta para sair do aluguel: apartamentos Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói, com subsídio de até R$ 55 mil." />
+        <meta name="twitter:title" content="Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ | Quero Meu MCMV" />
+        <meta name="twitter:description" content="Pare de pagar aluguel. Conquiste seu apartamento pelo Minha Casa Minha Vida com subsídio de até R$ 55 mil. Simulação gratuita." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+
+        {/* ── GEO / SEO Local ── */}
         <meta name="geo.region" content="BR-RJ" />
-        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.placename" content="São Gonçalo, Niterói, Maricá, Rio de Janeiro" />
+        <meta name="geo.position" content="-22.8268;-43.0537" />
+        <meta name="ICBM" content="-22.8268, -43.0537" />
+
+        {/* ── Schema.org WebSite + RealEstateAgent — LLMO / AIO ── */}
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "https://queromeumcmv.com.br/#website",
+              "url": "https://queromeumcmv.com.br/",
+              "name": "Quero Meu MCMV",
+              "description": "Especialista em Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ",
+              "publisher": { "@id": "https://queromeumcmv.com.br/#agent" },
+              "inLanguage": "pt-BR",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": { "@type": "EntryPoint", "urlTemplate": "https://queromeumcmv.com.br/?q={search_term_string}" },
+                "query-input": "required name=search_term_string"
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#agent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br/",
+              "telephone": "+5521965928399",
+              "hasCredential": "CRECI 39.583F",
+              "knowsAbout": ["Minha Casa Minha Vida","Financiamento Caixa","FGTS","Subsídio habitacional","Apartamentos São Gonçalo","Apartamentos Niterói","Apartamentos Maricá"],
+              "areaServed": [
+                { "@type": "City", "name": "São Gonçalo", "addressRegion": "RJ" },
+                { "@type": "City", "name": "Niterói", "addressRegion": "RJ" },
+                { "@type": "City", "name": "Maricá", "addressRegion": "RJ" },
+                { "@type": "City", "name": "Itaboraí", "addressRegion": "RJ" }
+              ],
+              "sameAs": ["https://www.instagram.com/queromeumcmv/"]
+            }
+          ]
+        })}</script>
+
+        {/* ── LCP Preload ── */}
         <link rel="preload" as="image" href="/imperio-do-ouro-mrv-mobile.webp" media="(max-width: 600px)" fetchPriority="high" />
         <link rel="preload" as="image" href="/imperio-do-ouro-mrv-desktop.webp" media="(min-width: 601px)" fetchPriority="high" />
       </Helmet>

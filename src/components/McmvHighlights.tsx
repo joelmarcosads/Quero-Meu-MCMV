@@ -4,18 +4,18 @@ import { Users, Home, TrendingDown } from 'lucide-react';
 const HIGHLIGHTS = [
   {
     icon: <Users className="w-10 h-10 text-white" />,
-    title: "Mais famílias",
-    desc: "Renda até R$ 13 mil"
+    title: "Mais famílias elegíveis",
+    desc: "Renda familiar de até R$ 13.000 — autônomos, CLT e informais incluídos"
   },
   {
     icon: <Home className="w-10 h-10 text-white" />,
-    title: "Mais opções",
-    desc: "Imóveis até R$ 600 mil"
+    title: "Imóveis de maior valor",
+    desc: "Apartamentos até R$ 600 mil financiáveis pelo programa"
   },
   {
     icon: <TrendingDown className="w-10 h-10 text-white" />,
-    title: "Mais economia",
-    desc: "Juros a partir de 4% ao ano"
+    title: "Os menores juros do Brasil",
+    desc: "Taxa a partir de 4% ao ano — bem abaixo do mercado convencional"
   }
 ];
 
@@ -31,10 +31,10 @@ export default function McmvHighlights() {
         
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-4 tracking-tight">
-            O Minha Casa Minha Vida está ainda melhor em <span className="text-orange-300 underline decoration-4 underline-offset-4">2026!</span>
+            Por que o <span className="text-orange-300 underline decoration-4 underline-offset-4">Minha Casa Minha Vida</span> é a melhor decisão financeira que sua família pode tomar em 2026
           </h2>
-          <p className="text-lg text-blue-100 text-justify md:text-center">
-            Além da ampliação das faixas, as novas regras trazem outros benefícios incríveis para você.
+          <p className="text-lg text-blue-100 text-center">
+            As regras ampliadas colocam o apartamento próprio ao alcance de quem parecia longe. Veja o que mudou — e como isso beneficia você.
           </p>
         </div>
 
@@ -59,11 +59,11 @@ export default function McmvHighlights() {
           ))}
         </div>
 
+        {/* Prova social — Social SEO · neuromarketing */}
         <div className="max-w-4xl mx-auto text-center bg-slate-900/40 rounded-2xl p-8 border border-slate-700/50">
-          <p className="text-xl md:text-2xl font-medium leading-relaxed text-justify md:text-center">
-            Isso aumenta as oportunidades para conquistar a casa própria. 
-            <strong className="text-orange-300 font-bold"> Mais de 2 milhões de famílias </strong> 
-            já mudaram de vida com o Minha Casa Minha Vida, agora é sua vez!
+          <p className="text-xl md:text-2xl font-medium leading-relaxed text-center">
+            <strong className="text-orange-300 font-bold">Mais de 2 milhões de famílias brasileiras</strong> já saíram do aluguel com o Minha Casa Minha Vida.{' '}
+            Enquanto você pensa, o vizinho está assinando o contrato. <strong className="text-white">Simule agora e descubra o quanto pode economizar.</strong>
           </p>
         </div>
 
