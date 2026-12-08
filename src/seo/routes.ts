@@ -132,9 +132,9 @@ export const BASE_ORGANIZATION_DATA = {
 export const ROUTES: SeoRoute[] = [
   {
     path: '/',
-    title: 'Minha Casa Minha Vida em Itaboraí e Região | Quero Meu MCMV',
-    description: 'Descubra quanto falta para sair do aluguel: apartamentos Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói, com subsídio de até R$ 55 mil.',
-    h1: 'Saia do aluguel! Seu apartamento Minha Casa Minha Vida em Itaboraí',
+    title: 'Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ | Quero Meu MCMV',
+    description: 'Chega de pagar aluguel. Conquiste seu apartamento pelo Minha Casa Minha Vida com subsídio de até R$ 55 mil. Simulação gratuita com corretor CRECI em São Gonçalo, Niterói e Maricá-RJ.',
+    h1: 'Chega de pagar aluguel. Seu apartamento próprio pode custar menos do que você imagina',
     schemaType: 'WebSite',
     priority: '1.0',
     changefreq: 'weekly',
