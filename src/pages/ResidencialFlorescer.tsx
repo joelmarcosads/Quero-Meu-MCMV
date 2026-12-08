@@ -778,7 +778,7 @@ export default function ResidencialFlorescer() {
                 <img
                   src="/localizacao-florescer.webp"
                   alt="Foto aérea da localização do Residencial Florescer: Rua Carlos Gianelli, 879, Vila Iara, São Gonçalo — próximo ao Partage Shopping, Assaí, Av. Presidente Kennedy"
-                  width={1400} height={1062}
+                  width={954} height={749}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-contain"
