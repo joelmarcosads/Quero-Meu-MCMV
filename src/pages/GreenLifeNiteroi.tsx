@@ -159,6 +159,13 @@ export default function GreenLifeNiteroi() {
         hasCredential: 'CRECI 39.583F',
       },
       {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://queromeumcmv.com.br/' },
+          { '@type': 'ListItem', position: 2, name: 'Green Life Niterói', item: 'https://queromeumcmv.com.br/green-life-niteroi' },
+        ],
+      },
+      {
         '@type': 'FAQPage',
         mainEntity: FAQ_GL.map(faq => ({
           '@type': 'Question',
@@ -513,7 +520,7 @@ export default function GreenLifeNiteroi() {
             </div>
           </div>
           <p className="text-xs text-gray-400 text-center mt-3">
-            Previsões informadas pelo corretor em 26/11/2026. Datas sujeitas a alterações conforme o cronograma de obra.
+            Previsões informadas pelo corretor em 26/11/2027. Datas sujeitas a alterações conforme o cronograma de obra.
           </p>
         </div>
       </section>

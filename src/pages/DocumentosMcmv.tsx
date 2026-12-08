@@ -10,20 +10,57 @@ export default function DocumentosMcmv() {
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Documentos para o Minha Casa Minha Vida: Lista 2026 (Caixa)</title>
+        <title>Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta name="description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
         <link rel="canonical" href="https://queromeumcmv.com.br/documentos-minha-casa-minha-vida" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Documentos para o Minha Casa Minha Vida: Lista 2026 (Caixa)" />
+        <meta property="og:title" content="Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)" />
         <meta property="og:description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
         <meta property="og:url" content="https://queromeumcmv.com.br/documentos-minha-casa-minha-vida" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Documentos para o Minha Casa Minha Vida: Lista 2026 (Caixa)" />
+        <meta name="twitter:title" content="Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)" />
         <meta name="twitter:description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Documentos MCMV","item":"https://queromeumcmv.com.br/documentos-minha-casa-minha-vida"}]
+            }
+          ]
+        })}</script>
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [{"@type":"Question","name":"Quais documentos são exigidos no Minha Casa Minha Vida?","acceptedAnswer":{"@type":"Answer","text":"RG e CPF, comprovante de estado civil, comprovante de residência atualizado, comprovantes de renda dos últimos meses (holerite, extrato bancário ou declaração de IR) e extrato do FGTS."}}, {"@type":"Question","name":"Autônomo pode fazer Minha Casa Minha Vida?","acceptedAnswer":{"@type":"Answer","text":"Sim. Autônomos devem apresentar declaração de IR, extratos bancários dos últimos 3 meses e declaração comprobatória de percepção de rendimentos (DECORE) emitida por contador."}}, {"@type":"Question","name":"Preciso de FGTS para o Minha Casa Minha Vida?","acceptedAnswer":{"@type":"Answer","text":"O FGTS não é obrigatório, mas pode ser usado para reduzir o valor financiado ou as parcelas mensais, o que é fortemente recomendado."}}]
+        })}</script>
       </Helmet>
       
       <Header />
@@ -31,10 +68,10 @@ export default function DocumentosMcmv() {
       <main className="flex-grow bg-slate-50 py-12">
         <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">
-            Documentos para o Minha Casa Minha Vida: a lista completa de 2026
+            Documentos para o Minha Casa Minha Vida: a lista completa de 2027
           </h1>
           
-          <ArticleMeta date="25 de Novembro de 2026" />
+          <ArticleMeta date="25 de Novembro de 2027" />
 
           <aside className="not-prose my-6 rounded-xl border-l-4 border-primary bg-blue-50 p-5 answer-box" aria-label="Resposta rápida">
             <p className="text-sm font-bold uppercase tracking-wide text-primary mb-1">Resposta rápida</p>

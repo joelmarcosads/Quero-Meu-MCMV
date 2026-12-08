@@ -129,7 +129,7 @@ const faqs = [
   },
   {
     pergunta: 'Qual a previsão de entrega?',
-    resposta: 'A previsão de entrega do Mirante Boa Vista é setembro de 2028. Memorial de Incorporação R-55 — Mat. 55.316 — 3° RI-RJ, datado de 24 de junho de 2026.',
+    resposta: 'A previsão de entrega do Mirante Boa Vista é setembro de 2028. Memorial de Incorporação R-55 — Mat. 55.316 — 3° RI-RJ, datado de 24 de junho de 2027.',
   },
   {
     pergunta: 'Quantas unidades e quais são os tipos de apartamento?',

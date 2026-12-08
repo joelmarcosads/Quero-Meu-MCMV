@@ -613,7 +613,7 @@ export default function OrlaGuanabaraNiteroi() {
                   <Link to="/sobre" className="text-[#0F6E78] underline">Conheça o corretor</Link>
                 </div>
                 <p className="text-xs text-slate-500">
-                  Informações extraídas do book oficial da Emccamp (material provisório, outubro de 2026), conferidas em{' '}
+                  Informações extraídas do book oficial da Emccamp (material provisório, outubro de 2027), conferidas em{' '}
                   {GUANABARA_DATA_CONFERENCIA}. Preço inicial informado pelo corretor.
                 </p>
               </div>

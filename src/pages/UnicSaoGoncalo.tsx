@@ -64,7 +64,7 @@ const SCHEMA = {
       ],
       numberOfBathroomsTotal: 1,
       petsAllowed: true,
-      yearBuilt: 2026,
+      yearBuilt: 2027,
       broker: {
         '@id': 'https://queromeumcmv.com.br/#organization',
       },

@@ -36,6 +36,8 @@ export default function CaptacaoDeImoveis() {
     <div className="captacao-page bg-[#FAF7F2] text-[#2A1D15] antialiased selection:bg-[#E0D3C4] min-h-screen">
       <Helmet>
         <title>Avaliação Gratuita do Seu Imóvel em Itaboraí e Região</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta name="description" content="Quer vender seu imóvel em Itaboraí, São Gonçalo, Niterói ou Maricá? Receba avaliação gratuita com corretor CRECI 39.583F." />
         <link rel="canonical" href="https://queromeumcmv.com.br/captacaodeimoveis" />
 
@@ -45,6 +47,8 @@ export default function CaptacaoDeImoveis() {
         <meta property="og:title" content="Avaliação Gratuita do Seu Imóvel em Itaboraí e Região" />
         <meta property="og:description" content="Quer vender seu imóvel em Itaboraí, São Gonçalo, Niterói ou Maricá? Receba avaliação gratuita com corretor CRECI 39.583F." />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta property="og:locale" content="pt_BR" />
 
         {/* Twitter Card */}
@@ -58,6 +62,35 @@ export default function CaptacaoDeImoveis() {
         <meta name="geo.placename" content="Itaboraí" />
         <meta name="geo.position" content="-22.7444;-42.8597" />
         <meta name="ICBM" content="-22.7444, -42.8597" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Captação de Imóveis","item":"https://queromeumcmv.com.br/captacao-de-imoveis"}]
+            }
+          ]
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [{"@type":"Question","name":"Como funciona a captação de imóveis pelo Joel?","acceptedAnswer":{"@type":"Answer","text":"O corretor realiza a avaliação do imóvel, prepara a documentação, divulga nos principais portais (Zap, OLX, Viva Real) e cuida de todo o processo de venda até a assinatura do contrato."}}, {"@type":"Question","name":"Quanto custa contratar um corretor para vender meu imóvel?","acceptedAnswer":{"@type":"Answer","text":"A comissão do corretor é paga pelo vendedor e corresponde a 6% do valor de venda para imóveis residenciais, conforme tabela do CRECI-RJ."}}, {"@type":"Question","name":"Preciso de CRECI para vender meu próprio imóvel?","acceptedAnswer":{"@type":"Answer","text":"Não. O proprietário pode vender diretamente, mas contratar um corretor credenciado garante segurança jurídica, maior divulgação e melhores chances de fechar o negócio."}}]
+        })}</script>
       </Helmet>
 
       {/* CABEÇALHO OFICIAL */}

@@ -259,7 +259,7 @@ export default function ReservaDosPassaros2() {
                     "Casas de 2 quartos 100% independentes (não geminadas)",
                     "Terrenos amplos a partir de 150m² com espaço para sua própria área gourmet",
                     "Controle de acesso e portaria 24 horas para total proteção",
-                    "Condições exclusivas pelo novo programa Minha Casa Minha Vida 2026"
+                    "Condições exclusivas pelo novo programa Minha Casa Minha Vida 2027"
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start">
                       <CheckCircle2 className="w-6 h-6 text-success mr-3 shrink-0 mt-0.5" />

@@ -10,20 +10,57 @@ export default function FgtsMcmv() {
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Como Usar o FGTS no Minha Casa Minha Vida em 2026</title>
-        <meta name="description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2026, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
+        <title>Como Usar o FGTS no Minha Casa Minha Vida em 2027</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <meta name="description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2027, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
         <link rel="canonical" href="https://queromeumcmv.com.br/fgts-minha-casa-minha-vida" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Como Usar o FGTS no Minha Casa Minha Vida em 2026" />
-        <meta property="og:description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2026, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
+        <meta property="og:title" content="Como Usar o FGTS no Minha Casa Minha Vida em 2027" />
+        <meta property="og:description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2027, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
         <meta property="og:url" content="https://queromeumcmv.com.br/fgts-minha-casa-minha-vida" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Como Usar o FGTS no Minha Casa Minha Vida em 2026" />
-        <meta name="twitter:description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2026, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
+        <meta name="twitter:title" content="Como Usar o FGTS no Minha Casa Minha Vida em 2027" />
+        <meta name="twitter:description" content="O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2027, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"FGTS MCMV","item":"https://queromeumcmv.com.br/fgts-minha-casa-minha-vida"}]
+            }
+          ]
+        })}</script>
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [{"@type":"Question","name":"Posso usar o FGTS para comprar um apartamento pelo Minha Casa Minha Vida?","acceptedAnswer":{"@type":"Answer","text":"Sim. O FGTS pode ser usado como entrada, para amortizar o saldo devedor ou reduzir as parcelas mensais do financiamento habitacional."}}, {"@type":"Question","name":"Quanto tempo de carteira assinada preciso para usar o FGTS?","acceptedAnswer":{"@type":"Answer","text":"É necessário ter pelo menos 3 anos de trabalho com carteira assinada (podendo ser somados períodos em diferentes empresas) para usar o FGTS na compra do imóvel."}}, {"@type":"Question","name":"Qual o limite de saque do FGTS para imóvel?","acceptedAnswer":{"@type":"Answer","text":"Não há limite fixo: você pode usar todo o saldo disponível na sua conta do FGTS, desde que o imóvel se enquadre nas regras do SFH e do Minha Casa Minha Vida."}}]
+        })}</script>
       </Helmet>
       
       <Header />
@@ -31,10 +68,10 @@ export default function FgtsMcmv() {
       <main className="flex-grow bg-slate-50 py-12">
         <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">
-            Como usar o FGTS no Minha Casa Minha Vida em 2026
+            Como usar o FGTS no Minha Casa Minha Vida em 2027
           </h1>
           
-          <ArticleMeta date="25 de Novembro de 2026" />
+          <ArticleMeta date="25 de Novembro de 2027" />
 
           <aside className="not-prose my-6 rounded-xl border-l-4 border-primary bg-blue-50 p-5 answer-box" aria-label="Resposta rápida">
             <p className="text-sm font-bold uppercase tracking-wide text-primary mb-1">Resposta rápida</p>

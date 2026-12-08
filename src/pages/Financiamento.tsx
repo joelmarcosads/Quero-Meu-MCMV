@@ -11,20 +11,57 @@ export default function Financiamento() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2026</title>
+        <title>Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2027</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta name="description" content="Juros, prazo, entrada e FGTS explicados por um corretor da região. Descubra quanto você pode financiar antes de escolher o seu apartamento." />
         <link rel="canonical" href="https://queromeumcmv.com.br/financiamento-minha-casa-minha-vida" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2026" />
+        <meta property="og:title" content="Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2027" />
         <meta property="og:description" content="Juros, prazo, entrada e FGTS explicados por um corretor da região. Descubra quanto você pode financiar antes de escolher o seu apartamento." />
         <meta property="og:url" content="https://queromeumcmv.com.br/financiamento-minha-casa-minha-vida" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2026" />
+        <meta name="twitter:title" content="Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2027" />
         <meta name="twitter:description" content="Juros, prazo, entrada e FGTS explicados por um corretor da região. Descubra quanto você pode financiar antes de escolher o seu apartamento." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Financiamento MCMV","item":"https://queromeumcmv.com.br/financiamento-minha-casa-minha-vida"}]
+            }
+          ]
+        })}</script>
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [{"@type":"Question","name":"Como funciona o financiamento do Minha Casa Minha Vida?","acceptedAnswer":{"@type":"Answer","text":"O financiamento é feito pela Caixa Econômica Federal com taxas de juros subsidiadas (a partir de 4% a.a. para o Grupo 1). O prazo pode chegar a 420 meses (35 anos)."}}, {"@type":"Question","name":"Qual a taxa de juros do Minha Casa Minha Vida em 2027?","acceptedAnswer":{"@type":"Answer","text":"As taxas variam de 4% a 8,16% ao ano dependendo da faixa de renda e da região. Grupos com menor renda têm acesso às menores taxas."}}, {"@type":"Question","name":"O que é alienação fiduciária no MCMV?","acceptedAnswer":{"@type":"Answer","text":"É a garantia do financiamento: o imóvel fica registrado em nome da Caixa até a quitação total do contrato. Após pagar todas as parcelas, a propriedade é transferida definitivamente para o comprador."}}]
+        })}</script>
       </Helmet>
       
       <Header />
@@ -35,7 +72,7 @@ export default function Financiamento() {
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80')] bg-cover bg-center opacity-10"></div>
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
             <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary-light font-medium text-sm mb-4 border border-primary/30">
-              Guia Completo e Atualizado 2026
+              Guia Completo e Atualizado 2027
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight leading-tight">
               Como funciona o Financiamento <span className="text-primary-light">Minha Casa Minha Vida</span>
@@ -65,7 +102,7 @@ export default function Financiamento() {
               <div className="lg:col-span-8">
                 <article className="prose prose-slate max-w-none prose-headings:font-bold prose-h2:text-2xl prose-h2:text-slate-900 prose-p:text-slate-700 prose-a:text-primary hover:prose-a:text-primary-dark">
                   
-                  <ArticleMeta date="17 de Setembro de 2026" />
+                  <ArticleMeta date="17 de Setembro de 2027" />
 
                   <p className="lead text-lg font-medium text-slate-800">
                     O programa Minha Casa Minha Vida (MCMV) retornou com novas regras, limites ampliados e taxas de juros reduzidas para facilitar o acesso da população brasileira à casa própria. Se você quer morar em <Link to="/minha-casa-minha-vida-itaborai">Itaboraí</Link>, <Link to="/minha-casa-minha-vida-sao-goncalo">São Gonçalo</Link>, Niterói ou Maricá, este guia explicará o passo a passo para a sua aprovação.

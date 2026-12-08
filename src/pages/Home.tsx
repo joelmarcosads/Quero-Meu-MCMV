@@ -77,6 +77,37 @@ export default function Home() {
                 { "@type": "City", "name": "Itaboraí", "addressRegion": "RJ" }
               ],
               "sameAs": ["https://www.instagram.com/queromeumcmv/"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Quanto preciso ganhar para fazer o Minha Casa Minha Vida?",
+                  "acceptedAnswer": {"@type":"Answer","text":"Para o Grupo 1 (maior subsídio), a renda familiar bruta deve ser de até R$ 2.640. Para o Grupo 2, de R$ 2.640,01 a R$ 4.400. Para o Grupo 3, de R$ 4.400,01 a R$ 8.000."}
+                },
+                {
+                  "@type": "Question",
+                  "name": "Posso usar o FGTS no Minha Casa Minha Vida?",
+                  "acceptedAnswer": {"@type":"Answer","text":"Sim. O FGTS pode ser usado para amortizar o valor do imóvel, compor entrada ou reduzir as parcelas do financiamento habitacional pelo programa Minha Casa Minha Vida."}
+                },
+                {
+                  "@type": "Question",
+                  "name": "Qual o subsídio máximo do Minha Casa Minha Vida em 2027?",
+                  "acceptedAnswer": {"@type":"Answer","text":"O subsídio pode chegar a até R$ 55.000 dependendo da faixa de renda, da cidade e do valor do imóvel. Famílias do Grupo 1 têm acesso ao maior benefício."}
+                },
+                {
+                  "@type": "Question",
+                  "name": "Quais documentos são necessários para o Minha Casa Minha Vida?",
+                  "acceptedAnswer": {"@type":"Answer","text":"Os documentos básicos são: RG e CPF, comprovante de estado civil, comprovante de residência atualizado, comprovante de renda (holerite, extrato bancário ou declaração de IR) e extrato do FGTS."}
+                }
+              ]
             }
           ]
         })}</script>

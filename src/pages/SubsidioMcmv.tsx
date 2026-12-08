@@ -10,20 +10,57 @@ export default function SubsidioMcmv() {
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Subsídio MCMV 2026 em Itaboraí e Região: Quanto Você Recebe</title>
-        <meta name="description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2026 e quanto ele pode reduzir a sua entrada." />
+        <title>Subsídio MCMV 2027 em Itaboraí e Região: Quanto Você Recebe</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <meta name="description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2027 e quanto ele pode reduzir a sua entrada." />
         <link rel="canonical" href="https://queromeumcmv.com.br/subsidio-minha-casa-minha-vida" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Subsídio MCMV 2026 em Itaboraí e Região: Quanto Você Recebe" />
-        <meta property="og:description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2026 e quanto ele pode reduzir a sua entrada." />
+        <meta property="og:title" content="Subsídio MCMV 2027 em Itaboraí e Região: Quanto Você Recebe" />
+        <meta property="og:description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2027 e quanto ele pode reduzir a sua entrada." />
         <meta property="og:url" content="https://queromeumcmv.com.br/subsidio-minha-casa-minha-vida" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Subsídio MCMV 2026 em Itaboraí e Região: Quanto Você Recebe" />
-        <meta name="twitter:description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2026 e quanto ele pode reduzir a sua entrada." />
+        <meta name="twitter:title" content="Subsídio MCMV 2027 em Itaboraí e Região: Quanto Você Recebe" />
+        <meta name="twitter:description" content="Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2027 e quanto ele pode reduzir a sua entrada." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Subsídio MCMV","item":"https://queromeumcmv.com.br/subsidio-minha-casa-minha-vida"}]
+            }
+          ]
+        })}</script>
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [{"@type":"Question","name":"Qual o subsídio máximo do Minha Casa Minha Vida em 2027?","acceptedAnswer":{"@type":"Answer","text":"O subsídio pode chegar a até R$ 55.000 para famílias do Grupo 1 (renda até R$ 2.640), dependendo da cidade, do valor do imóvel e da disponibilidade de recursos."}}, {"@type":"Question","name":"O subsídio precisa ser devolvido?","acceptedAnswer":{"@type":"Answer","text":"Não. O subsídio do Minha Casa Minha Vida é uma doação do governo federal e não precisa ser devolvido desde que o beneficiário cumpra as regras do programa."}}, {"@type":"Question","name":"Como saber qual subsídio tenho direito?","acceptedAnswer":{"@type":"Answer","text":"O subsídio é calculado com base na sua renda familiar bruta, no valor do imóvel e na cidade onde mora. Um corretor credenciado pode fazer a simulação gratuita."}}]
+        })}</script>
       </Helmet>
       
       <Header />
@@ -31,14 +68,14 @@ export default function SubsidioMcmv() {
       <main className="flex-grow bg-slate-50 py-12">
         <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">
-            Subsídio do Minha Casa Minha Vida 2026: quanto você recebe em Itaboraí e região
+            Subsídio do Minha Casa Minha Vida 2027: quanto você recebe em Itaboraí e região
           </h1>
           
-          <ArticleMeta date="25 de Novembro de 2026" />
+          <ArticleMeta date="25 de Novembro de 2027" />
 
           <aside className="not-prose my-6 rounded-xl border-l-4 border-primary bg-blue-50 p-5 answer-box" aria-label="Resposta rápida">
             <p className="text-sm font-bold uppercase tracking-wide text-primary mb-1">Resposta rápida</p>
-            <p className="text-slate-800 leading-relaxed">O subsídio do Minha Casa Minha Vida é um desconto de até R$ 55 mil pago pelo governo, que reduz a sua entrada e não precisa ser devolvido. Em 2026 ele vale para famílias com renda bruta de até R$ 5.000 (Faixas 1 e 2) que não têm imóvel próprio. O valor exato depende da renda, do tamanho da família e da cidade do imóvel.</p>
+            <p className="text-slate-800 leading-relaxed">O subsídio do Minha Casa Minha Vida é um desconto de até R$ 55 mil pago pelo governo, que reduz a sua entrada e não precisa ser devolvido. Em 2027 ele vale para famílias com renda bruta de até R$ 5.000 (Faixas 1 e 2) que não têm imóvel próprio. O valor exato depende da renda, do tamanho da família e da cidade do imóvel.</p>
           </aside>
 
           

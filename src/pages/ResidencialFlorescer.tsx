@@ -19,7 +19,7 @@ import {
 const CANONICAL   = 'https://queromeumcmv.com.br/residencial-florescer';
 const OG_IMAGE    = 'https://queromeumcmv.com.br/fachada-residencial-florescer.webp';
 const PUBLISHED   = '2025-06-01T00:00:00-03:00';   // datePublished (AIO/LLMO)
-const MODIFIED    = '2026-12-07T20:00:00-03:00';   // dateModified
+const MODIFIED    = '2027-12-07T20:00:00-03:00';   // dateModified
 const WA_MSG      = encodeURIComponent(
   'Olá, Joel! Vim pelo site e quero saber mais sobre o Residencial Florescer em São Gonçalo. Podemos conversar?'
 );

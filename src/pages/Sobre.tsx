@@ -14,6 +14,8 @@ export default function Sobre() {
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
       <Helmet>
         <title>Joel Marcos, Corretor de Imóveis em Itaboraí | CRECI 39.583F</title>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta name="description" content="Corretor de imóveis desde 2002, especialista em Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói. Conheça quem vai cuidar da sua compra." />
         <link rel="canonical" href="https://queromeumcmv.com.br/sobre" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
@@ -23,10 +25,57 @@ export default function Sobre() {
         <meta property="og:url" content="https://queromeumcmv.com.br/sobre" />
         <meta property="og:type" content="profile" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Joel Marcos, Corretor de Imóveis em Itaboraí | CRECI 39.583F" />
         <meta name="twitter:description" content="Corretor de imóveis desde 2002, especialista em Minha Casa Minha Vida em Itaboraí, São Gonçalo e Niterói. Conheça quem vai cuidar da sua compra." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Itaboraí" />
+        <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://queromeumcmv.com.br/#realestateagent",
+              "name": "Quero Meu MCMV — Joel Costa",
+              "url": "https://queromeumcmv.com.br",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "areaServed": ["Itaboraí", "São Gonçalo", "Niterói", "Maricá"],
+              "knowsAbout": "Minha Casa Minha Vida",
+              "employee": {
+                "@type": "Person",
+                "name": "Joel Marcos",
+                "jobTitle": "Corretor de Imóveis CRECI 39.583F",
+                "url": "https://queromeumcmv.com.br/sobre"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"},
+                {"@type":"ListItem","position":2,"name":"Sobre","item":"https://queromeumcmv.com.br/sobre"}
+              ]
+            }
+          ]
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {"@type":"Question","name":"Joel Marcos é corretor registrado no CRECI?","acceptedAnswer":{"@type":"Answer","text":"Sim. Joel Marcos é corretor de imóveis credenciado pelo CRECI-RJ sob o número 39.583F, atuando legalmente no mercado imobiliário do Rio de Janeiro desde 2002."}},
+            {"@type":"Question","name":"Quais cidades Joel Marcos atende?","acceptedAnswer":{"@type":"Answer","text":"Joel Marcos atende principalmente Itaboraí, São Gonçalo, Niterói e Maricá, com foco em imóveis do programa Minha Casa Minha Vida."}},
+            {"@type":"Question","name":"Joel Marcos cobra para fazer a simulação do MCMV?","acceptedAnswer":{"@type":"Answer","text":"Não. A simulação do Minha Casa Minha Vida é totalmente gratuita. O corretor só recebe comissão no momento da venda, paga pela construtora."}}
+          ]
+        })}</script>
       </Helmet>
       <Header />
       

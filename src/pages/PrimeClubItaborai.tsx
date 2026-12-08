@@ -263,7 +263,7 @@ export default function PrimeClubItaborai() {
                     "Apartamentos de 2 quartos com acabamento impecável",
                     "Condomínio clube com área de lazer completa",
                     "Controle de acesso e portaria 24 horas para sua proteção",
-                    "Condições exclusivas pelo programa Minha Casa Minha Vida 2026"
+                    "Condições exclusivas pelo programa Minha Casa Minha Vida 2027"
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start">
                       <CheckCircle2 className="w-6 h-6 text-success mr-3 shrink-0 mt-0.5" />

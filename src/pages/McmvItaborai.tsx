@@ -39,9 +39,9 @@ const schemaGraph = {
       '@type': 'CollectionPage',
       '@id': 'https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai#page',
       url: 'https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai',
-      name: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2026 | Lançamentos e Simulação',
+      name: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
       description:
-        'Compare os 4 lançamentos MCMV em Itaboraí 2026: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
+        'Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
       inLanguage: 'pt-BR',
       author: { '@id': 'https://queromeumcmv.com.br/#agent' },
       breadcrumb: {
@@ -60,7 +60,7 @@ const schemaGraph = {
     {
       '@type': 'ItemList',
       '@id': 'https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai#empreendimentos',
-      name: 'Lançamentos Minha Casa Minha Vida em Itaboraí 2026',
+      name: 'Lançamentos Minha Casa Minha Vida em Itaboraí 2027',
       itemListElement: [
         {
           '@type': 'ListItem',
@@ -97,23 +97,23 @@ const schemaGraph = {
           name: 'Quais os melhores bairros para comprar imóvel MCMV em Itaboraí?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2026 são: Outeiro das Pedras (Prime Club Itaboraí), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada bairro tem perfil de mobilidade e custo de vida diferente.',
+            text: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2027 são: Outeiro das Pedras (Prime Club Itaboraí), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada bairro tem perfil de mobilidade e custo de vida diferente.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Qual a renda mínima para o Minha Casa Minha Vida em Itaboraí em 2026?',
+          name: 'Qual a renda mínima para o Minha Casa Minha Vida em Itaboraí em 2027?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A renda mínima familiar para participar do MCMV em Itaboraí em 2026 é de R$ 2.500/mês. Famílias com renda entre R$ 2.500 e R$ 4.400 (Faixa 1) têm acesso ao maior subsídio — até R$ 55 mil da Caixa Econômica Federal.',
+            text: 'A renda mínima familiar para participar do MCMV em Itaboraí em 2027 é de R$ 2.500/mês. Famílias com renda entre R$ 2.500 e R$ 4.400 (Faixa 1) têm acesso ao maior subsídio — até R$ 55 mil da Caixa Econômica Federal.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Qual o valor do subsídio do governo federal no MCMV em 2026?',
+          name: 'Qual o valor do subsídio do governo federal no MCMV em 2027?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Em 2026, o subsídio do Governo Federal pelo programa Minha Casa Minha Vida pode chegar a R$ 55 mil para famílias na Faixa 1 (renda até R$ 4.400/mês). O valor exato depende da renda, composição familiar e empreendimento escolhido.',
+            text: 'Em 2027, o subsídio do Governo Federal pelo programa Minha Casa Minha Vida pode chegar a R$ 55 mil para famílias na Faixa 1 (renda até R$ 4.400/mês). O valor exato depende da renda, composição familiar e empreendimento escolhido.',
           },
         },
         {
@@ -134,10 +134,10 @@ const schemaGraph = {
         },
         {
           '@type': 'Question',
-          name: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2026?',
+          name: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Em 2026, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
+            text: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
           },
         },
       ],
@@ -195,21 +195,21 @@ export default function McmvItaborai() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Apartamentos Minha Casa Minha Vida em Itaboraí 2026 | Lançamentos e Simulação</title>
+        <title>Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação</title>
         <meta
           name="description"
-          content="Compare os 4 lançamentos MCMV em Itaboraí 2026: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
+          content="Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
         />
         <link rel="canonical" href="https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
         <meta
           property="og:title"
-          content="Apartamentos Minha Casa Minha Vida em Itaboraí 2026 | Lançamentos e Simulação"
+          content="Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação"
         />
         <meta
           property="og:description"
-          content="Compare os 4 lançamentos MCMV em Itaboraí 2026: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
+          content="Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
         />
         <meta property="og:type" content="website" />
         <meta
@@ -226,11 +226,11 @@ export default function McmvItaborai() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Apartamentos Minha Casa Minha Vida em Itaboraí 2026 | Lançamentos"
+          content="Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos"
         />
         <meta
           name="twitter:description"
-          content="4 lançamentos MCMV em Itaboraí 2026. Renda a partir de R$ 2.500, subsídio até R$ 55 mil. Simulação gratuita."
+          content="4 lançamentos MCMV em Itaboraí 2027. Renda a partir de R$ 2.500, subsídio até R$ 55 mil. Simulação gratuita."
         />
         <meta
           name="twitter:image"
@@ -239,6 +239,7 @@ export default function McmvItaborai() {
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Itaboraí" />
         <meta name="geo.position" content="-22.7667;-42.8619" />
+        <meta name="ICBM" content="-22.7667, -42.8619" />
         <script type="application/ld+json">{JSON.stringify(schemaGraph)}</script>
         <meta name="author" content="Market Local Digital" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -268,7 +269,7 @@ export default function McmvItaborai() {
             </nav>
 
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
-              Apartamentos Minha Casa Minha Vida em Itaboraí 2026
+              Apartamentos Minha Casa Minha Vida em Itaboraí 2027
             </h1>
             <p className="text-lg text-slate-300 max-w-3xl leading-relaxed mb-8">
               Troque o aluguel perdido pela chave de um apartamento seu — em condomínio fechado, com
@@ -300,11 +301,11 @@ export default function McmvItaborai() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12">
             <div>
               <h2 className="text-3xl font-bold text-slate-900 mb-4">
-                O que é o Minha Casa Minha Vida em 2026?
+                O que é o Minha Casa Minha Vida em 2027?
               </h2>
               {/* Bloco Answer-First (GEO/AEO) */}
               <p className="text-slate-600 text-sm bg-slate-50 border-l-4 border-accent p-4 rounded-r-lg mb-6 leading-relaxed">
-                O <strong>Minha Casa Minha Vida 2026</strong> é o programa habitacional do Governo
+                O <strong>Minha Casa Minha Vida 2027</strong> é o programa habitacional do Governo
                 Federal operado pela <strong>Caixa Econômica Federal</strong>. Oferece juros
                 reduzidos (3,99% a 8,16% a.a.) e subsídio direto no valor do imóvel para famílias
                 com renda até R$ 8.000/mês em <strong>Itaboraí-RJ</strong>.
@@ -362,7 +363,7 @@ export default function McmvItaborai() {
                 {
                   to: '/renda-minha-casa-minha-vida',
                   title: 'Faixas de Renda',
-                  desc: 'Descubra sua faixa e os limites de aprovação para Itaboraí em 2026.',
+                  desc: 'Descubra sua faixa e os limites de aprovação para Itaboraí em 2027.',
                 },
                 {
                   to: '/subsidio-minha-casa-minha-vida',
@@ -465,7 +466,7 @@ export default function McmvItaborai() {
 
             <p className="text-xs text-slate-400 mt-3 text-center">
               * Parcelas, subsídio e condições sujeitos à análise de crédito da Caixa Econômica
-              Federal e regras vigentes do programa MCMV em 2026.
+              Federal e regras vigentes do programa MCMV em 2027.
             </p>
           </div>
         </section>
@@ -666,16 +667,16 @@ export default function McmvItaborai() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-slate-900 mb-10 text-center">
-              Dúvidas Frequentes sobre MCMV em Itaboraí 2026
+              Dúvidas Frequentes sobre MCMV em Itaboraí 2027
             </h2>
             <div className="space-y-6">
               {[
                 {
                   q: 'Quais os melhores bairros para comprar imóvel MCMV em Itaboraí?',
-                  a: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2026 são Outeiro das Pedras (Prime Club), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada um tem um perfil diferente de mobilidade e custo de vida — veja o guia de bairros acima.',
+                  a: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2027 são Outeiro das Pedras (Prime Club), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada um tem um perfil diferente de mobilidade e custo de vida — veja o guia de bairros acima.',
                 },
                 {
-                  q: 'Qual a renda mínima e valor do subsídio MCMV em Itaboraí em 2026?',
+                  q: 'Qual a renda mínima e valor do subsídio MCMV em Itaboraí em 2027?',
                   a: 'A renda mínima é R$ 2.500/mês (Faixa 1). Famílias com renda entre R$ 2.500 e R$ 4.400 podem receber subsídio de até R$ 55 mil da Caixa Econômica Federal. Entre R$ 4.400 e R$ 8.000 (Faixas 2 e 3), o subsídio é menor mas os juros ainda são reduzidos — de 5% a 8,16% a.a.',
                 },
                 {
@@ -687,7 +688,7 @@ export default function McmvItaborai() {
                   a: 'A entrada pode ser parcelada diretamente com a construtora durante a obra — em lançamentos como o Prime Club, em até 72 vezes. O saldo do FGTS pode abater a entrada ou reduzir parcelas mensais. O financiamento pode ser feito em até 35 anos pela Caixa Econômica Federal.',
                 },
                 {
-                  q: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2026?',
+                  q: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
                   a: 'Os 4 lançamentos ativos são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Faça a simulação gratuita abaixo para saber qual cabe na sua renda.',
                 },
                 {
