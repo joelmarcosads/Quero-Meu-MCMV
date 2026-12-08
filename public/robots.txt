@@ -1,13 +1,26 @@
 User-agent: *
 Allow: /
+
+# Bloquear páginas de conversão (não indexar confirmações)
 Disallow: /obrigado
 Disallow: /obrigado/
-Disallow: /obrigado.html
-Disallow: /obrigado.imoveis
-Disallow: /obrigado.imoveis/
-Disallow: /obrigado.imoveis.html
 Disallow: /obrigado-imovel
 Disallow: /obrigado-imovel/
-Disallow: /obrigado-imovel.html
+Disallow: /obrigado.imoveis
+Disallow: /obrigado.imoveis/
 
+# Bloquear 404
+Disallow: /404
+
+# Crawl-delay suave para bots não prioritários
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Crawl-delay: 30
+
+# Sitemap
 Sitemap: https://queromeumcmv.com.br/sitemap.xml
