@@ -1161,9 +1161,16 @@ export default function ResidencialFlorescer() {
               className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col sm:flex-row gap-6 items-start"
               itemScope itemType="https://schema.org/RealEstateAgent"
             >
-              <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center shrink-0" aria-hidden="true">
-                <Award className="w-7 h-7 text-primary" />
-              </div>
+              <img
+                src="/joel-marcos-corretor.webp"
+                alt="Joel Marcos, corretor de imóveis CRECI 39.583F especialista em Minha Casa Minha Vida"
+                width={800}
+                height={778}
+                loading="lazy"
+                decoding="async"
+                className="w-20 h-20 rounded-full object-cover object-top shrink-0 shadow-md border-2 border-primary/20"
+                itemProp="image"
+              />
               <div>
                 <p className="text-xs font-bold uppercase tracking-widest text-accent mb-1">Atendimento especializado</p>
                 <h3 className="text-xl font-bold text-slate-900 mb-2" itemProp="name">
