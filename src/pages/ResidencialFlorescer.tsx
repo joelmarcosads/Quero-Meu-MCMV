@@ -694,34 +694,104 @@ export default function ResidencialFlorescer() {
               </table>
             </div>
 
-            {/* Galeria com figcaption descritivos — DEO */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <figure className="relative rounded-2xl overflow-hidden shadow-lg bg-slate-100">
-                <img
-                  src="/cozinha-florescer.webp"
-                  alt="Cozinha planejada do Residencial Florescer: armários em madeira, bancada em mármore escuro e eletrodomésticos embutidos"
-                  width={1400} height={787}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-auto object-contain"
-                />
-                <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
-                  Cozinha Planejada — Residencial Florescer
-                </figcaption>
-              </figure>
-              <figure className="relative rounded-2xl overflow-hidden shadow-lg bg-slate-100">
-                <img
-                  src="/piscina-florescer.webp"
-                  alt="Piscina adulto e infantil com solarium e área de lazer estilo resort do Residencial Florescer, Vila Iara"
-                  width={1400} height={937}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-auto object-contain"
-                />
-                <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 text-white text-sm font-semibold">
-                  Piscina Adulto e Infantil com Solarium
-                </figcaption>
-              </figure>
+            {/* Plantas — grade de imagens com abas por grupo */}
+            <div className="mt-10">
+              <h3 className="text-xl font-bold text-slate-800 mb-6 text-center">
+                Plantas dos Apartamentos e Coberturas
+              </h3>
+
+              {/* Grupo 1 — Frente Rua Carlos Gianelli */}
+              <p className="text-sm font-semibold text-primary uppercase tracking-widest mb-3">
+                Frente para Rua Carlos Gianelli
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                  <img
+                    src="/planta-apt-1-2-florescer.webp"
+                    alt="Plantas 1 e 2 do Residencial Florescer: apartamentos frente Rua Carlos Gianelli — 73 m² (3 quartos) e 65 m² (2 quartos)"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
+                    Apts 1 e 2 · 73 m² (3 qtos) e 65 m² (2 qtos)
+                  </figcaption>
+                </figure>
+                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                  <img
+                    src="/planta-apt-3-4-florescer.webp"
+                    alt="Plantas 3 e 4 do Residencial Florescer: apartamentos frente Rua Carlos Gianelli — 65 m² e 73 m² com suíte e varanda gourmet"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
+                    Apts 3 e 4 · 65 m² e 73 m² com varanda gourmet
+                  </figcaption>
+                </figure>
+              </div>
+
+              {/* Grupo 2 — Frente Área de Lazer */}
+              <p className="text-sm font-semibold text-primary uppercase tracking-widest mb-3">
+                Frente para Área de Lazer (Fundo)
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                  <img
+                    src="/planta-apt-5-6-florescer.webp"
+                    alt="Plantas 5 e 6 do Residencial Florescer: apartamentos frente área de lazer — 60 m² e 65 m²"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
+                    Apts 5 e 6 · 60 m² e 65 m²
+                  </figcaption>
+                </figure>
+                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                  <img
+                    src="/planta-apt-7-8-florescer.webp"
+                    alt="Plantas 7 e 8 do Residencial Florescer: apartamentos frente área de lazer — 65 m² e 62 m²"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
+                    Apts 7 e 8 · 65 m² e 62 m²
+                  </figcaption>
+                </figure>
+              </div>
+
+              {/* Grupo 3 — Coberturas */}
+              <p className="text-sm font-semibold text-accent uppercase tracking-widest mb-3">
+                ★ Coberturas Exclusivas
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <figure className="rounded-2xl overflow-hidden shadow border border-amber-200 bg-amber-50">
+                  <img
+                    src="/planta-cobertura-1-2-florescer.webp"
+                    alt="Coberturas 1 e 2 do Residencial Florescer: 165 m² e 109 m² de área privativa com terraço e 2 vagas de garagem"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-amber-800 font-semibold">
+                    Coberturas 1 e 2 · 165 m² e 109 m² — Terraço + 2 vagas
+                  </figcaption>
+                </figure>
+                <figure className="rounded-2xl overflow-hidden shadow border border-amber-200 bg-amber-50">
+                  <img
+                    src="/planta-cobertura-3-4-florescer.webp"
+                    alt="Coberturas 3 e 4 do Residencial Florescer: 162 m² e 140 m² de área privativa com terraço privativo e 2 vagas"
+                    width={600} height={400}
+                    loading="lazy" decoding="async"
+                    className="w-full h-auto object-contain"
+                  />
+                  <figcaption className="px-4 py-3 text-sm text-amber-800 font-semibold">
+                    Coberturas 3 e 4 · 162 m² e 140 m² — Terraço privativo
+                  </figcaption>
+                </figure>
+              </div>
             </div>
           </div>
         </section>
