@@ -349,7 +349,7 @@ async function runPrerender() {
 
     // Strict validation specifically for dist/index.html (Home)
     if (isRoot) {
-      if (!content.includes('Saia do aluguel! Seu apartamento')) {
+      if (!content.includes('Chega de pagar aluguel')) {
         console.error('[Prerender][VALIDATION ERROR] Expected H1 copy not found in dist/index.html');
         validationErrors++;
       }
