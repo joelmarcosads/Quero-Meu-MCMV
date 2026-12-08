@@ -194,6 +194,8 @@ export default function GreenLifeNiteroi() {
         <meta name="author" content="Market Local Digital" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.region" content="BR-RJ" />
+        <meta name="geo.placename" content="Fonseca, Niterói, Rio de Janeiro" />
         <meta name="geo.position" content="-22.8900;-43.1100" />
         <meta name="ICBM" content="-22.8900, -43.1100" />
       </Helmet>

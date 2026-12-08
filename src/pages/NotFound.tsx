@@ -14,7 +14,7 @@ export default function NotFound() {
       <Helmet>
         <title>Página Não Encontrada | Quero Meu MCMV</title>
         <meta name="description" content="A página que você está procurando não existe ou foi movida. Conheça as opções do Minha Casa Minha Vida." />
-        <meta name="robots" content="noindex" />
+        <meta name="robots" content="noindex, nofollow" />
       </Helmet>
       <Header />
       

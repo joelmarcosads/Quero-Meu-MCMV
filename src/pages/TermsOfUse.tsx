@@ -16,6 +16,7 @@ export default function TermsOfUse() {
         <meta property="og:description" content="Termos e condições de uso do site Quero Meu MCMV." />
         <meta property="og:url" content="https://queromeumcmv.com.br/termos-de-uso" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta name="robots" content="noindex, nofollow" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Termos de Uso | Quero Meu MCMV" />
         <meta name="twitter:description" content="Termos e condições de uso do site Quero Meu MCMV." />

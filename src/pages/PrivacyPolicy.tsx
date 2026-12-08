@@ -20,6 +20,7 @@ export default function PrivacyPolicy() {
         <meta property="og:description" content="Como tratamos seus dados pessoais conforme a LGPD (Lei 13.709/2018)." />
         <meta property="og:url" content="https://queromeumcmv.com.br/politica-de-privacidade" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta name="robots" content="noindex, nofollow" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Política de Privacidade (LGPD) | Quero Meu MCMV" />
         <meta name="twitter:description" content="Como tratamos seus dados pessoais conforme a LGPD (Lei 13.709/2018)." />

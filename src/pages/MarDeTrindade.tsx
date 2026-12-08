@@ -218,6 +218,7 @@ export default function MarDeTrindade() {
         <meta name="ICBM" content="-22.834, -43.071" />
 
         <script type="application/ld+json">{JSON.stringify(schemaJsonLd)}</script>
+        <meta name="twitter:card" content="summary_large_image" />
         <meta name="author" content="Market Local Digital" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
       </Helmet>
