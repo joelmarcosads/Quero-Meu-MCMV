@@ -410,7 +410,7 @@ export default function ResidencialFlorescer() {
             <img
               src="/fachada-residencial-florescer.webp"
               alt=""
-              width={1440} height={900}
+              width={1050} height={580}
               fetchPriority="high"
               decoding="sync"
               className="w-full h-full object-cover"
