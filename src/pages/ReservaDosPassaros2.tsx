@@ -22,6 +22,9 @@ export default function ReservaDosPassaros2() {
         <meta property="og:title" content="Reserva dos Pássaros 2, Itaboraí: Casas 2 Quartos MCMV" />
         <meta property="og:description" content="Casa própria em condomínio fechado em Itaboraí: 2 quartos, vaga e parcelas a partir de R$ 650*. Veja como o subsídio do MCMV reduz a sua entrada." />
         <meta property="og:image" content="https://queromeumcmv.com.br/fachada-da-casa-reserva-dos-passaros.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Reserva dos Pássaros 2 — Itaboraí — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:image:alt" content="Fachada da casa no Reserva dos Pássaros 2 em Itaboraí" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
@@ -32,6 +35,65 @@ export default function ReservaDosPassaros2() {
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Itaboraí" />
         <link rel="preload" as="image" href="/fachada-da-casa-reserva-dos-passaros.webp" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.7667;-42.8656" />
+        <meta name="ICBM" content="-22.7667, -42.8656" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Reserva dos Pássaros 2 — Itaboraí",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida na Reserva dos Pássaros 2, Itaboraí-RJ. Natureza e conforto.",
+              "url": "https://queromeumcmv.com.br/reserva-dos-passaros-2",
+              "image": "https://queromeumcmv.com.br/fachada-da-casa-reserva-dos-passaros.webp",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 45,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "200000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.7667,
+                "longitude": -42.8656
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Itaboraí", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Reserva dos Pássaros 2 — Itaboraí", "item": "https://queromeumcmv.com.br/reserva-dos-passaros-2"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
       <Header />
       

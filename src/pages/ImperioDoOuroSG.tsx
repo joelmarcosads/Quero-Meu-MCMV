@@ -179,11 +179,74 @@ export default function ImperioDoOuroSG() {
         <meta property="og:title" content={TITLE} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:image" content="https://queromeumcmv.com.br/og/imperio-do-ouro-sg.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Império do Ouro — São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8269;-43.0547" />
+        <meta name="ICBM" content="-22.8269, -43.0547" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="São Gonçalo" />
         <link rel="preload" as="image" href={img('portaria-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('portaria')} media="(min-width: 768px)" fetchPriority="high" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Império do Ouro — São Gonçalo",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida em São Gonçalo-RJ. Financiamento CEF com subsídio e entrada facilitada.",
+              "url": "https://queromeumcmv.com.br/imperio-do-ouro-sg",
+              "image": "https://queromeumcmv.com.br/og/imperio-do-ouro-sg.jpg",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 48,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "220000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "São Gonçalo",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8269,
+                "longitude": -43.0547
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "São Gonçalo", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Império do Ouro — São Gonçalo", "item": "https://queromeumcmv.com.br/imperio-do-ouro-sg"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />

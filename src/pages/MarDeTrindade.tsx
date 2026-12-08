@@ -206,6 +206,9 @@ export default function MarDeTrindade() {
         <meta property="og:description" content="2 quartos de 42 a 75,9 m² com suíte, varanda e garden em Alcântara, São Gonçalo, a partir de R$ 270.990. Veja as plantas e simule a sua parcela." />
         <meta property="og:url" content="https://queromeumcmv.com.br/apartamentos-mar-de-trindade" />
         <meta property="og:image" content="https://queromeumcmv.com.br/mar-de-trindade-guarita.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Mar de Trindade — São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
 
         {/* GEO */}
@@ -215,6 +218,8 @@ export default function MarDeTrindade() {
         <meta name="ICBM" content="-22.834, -43.071" />
 
         <script type="application/ld+json">{JSON.stringify(schemaJsonLd)}</script>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
       </Helmet>
 
       {/* ═══════════════════════════════════════════════

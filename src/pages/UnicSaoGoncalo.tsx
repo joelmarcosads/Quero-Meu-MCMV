@@ -210,6 +210,9 @@ export default function UnicSaoGoncalo() {
           content="Lançamento Domma em São Gonçalo-RJ: 360 apartamentos de 2 quartos com varanda, piscina rooftop e condomínio de R$ 450. Financiamento Caixa MCMV."
         />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Unic São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Unic São Gonçalo | Apartamentos 2 Quartos MCMV | Domma" />
         <meta
@@ -220,6 +223,10 @@ export default function UnicSaoGoncalo() {
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="São Gonçalo" />
         <script type="application/ld+json">{JSON.stringify(SCHEMA)}</script>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8269;-43.0547" />
+        <meta name="ICBM" content="-22.8269, -43.0547" />
       </Helmet>
 
       <Header />

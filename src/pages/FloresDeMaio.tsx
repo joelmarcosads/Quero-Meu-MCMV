@@ -20,6 +20,9 @@ export default function FloresDeMaio() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://queromeumcmv.com.br/flores-de-maio" />
         <meta property="og:image" content="https://queromeumcmv.com.br/fachada-flores-de-maio.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Flores de Maio — São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:image:alt" content="Fachada do condomínio Flores de Maio em Itaboraí" />
         <meta property="og:title" content="Flores de Maio, Itaboraí: Apartamentos 2 Quartos MCMV" />
         <meta property="og:description" content="A 5 minutos do Centro de Itaboraí, em Santo Expedito: 2 quartos com varanda, vaga e lazer em condomínio. Descubra quanto o subsídio reduz a sua entrada." />
@@ -31,6 +34,65 @@ export default function FloresDeMaio() {
         <meta name="twitter:image" content="https://queromeumcmv.com.br/fachada-flores-de-maio.webp" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Santo Expedito, Itaboraí" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8269;-43.0547" />
+        <meta name="ICBM" content="-22.8269, -43.0547" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Flores de Maio — São Gonçalo",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida em São Gonçalo-RJ. Jardins, lazer e fácil acesso à Niterói.",
+              "url": "https://queromeumcmv.com.br/flores-de-maio",
+              "image": "https://queromeumcmv.com.br/fachada-flores-de-maio.webp",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 49,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "230000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "São Gonçalo",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8269,
+                "longitude": -43.0547
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "São Gonçalo", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Flores de Maio — São Gonçalo", "item": "https://queromeumcmv.com.br/flores-de-maio"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
       <Header />
       

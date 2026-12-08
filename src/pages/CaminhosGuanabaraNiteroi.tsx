@@ -179,11 +179,74 @@ export default function CaminhosGuanabaraNiteroi() {
         <meta property="og:title" content={TITLE} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:image" content="https://queromeumcmv.com.br/og/caminhos-da-guanabara-niteroi.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Caminhos da Guanabara — Niterói — Minha Casa Minha Vida | Quero Meu MCMV" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8829;-43.1026" />
+        <meta name="ICBM" content="-22.8829, -43.1026" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('solario-rooftop-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('solario-rooftop')} media="(min-width: 768px)" fetchPriority="high" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Caminhos da Guanabara — Niterói",
+              "description": "Apartamento 2 quartos no Minha Casa Minha Vida em Niterói-RJ. Atendimento com Joel Marcos, corretor CRECI 39.583F.",
+              "url": "https://queromeumcmv.com.br/caminhos-guanabara-niteroi",
+              "image": "https://queromeumcmv.com.br/og/caminhos-da-guanabara-niteroi.jpg",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 50,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "280000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Niterói",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8829,
+                "longitude": -43.1026
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Caminhos da Guanabara — Niterói", "item": "https://queromeumcmv.com.br/caminhos-guanabara-niteroi"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />

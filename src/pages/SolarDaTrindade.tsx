@@ -20,6 +20,9 @@ export default function SolarDaTrindade() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://queromeumcmv.com.br/solar-da-trindade" />
         <meta property="og:image" content="https://queromeumcmv.com.br/fachada-solar-trindade.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Solar da Trindade — São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:image:alt" content="Fachada do condomínio Solar da Trindade em São Gonçalo" />
         <meta property="og:title" content="Solar da Trindade, São Gonçalo: MCMV Perto da Universo" />
         <meta property="og:description" content="A 300 m da Universo, em Trindade: 2 quartos com vaga em condomínio clube e entrada parcelada em até 100x. Veja se a parcela cabe no seu bolso." />
@@ -31,6 +34,65 @@ export default function SolarDaTrindade() {
         <meta name="twitter:image" content="https://queromeumcmv.com.br/fachada-solar-trindade.webp" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Trindade, São Gonçalo" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8500;-43.1000" />
+        <meta name="ICBM" content="-22.8500, -43.1000" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Solar da Trindade — São Gonçalo",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida no Solar da Trindade, São Gonçalo-RJ.",
+              "url": "https://queromeumcmv.com.br/solar-da-trindade",
+              "image": "https://queromeumcmv.com.br/fachada-solar-trindade.webp",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 48,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "225000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "São Gonçalo",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8500,
+                "longitude": -43.1000
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "São Gonçalo", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Solar da Trindade — São Gonçalo", "item": "https://queromeumcmv.com.br/solar-da-trindade"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
       <Header />
       

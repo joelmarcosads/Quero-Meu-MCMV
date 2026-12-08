@@ -295,11 +295,74 @@ export default function BosqueResidenceNiteroi() {
         <meta property="og:title" content={TITLE} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:image" content="https://queromeumcmv.com.br/og/meu-crescer-niteroi-bosque.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Bosque Residence — Fonseca, Niterói — Minha Casa Minha Vida | Quero Meu MCMV" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8842;-43.1038" />
+        <meta name="ICBM" content="-22.8842, -43.1038" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('vista-do-morro-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('vista-do-morro')} media="(min-width: 768px)" fetchPriority="high" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Bosque Residence — Fonseca, Niterói",
+              "description": "Apartamento 2 quartos com varanda e 8.000 m² de área verde privativa no Fonseca, Niterói. Minha Casa Minha Vida a partir de R$ 324 mil.",
+              "url": "https://queromeumcmv.com.br/bosque-residence-niteroi",
+              "image": "https://queromeumcmv.com.br/og/meu-crescer-niteroi-bosque.jpg",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 55,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "324000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Niterói",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8842,
+                "longitude": -43.1038
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Bosque Residence — Fonseca, Niterói", "item": "https://queromeumcmv.com.br/bosque-residence-niteroi"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />

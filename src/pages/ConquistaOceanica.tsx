@@ -23,6 +23,9 @@ export default function ConquistaOceanica() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://queromeumcmv.com.br/conquista-oceanica" />
         <meta property="og:image" content="https://queromeumcmv.com.br/fachada-conquista-oceanica.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Conquista Oceânica — Niterói — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:image:alt" content="Fachada do condomínio Conquista Oceânica em Maricá" />
         <meta property="og:title" content="Conquista Oceânica, Maricá: Lançamento MCMV 1 e 2 Quartos" />
         <meta property="og:description" content="Lançamento em Maricá, a minutos das praias: 1 e 2 quartos com garden, vaga e lazer entregue equipado. Descubra a sua condição no Minha Casa Minha Vida." />
@@ -34,6 +37,65 @@ export default function ConquistaOceanica() {
         <meta name="twitter:image" content="https://queromeumcmv.com.br/fachada-conquista-oceanica.webp" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Maricá" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8829;-43.1026" />
+        <meta name="ICBM" content="-22.8829, -43.1026" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Conquista Oceânica — Niterói",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida em Niterói-RJ com vista para a Baía de Guanabara.",
+              "url": "https://queromeumcmv.com.br/conquista-oceanica",
+              "image": "https://queromeumcmv.com.br/fachada-conquista-oceanica.webp",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 52,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "300000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Niterói",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8829,
+                "longitude": -43.1026
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Conquista Oceânica — Niterói", "item": "https://queromeumcmv.com.br/conquista-oceanica"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />

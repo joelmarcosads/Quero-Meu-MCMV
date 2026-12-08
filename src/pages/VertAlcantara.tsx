@@ -161,12 +161,19 @@ export default function VertAlcantara() {
         <meta property="og:description" content="Studio, 1 e 2 quartos de 36 a 77 m² no coração de Alcântara, com +15 itens de lazer e unidades garden. Descubra a sua parcela no Minha Casa Minha Vida." />
         <meta property="og:url" content="https://queromeumcmv.com.br/vert-alcantara" />
         <meta property="og:image" content="https://queromeumcmv.com.br/vert-alcantara-fachada.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Vert Alcântara — São Gonçalo — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Vert Alcântara Direcional: Apartamentos MCMV em São Gonçalo" />
         <meta name="twitter:description" content="Studio, 1 e 2 quartos de 36 a 77 m² no coração de Alcântara, com +15 itens de lazer e unidades garden. Descubra a sua parcela no Minha Casa Minha Vida." />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Alcântara, São Gonçalo, Rio de Janeiro" />
         <script type="application/ld+json">{JSON.stringify(schemaJsonLd)}</script>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8382;-43.0710" />
+        <meta name="ICBM" content="-22.8382, -43.0710" />
       </Helmet>
 
       {/* ── HERO ─────────────────────────────────────────────────────── */}

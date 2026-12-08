@@ -220,6 +220,9 @@ export default function McmvItaborai() {
           property="og:image"
           content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp"
         />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Minha Casa Minha Vida em Itaboraí — Quero Meu MCMV" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
@@ -237,6 +240,8 @@ export default function McmvItaborai() {
         <meta name="geo.placename" content="Itaboraí" />
         <meta name="geo.position" content="-22.7667;-42.8619" />
         <script type="application/ld+json">{JSON.stringify(schemaGraph)}</script>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
       </Helmet>
 
       <Header />

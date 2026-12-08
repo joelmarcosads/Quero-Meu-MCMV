@@ -152,12 +152,19 @@ export default function MiranteBoacVista() {
         <meta property="og:description" content="Lançamento Tenda em São Cristóvão-RJ: 441 aptos 1 e 2 quartos a partir de R$ 295 mil, piscina, academia, salão gourmet. Entrada R$ 499/mês. ITBI grátis." />
         <meta property="og:url" content="https://queromeumcmv.com.br/mirante-boa-vista" />
         <meta property="og:image" content="https://queromeumcmv.com.br/mirante-boa-vista-fachada.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Mirante Boca da Mata — Itaboraí — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Mirante Boa Vista | Tenda | São Cristóvão RJ" />
         <meta name="twitter:description" content="441 apartamentos 1 e 2 quartos a partir de R$ 295 mil com piscina e 14+ itens de lazer no coração do Rio de Janeiro." />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="São Cristóvão, Rio de Janeiro" />
         <script type="application/ld+json">{JSON.stringify(schemaJsonLd)}</script>
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.7667;-42.8656" />
+        <meta name="ICBM" content="-22.7667, -42.8656" />
       </Helmet>
 
       {/* ── HERO ─────────────────────────────────────────────────────── */}

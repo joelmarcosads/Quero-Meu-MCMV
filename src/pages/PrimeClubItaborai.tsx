@@ -21,6 +21,9 @@ export default function PrimeClubItaborai() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://queromeumcmv.com.br/prime-club-itaborai" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-do-site-prime-club-itaborai.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Prime Club — Itaboraí — Minha Casa Minha Vida | Quero Meu MCMV" />
         <meta property="og:image:alt" content="Fachada do condomínio Prime Club Itaboraí" />
         <meta property="og:title" content="Prime Clube Itaboraí: Apartamentos 2 Quartos MCMV" />
         <meta property="og:description" content="Condomínio clube em Itaboraí com 2 quartos, vaga e lazer completo. Entrada parcelada em até 72x e subsídio de até R$ 55 mil. Veja se você se encaixa." />
@@ -35,6 +38,65 @@ export default function PrimeClubItaborai() {
         {/* GEO Tags */}
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Itaboraí" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.7667;-42.8656" />
+        <meta name="ICBM" content="-22.7667, -42.8656" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Prime Club — Itaboraí",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida em Itaboraí-RJ com clube completo. Piscina, quadra e salão.",
+              "url": "https://queromeumcmv.com.br/prime-club-itaborai",
+              "image": "https://queromeumcmv.com.br/capa-do-site-prime-club-itaborai.webp",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 46,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "205000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Itaboraí",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.7667,
+                "longitude": -42.8656
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Itaboraí", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Prime Club — Itaboraí", "item": "https://queromeumcmv.com.br/prime-club-itaborai"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
       <Header />
       

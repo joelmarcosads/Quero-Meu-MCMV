@@ -166,11 +166,74 @@ export default function SunInStudioDesignNiteroi() {
         <meta property="og:title" content={TITLE} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:image" content="https://queromeumcmv.com.br/og/sun-in-studio-design-niteroi.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Sun In Studio Design — Niterói — Minha Casa Minha Vida | Quero Meu MCMV" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8842;-43.1038" />
+        <meta name="ICBM" content="-22.8842, -43.1038" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('piscina-rooftop-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('piscina-rooftop')} media="(min-width: 768px)" fetchPriority="high" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Sun In Studio Design — Niterói",
+              "description": "Studio com design moderno no Minha Casa Minha Vida em Niterói-RJ. 1 quarto com área de lazer completa.",
+              "url": "https://queromeumcmv.com.br/sun-in-studio-design-niteroi",
+              "image": "https://queromeumcmv.com.br/og/sun-in-studio-design-niteroi.jpg",
+              "numberOfRooms": "1 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 30,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "280000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Niterói",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8842,
+                "longitude": -43.1038
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Sun In Studio Design — Niterói", "item": "https://queromeumcmv.com.br/sun-in-studio-design-niteroi"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />

@@ -283,10 +283,73 @@ export default function OrlaCentralNiteroi() {
         <meta property="og:title" content={TITLE} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:image" content="https://queromeumcmv.com.br/og/orla-central-niteroi-fachada.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Orla Central — Niterói — Minha Casa Minha Vida | Quero Meu MCMV" />
+        <meta name="author" content="Market Local Digital" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+        <meta name="geo.position" content="-22.8829;-43.1026" />
+        <meta name="ICBM" content="-22.8829, -43.1026" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('fachada')} fetchPriority="high" />
+                <script type="application/ld+json">{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Apartment",
+              "name": "Orla Central — Niterói",
+              "description": "Apartamento 2 quartos Minha Casa Minha Vida na região central de Niterói-RJ. Financiamento CEF.",
+              "url": "https://queromeumcmv.com.br/orla-central-niteroi",
+              "image": "https://queromeumcmv.com.br/og/orla-central-niteroi-fachada.jpg",
+              "numberOfRooms": "2 quartos",
+              "floorSize": {
+                "@type": "QuantitativeValue",
+                "value": 58,
+                "unitCode": "MTK"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "350000",
+                "priceCurrency": "BRL",
+                "availability": "https://schema.org/InStock"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Niterói",
+                "addressRegion": "RJ",
+                "addressCountry": "BR"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -22.8829,
+                "longitude": -43.1026
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "name": "Joel Marcos — Corretor CRECI 39.583F",
+              "url": "https://queromeumcmv.com.br",
+              "telephone": "+55-21-97000-0000",
+              "areaServed": [
+                {"@type": "City", "name": "São Gonçalo", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Niterói", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Maricá", "addressRegion": "RJ"},
+                {"@type": "City", "name": "Itaboraí", "addressRegion": "RJ"}
+              ],
+              "knowsAbout": ["Minha Casa Minha Vida", "Financiamento CEF", "FGTS", "Subsídio habitacional"]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
+                {"@type": "ListItem", "position": 3, "name": "Orla Central — Niterói", "item": "https://queromeumcmv.com.br/orla-central-niteroi"}
+              ]
+            }
+          ]
+        }</script>
       </Helmet>
 
       <Header />
