@@ -132,8 +132,8 @@ export const BASE_ORGANIZATION_DATA = {
 export const ROUTES: SeoRoute[] = [
   {
     path: '/',
-    title: 'Minha Casa Minha Vida em São Gonçalo, Niterói e Maricá-RJ | Quero Meu MCMV',
-    description: 'Chega de pagar aluguel. Conquiste seu apartamento pelo Minha Casa Minha Vida com subsídio de até R$ 55 mil. Simulação gratuita com corretor CRECI em São Gonçalo, Niterói e Maricá-RJ.',
+    title: 'Minha Casa Minha Vida Itaboraí, São Gonçalo, Niterói e Maricá 2027 | Quero Meu MCMV',
+    description: 'Saia do aluguel em 2027. Subsídio de até R$ 55 mil, parcelas que cabem no seu bolso e aprovação facilitada pela Caixa. Simule agora — é grátis e rápido.',
     h1: 'Chega de pagar aluguel. Seu apartamento próprio pode custar menos do que você imagina',
     schemaType: 'WebSite',
     priority: '1.0',
@@ -163,9 +163,9 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/minha-casa-minha-vida-itaborai',
-    title: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2026 | Lançamentos e Simulação',
-    description: 'Compare os 4 lançamentos MCMV em Itaboraí 2026: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita.',
-    h1: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2026',
+    title: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
+    description: 'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita.',
+    h1: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027',
     schemaType: 'CollectionPage',
     priority: '0.9',
     changefreq: 'weekly',
@@ -176,11 +176,11 @@ export const ROUTES: SeoRoute[] = [
     faqs: [
       {
         question: 'Quais os melhores bairros para comprar imóvel MCMV em Itaboraí?',
-        answer: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2026 são: Outeiro das Pedras (Prime Club Itaboraí), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada bairro tem perfil de mobilidade e custo de vida diferente.',
+        answer: 'Os principais bairros com lançamentos MCMV em Itaboraí em 2027 são: Outeiro das Pedras (Prime Club Itaboraí), Caluge (Reserva dos Pássaros 2), Santo Expedito (Flores de Maio) e Santo Antônio/Manilha (Solar de Manilha). Cada bairro tem perfil de mobilidade e custo de vida diferente.',
       },
       {
-        question: 'Qual a renda mínima e valor do subsídio MCMV em Itaboraí em 2026?',
-        answer: 'A renda mínima familiar para participar do MCMV em Itaboraí em 2026 é de R$ 2.500/mês (Faixa 1). Famílias com renda entre R$ 2.500 e R$ 4.400 têm acesso ao maior subsídio — até R$ 55 mil da Caixa Econômica Federal.',
+        question: 'Qual a renda mínima e valor do subsídio MCMV em Itaboraí em 2027?',
+        answer: 'A renda mínima familiar para participar do MCMV em Itaboraí em 2027 é de R$ 2.500/mês (Faixa 1). Famílias com renda entre R$ 2.500 e R$ 4.400 têm acesso ao maior subsídio — até R$ 55 mil da Caixa Econômica Federal.',
       },
       {
         question: 'Apartamento ou casa em condomínio: qual é melhor no MCMV em Itaboraí?',
@@ -191,8 +191,8 @@ export const ROUTES: SeoRoute[] = [
         answer: 'Nos lançamentos MCMV de Itaboraí-RJ, a entrada pode ser parcelada diretamente com a construtora durante a obra — em alguns casos em até 72 vezes. O FGTS pode ser usado para abater a entrada ou reduzir parcelas mensais no financiamento da Caixa Econômica Federal.',
       },
       {
-        question: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2026?',
-        answer: 'Em 2026, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
+        question: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
+        answer: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
       },
       {
         question: 'Qual a documentação necessária para financiar pelo MCMV em Itaboraí?',
@@ -247,8 +247,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/minha-casa-minha-vida-sao-goncalo',
-    title: 'Minha Casa Minha Vida em São Gonçalo: Lançamentos 2026',
-    description: 'Apartamentos MCMV em Alcântara, Trindade, Vila Iara e perto do Shopping São Gonçalo. Compare os lançamentos e descubra a parcela que cabe no seu bolso.',
+    title: 'MCMV São Gonçalo 2027: Apartamentos 2 Quartos com Subsídio até R$ 55 mil',
+    description: 'Apartamentos em Alcântara, Vila Iara e Trindade. Entrada parcelada, subsídio do governo e aprovação pela Caixa. Veja qual empreendimento está disponível hoje.',
     h1: 'Minha Casa Minha Vida em São Gonçalo - RJ',
     schemaType: 'CollectionPage',
     priority: '0.9',
@@ -953,8 +953,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/niteroirj',
-    title: 'Minha Casa Minha Vida em Niterói-RJ: Apartamentos 2026',
-    description: 'Quer morar em Niterói ou a 15 minutos dela pagando parcela de Minha Casa Minha Vida? Veja as faixas de renda, o subsídio e as opções para o seu orçamento.',
+    title: 'Minha Casa Minha Vida em Niterói RJ 2027: Apartamentos com Subsídio',
+    description: 'Morar em Niterói com parcela de MCMV é possível. Veja apartamentos com subsídio de até R$ 55 mil, faixas de renda e como aprovar seu financiamento pela Caixa.',
     h1: 'Minha Casa Minha Vida em Niterói - RJ',
     schemaType: 'CollectionPage',
     priority: '0.8',
@@ -984,7 +984,7 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/financiamento-minha-casa-minha-vida',
-    title: 'Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2026',
+    title: 'Financiamento MCMV em Itaboraí e São Gonçalo: Guia 2027',
     description: 'Juros, prazo, entrada e FGTS explicados por um corretor da região. Descubra quanto você pode financiar antes de escolher o seu apartamento.',
     h1: 'Como funciona o Financiamento Minha Casa Minha Vida',
     schemaType: 'Article',
@@ -1019,9 +1019,9 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/subsidio-minha-casa-minha-vida',
-    title: 'Subsídio MCMV 2026 em Itaboraí e Região: Quanto Você Recebe',
-    description: 'Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2026 e quanto ele pode reduzir a sua entrada.',
-    h1: 'Subsídio do Minha Casa Minha Vida 2026: quanto você recebe em Itaboraí e região',
+    title: 'Subsídio MCMV 2027 em Itaboraí e Região: Quanto Você Recebe',
+    description: 'Até R$ 55 mil que você não devolve: veja quem tem direito ao subsídio do Minha Casa Minha Vida em 2027 e quanto ele pode reduzir a sua entrada.',
+    h1: 'Subsídio do Minha Casa Minha Vida 2027: quanto você recebe em Itaboraí e região',
     schemaType: 'Article',
     priority: '0.8',
     changefreq: 'monthly',
@@ -1046,9 +1046,9 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/fgts-minha-casa-minha-vida',
-    title: 'Como Usar o FGTS no Minha Casa Minha Vida em 2026',
-    description: 'O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2026, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região.',
-    h1: 'Como usar o FGTS no Minha Casa Minha Vida em 2026',
+    title: 'Como Usar o FGTS no Minha Casa Minha Vida em 2027',
+    description: 'O seu FGTS pode virar a entrada do apartamento. Veja as regras de 2027, quem pode usar e como somar com o subsídio para comprar em Itaboraí e região.',
+    h1: 'Como usar o FGTS no Minha Casa Minha Vida em 2027',
     schemaType: 'Article',
     priority: '0.8',
     changefreq: 'monthly',
@@ -1073,9 +1073,9 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/renda-minha-casa-minha-vida',
-    title: 'Faixas de Renda do Minha Casa Minha Vida 2026: Qual É a Sua?',
+    title: 'Faixas de Renda do Minha Casa Minha Vida 2027: Qual É a Sua?',
     description: 'De R$ 3.200 a R$ 13.000: descubra em qual faixa do MCMV a sua família entra, o valor máximo do imóvel e os juros de cada uma.',
-    h1: 'Faixas de renda do Minha Casa Minha Vida 2026: em qual a sua família entra?',
+    h1: 'Faixas de renda do Minha Casa Minha Vida 2027: em qual a sua família entra?',
     schemaType: 'Article',
     priority: '0.8',
     changefreq: 'monthly',
@@ -1085,8 +1085,8 @@ export const ROUTES: SeoRoute[] = [
     ],
     faqs: [
       {
-        question: 'Quais são as faixas de renda do Minha Casa Minha Vida em 2026?',
-        answer: 'As faixas atendem desde a Faixa 1 (renda de até R$ 3.200), Faixa 2 (de R$ 3.200,01 até R$ 5.000), Faixa 3 (de R$ 5.000,01 até R$ 9.600) e a linha ampliada (para famílias com renda de até R$ 13.000).',
+        question: 'Quais são as faixas de renda do Minha Casa Minha Vida em 2027?',
+        answer: 'As faixas atendem desde a Faixa 1 (renda de até R$ 3.200), Faixa 2 (de R$ 3.200,01 até R$ 5.000), Faixa 3 (de R$ 5.000,01 até R$ 9.600) e a linha ampliada (para famílias com renda de até R$ 13.000). Valores vigentes em 2027.',
       },
       {
         question: 'Como comprovar renda sendo trabalhador autônomo ou MEI?',
@@ -1100,9 +1100,9 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/documentos-minha-casa-minha-vida',
-    title: 'Documentos para o Minha Casa Minha Vida: Lista 2026 (Caixa)',
+    title: 'Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)',
     description: 'CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito.',
-    h1: 'Documentos para o Minha Casa Minha Vida: a lista completa de 2026',
+    h1: 'Documentos para o Minha Casa Minha Vida: a lista completa de 2027',
     schemaType: 'Article',
     priority: '0.8',
     changefreq: 'monthly',
@@ -1171,8 +1171,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/reserva-dos-passaros-2',
-    title: 'Reserva dos Pássaros 2, Itaboraí: Casas 2 Quartos MCMV',
-    description: 'Casa própria em condomínio fechado em Itaboraí: 2 quartos, vaga e parcelas a partir de R$ 650*. Veja como o subsídio do MCMV reduz a sua entrada.',
+    title: 'Reserva dos Pássaros 2 Itaboraí 2027: Casa 2 Quartos com Quintal | MCMV',
+    description: 'Casa 100% independente, sem vizinho em cima — 2 quartos, quintal, condomínio clube e parcelas a partir de R$ 650*. Financiamento Caixa. Consulte disponibilidade.',
     h1: 'Reserva dos Pássaros 2: Casas 2 Quartos em Condomínio Clube',
     schemaType: 'ApartmentComplex',
     priority: '0.8',
@@ -1223,8 +1223,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/prime-club-itaborai',
-    title: 'Prime Clube Itaboraí: Apartamentos 2 Quartos MCMV',
-    description: 'Condomínio clube em Itaboraí com 2 quartos, vaga e lazer completo. Entrada parcelada em até 72x e subsídio de até R$ 55 mil. Veja se você se encaixa.',
+    title: 'Prime Clube Itaboraí 2027: Apt 2 Quartos com Piscina e Varanda | MCMV',
+    description: 'Apartamento com varanda, piscina e churrasqueira no MCMV. Entrada parcelada em até 72x e subsídio de até R$ 55 mil. Descubra se você tem renda para aprovar.',
     h1: 'Prime Club Itaboraí: Apartamentos 2 Quartos com Lazer Completo',
     schemaType: 'ApartmentComplex',
     priority: '0.8',
