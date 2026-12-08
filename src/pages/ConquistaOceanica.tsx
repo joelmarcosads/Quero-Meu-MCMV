@@ -80,7 +80,7 @@ export default function ConquistaOceanica() {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <meta name="geo.position" content="-22.8829;-43.1026" />
         <meta name="ICBM" content="-22.8829, -43.1026" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -134,7 +134,7 @@ export default function ConquistaOceanica() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 

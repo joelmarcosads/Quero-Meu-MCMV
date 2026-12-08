@@ -230,7 +230,7 @@ export default function ImperioDoOuroSG() {
         <meta name="geo.placename" content="São Gonçalo" />
         <link rel="preload" as="image" href={img('portaria-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('portaria')} media="(min-width: 768px)" fetchPriority="high" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -285,7 +285,7 @@ export default function ImperioDoOuroSG() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 

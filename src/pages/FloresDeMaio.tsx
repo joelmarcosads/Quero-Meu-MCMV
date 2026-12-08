@@ -77,7 +77,7 @@ export default function FloresDeMaio() {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <meta name="geo.position" content="-22.8269;-43.0547" />
         <meta name="ICBM" content="-22.8269, -43.0547" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -131,7 +131,7 @@ export default function FloresDeMaio() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />

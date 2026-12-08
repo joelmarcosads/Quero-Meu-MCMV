@@ -78,7 +78,7 @@ export default function ReservaDosPassaros2() {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <meta name="geo.position" content="-22.7667;-42.8656" />
         <meta name="ICBM" content="-22.7667, -42.8656" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -132,7 +132,7 @@ export default function ReservaDosPassaros2() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />

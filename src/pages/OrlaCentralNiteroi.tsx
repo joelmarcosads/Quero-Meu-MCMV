@@ -333,7 +333,7 @@ export default function OrlaCentralNiteroi() {
         <meta name="geo.region" content="BR-RJ" />
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('fachada')} fetchPriority="high" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -388,7 +388,7 @@ export default function OrlaCentralNiteroi() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 

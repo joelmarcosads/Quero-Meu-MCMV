@@ -248,7 +248,7 @@ export default function GreenOpenResidencialNiteroi() {
         <meta name="geo.placename" content="Niterói" />
         <link rel="preload" as="image" href={img('fachada-800')} media="(max-width: 767px)" fetchPriority="high" />
         <link rel="preload" as="image" href={img('fachada')} media="(min-width: 768px)" fetchPriority="high" />
-                <script type="application/ld+json">{
+                <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -303,7 +303,7 @@ export default function GreenOpenResidencialNiteroi() {
               ]
             }
           ]
-        }</script>
+        })}</script>
         <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
