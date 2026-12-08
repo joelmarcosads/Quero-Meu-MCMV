@@ -10,6 +10,37 @@ import AuthorProfile from '../components/AuthorProfile';
 const WHATSAPP_URL =
   'https://wa.me/5521965928399?text=Ol%C3%A1%2C%20Joel!%20Vim%20pelo%20site%20e%20quero%20simular%20meu%20Minha%20Casa%20Minha%20Vida.';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Existem apartamentos Minha Casa Minha Vida em São Gonçalo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim! Trabalhamos com diversas opções como o Solar da Trindade e o Residencial Florescer, que oferecem apartamentos de 2 e 3 quartos, suíte e varanda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar meu FGTS na compra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, o FGTS pode ser utilizado como parte do pagamento da entrada ou para reduzir o valor das parcelas do financiamento, desde que você tenha pelo menos 3 anos de trabalho sob regime do FGTS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como solicitar uma simulação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basta clicar em qualquer botão de simulação no nosso site ou entrar em contato direto pelo WhatsApp. Faremos a sua análise de forma ágil e transparente."
+      }
+    }
+  ]
+};
+
 export default function McmvSaoGoncalo() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
@@ -92,6 +123,7 @@ export default function McmvSaoGoncalo() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
       

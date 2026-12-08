@@ -119,6 +119,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Niterói Open Residencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As unidades do Niterói Open Residencial partem de R$ 287.000. O valor varia conforme a planta, o andar e a vaga de garagem. Restam as últimas unidades; os valores podem sofrer alterações sem prévio aviso e a disponibilidade deve ser consultada com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Niterói Open Residencial está pronto para morar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Niterói Open Residencial está pronto para morar: você conhece o prédio, o lazer e o apartamento antes de decidir e, com o financiamento aprovado e o contrato assinado, recebe as chaves sem esperar obra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Niterói Open Residencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Rua Antônio Silva, 7, esquina com a Rua Capitão Dalvo Rabello Sampaio, no Bairro Chic, Fonseca, Niterói (RJ), CEP 24130-175. Segundo a incorporadora, fica a 1 minuto da Alameda São Boaventura, a 5 minutos da Ponte Rio–Niterói, a 10 minutos do Centro de Niterói e a poucos passos do Horto do Fonseca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a construtora do Niterói Open Residencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A incorporação e a construção são da GPCON Incorporações e Construções Ltda. (GPCON Realizações), empresa de Niterói com certificações ISO 9001 e PBQP-H, segundo o book do empreendimento."
+      }
+    }
+  ]
+};
+
 export default function NiteroiOpenResidence() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -246,6 +285,7 @@ export default function NiteroiOpenResidence() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

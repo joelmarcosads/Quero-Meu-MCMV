@@ -12,6 +12,45 @@ const imgChurrasqueira = '/churrasqueira-conquista-oceanica.webp';
 const WHATSAPP_URL =
   'https://wa.me/5521965928399?text=Ol%C3%A1%2C%20Joel!%20Vim%20pelo%20site%20e%20quero%20simular%20meu%20Minha%20Casa%20Minha%20Vida.';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica localizado o Conquista Oceânica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Conquista Oceânica está localizado em Maricá - RJ, a minutos de distância das melhores praias de Niterói e perto de toda infraestrutura."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais os tipos de apartamentos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento oferece apartamentos de 1 e 2 quartos com opções de gardens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O empreendimento tem área de lazer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, o Conquista Oceânica possui lazer completo entregue equipado e mobiliado, incluindo piscina, salão de festas, fitness, espaço pet, churrasqueiras e muito mais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais as formas de pagamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O imóvel pode ser financiado pelo programa Minha Casa Minha Vida, permitindo o uso do FGTS e oferecendo condições imperdíveis de entrada."
+      }
+    }
+  ]
+};
+
 export default function ConquistaOceanica() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
@@ -96,6 +135,7 @@ export default function ConquistaOceanica() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

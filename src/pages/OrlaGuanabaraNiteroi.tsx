@@ -128,6 +128,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Orla Guanabara, em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os apartamentos do Orla Guanabara by Emccamp partem de R$ 299.000. O valor de cada unidade varia conforme a planta, o andar e a posição. Os valores podem sofrer alterações sem prévio aviso; consulte a disponibilidade com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Orla Guanabara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Rua Jornalista Rogério Coelho Neto, 250, em Niterói (RJ), na região do Caminho Niemeyer, com vista para a Baía de Guanabara. Segundo a incorporadora, o Terminal João Goulart e o Shopping Bay Market ficam a cerca de 3 a 5 minutos e a Estação das Barcas, a 5 a 8 minutos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Orla Guanabara é Minha Casa Minha Vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O book oficial do empreendimento traz o selo do programa Minha Casa Minha Vida. As condições de financiamento, uso do FGTS e subsídio dependem da renda e da análise de crédito; o corretor faz a simulação para o seu caso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a construtora do Orla Guanabara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Orla Guanabara é da Emccamp Residencial, construtora com mais de 49 anos de experiência e mais de 75 mil unidades entregues e em construção em São Paulo, Minas Gerais e Rio de Janeiro, segundo a própria empresa."
+      }
+    }
+  ]
+};
+
 export default function OrlaGuanabaraNiteroi() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -254,6 +293,7 @@ export default function OrlaGuanabaraNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

@@ -9,6 +9,45 @@ const imgCapa = '/capa-do-site-prime-club-itaborai.webp';
 const imgPiscina = '/area-de-lazer-com-piscina-prime-club-itaborai.webp';
 const imgLocalizacao = '/localizacao-prime-club-itaborai.webp';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica localizado o condomínio Prime Club?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O condomínio fechado Prime Club está estrategicamente localizado em Itaboraí, RJ. Com acesso rápido a escolas e comércios da região, trazendo total facilidade para sua rotina."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apartamentos no Prime Club possuem vaga de garagem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Prime Club oferece apartamentos de 2 quartos com direito a vaga de garagem, proporcionando mais segurança e conforto para você e sua família."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como comprar apartamento pelo Minha Casa Minha Vida em Itaboraí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É muito simples. O Prime Club está aprovado pelo programa Minha Casa Minha Vida (MCMV) da Caixa Econômica Federal. Você pode utilizar seu FGTS como parte da entrada, aproveitar taxas de juros reduzidas e garantir o subsídio do governo de acordo com a sua renda familiar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais opções de lazer o condomínio clube oferece?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A área de lazer do condomínio é uma das mais completas da região, incluindo: piscinas adulto e infantil, academia equipada, salão de festas com churrasqueira, playground infantil, espaço pet (pet place), quadra de esportes e muito mais."
+      }
+    }
+  ]
+};
+
 export default function PrimeClubItaborai() {
   const nomeEmpreendimento = "Prime Clube Itaboraí";
   return (
@@ -97,6 +136,7 @@ export default function PrimeClubItaborai() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
       

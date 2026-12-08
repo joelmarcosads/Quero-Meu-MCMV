@@ -138,6 +138,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Green Open Residencial, em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As unidades do Green Open Residencial partem de R$ 272.000. O valor varia conforme a planta, o andar e a vaga de garagem. Os valores podem sofrer alterações sem prévio aviso; consulte a disponibilidade com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Green Open Residencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Rua São Geraldo, 75, no Fonseca, em Niterói (RJ), CEP 24120-430: uma rua sem saída e 100% residencial, entre a Alameda São Boaventura e a Rua Desembargador Lima Castro, a poucos passos do Horto do Fonseca. Segundo a incorporadora, escolas, farmácias e supermercados ficam a 3 minutos e a Ponte Rio–Niterói, a 15 minutos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que o Green Open tem de inovação e sustentabilidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pontos de Wi-Fi e tomadas USB nas áreas de lazer, ponto de recarga para bicicletas elétricas, previsão para hidrômetros individualizados e medidores de gás individuais, reservatório para águas cinzas tratadas e construção em alvenaria estrutural, que reduz o uso de aço, concreto e madeira, segundo o book e o memorial descritivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a construtora do Green Open Residencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A incorporação e a construção são da GPCON Realizações (GPCON Green Open Residencial SPE Ltda.), empresa de Niterói com certificações ISO 9001 e PBQP-H nível A, segundo o book. A obra é financiada com a garantia da Caixa Econômica Federal."
+      }
+    }
+  ]
+};
+
 export default function GreenOpenResidencialNiteroi() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -265,6 +304,7 @@ export default function GreenOpenResidencialNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

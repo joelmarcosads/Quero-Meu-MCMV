@@ -120,6 +120,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Caminhos da Guanabara, em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os apartamentos do Caminhos da Guanabara partem de R$ 340.000. O valor de cada unidade varia conforme a planta, o andar e a posição. Os valores podem sofrer alterações sem prévio aviso; consulte a disponibilidade com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Caminhos da Guanabara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No Centro de Niterói (RJ), na região do Caminho Niemeyer, entre a Rua Coronel PM Francisco Spargoli Rocha e a Alameda Oscar Niemeyer, perto da Av. Feliciano Sodré, do Terminal João Goulart, das barcas e do Shopping Bay Market."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a construtora do Caminhos da Guanabara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento é da Cury, construtora com mais de 60 anos de história, listada na B3 e com empreendimentos em 30 cidades do Brasil, segundo a própria empresa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são as plantas do Caminhos da Guanabara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todas com varanda: 1 quarto com 32,70 m²; 2 quartos com 42,55 m², 42,89 m², 43,51 m² e 43,62 m²; e 2 quartos com suíte, com 51,30 m². Os quartos já vêm com piso laminado, conforme o memorial descritivo."
+      }
+    }
+  ]
+};
+
 export default function CaminhosGuanabaraNiteroi() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -247,6 +286,7 @@ export default function CaminhosGuanabaraNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

@@ -9,6 +9,45 @@ import { Link } from 'react-router-dom';
 const WHATSAPP_URL =
   'https://wa.me/5521965928399?text=Ol%C3%A1%2C%20Joel!%20Vim%20pelo%20site%20e%20quero%20simular%20meu%20Minha%20Casa%20Minha%20Vida%20em%20Niter%C3%B3i.';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Tem apartamento Minha Casa Minha Vida em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Niterói tem opções enquadradas no MCMV, especialmente em bairros como Pendotiba, Largo da Batalha e regiões com acesso ao centro. Consulte nossa carteira de imóveis disponíveis via WhatsApp para ver as opções atuais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a renda mínima para financiar em Niterói pelo MCMV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não existe renda mínima: o programa atende famílias com renda bruta de até R$ 13.000, divididas em 4 faixas. Quem ganha até R$ 5.000 ainda pode receber subsídio. Trabalhadores formais, informais e MEIs podem participar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Joel Marcos atende presencialmente em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O atendimento inicial é consultivo — feito por WhatsApp, vídeo ou telefone. O deslocamento até Niterói para visitas aos imóveis e assinatura de documentos é combinado conforme andamento do processo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar o FGTS na compra de imóvel em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, desde que você tenha pelo menos 3 anos de trabalho com carteira assinada. O FGTS pode ser usado como entrada, para abater parcelas ou reduzir o saldo devedor do financiamento."
+      }
+    }
+  ]
+};
+
 export default function NiteroiRJ() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-accent selection:text-white">
@@ -91,6 +130,7 @@ export default function NiteroiRJ() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
 

@@ -120,6 +120,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Império do Ouro, em São Gonçalo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os apartamentos do Império do Ouro partem de R$ 259.490. O valor de cada unidade varia conforme a planta, o andar e a posição. Os valores podem sofrer alterações sem prévio aviso; consulte a disponibilidade com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Império do Ouro está pronto para morar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Império do Ouro é um condomínio pronto para morar: você conhece o condomínio e o lazer já construídos e, com o financiamento aprovado e o contrato assinado, recebe as chaves sem esperar obra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Império do Ouro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Avenida Abdias José dos Santos (lado ímpar), no bairro Rio do Ouro, em São Gonçalo (RJ), ao lado do supermercado Rede Economia. A região tem acesso pela RJ-106 (Rodovia Amaral Peixoto), pela RJ-104 em direção ao centro de São Gonçalo e a Niterói e pela Estrada Velha de Maricá em direção à Região Oceânica de Niterói."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a construtora do Império do Ouro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Império do Ouro é da MRV, construtora com mais de 40 anos de atuação, empresa de capital aberto com certificações PBQP-H e ISO 9001, segundo o book do empreendimento."
+      }
+    }
+  ]
+};
+
 export default function ImperioDoOuroSG() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -247,6 +286,7 @@ export default function ImperioDoOuroSG() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

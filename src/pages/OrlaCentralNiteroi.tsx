@@ -213,6 +213,45 @@ function PrecoBox({ claro = false }: { claro?: boolean }) {
 
 type Contexto = { objetivo: '' | 'Morar' | 'Investir'; tipologia?: Tipologia };
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Orla Central Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os apartamentos do Orla Central partem de R$ 331.000. O valor de cada unidade varia conforme a planta, o andar e a posição. Os valores estão sujeitos a alteração sem aviso prévio; consulte a disponibilidade e a tabela atualizada com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Orla Central?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Orla Central fica no Centro de Niterói (RJ), perto do Caminho Niemeyer, da estação das barcas (CCR Barcas), do Terminal Rodoviário João Goulart e das avenidas Visconde do Rio Branco e Feliciano Sodré."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a construtora do Orla Central?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Orla Central é um lançamento da Cury. O empreendimento tem duas torres com 962 apartamentos, térreo com lojas e mais de 20 espaços de lazer e serviços."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são as plantas e metragens do Orla Central?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "São apartamentos de 1 quarto (31,30 m² e 32,44 m²), 2 quartos (36,12 m² e 38,61 m²), 2 quartos com suíte (52,89 m²) e 3 quartos com suíte (65,11 m² a 65,72 m²). Todas as unidades têm varanda."
+      }
+    }
+  ]
+};
+
 export default function OrlaCentralNiteroi() {
   const [modal, setModal] = useState<Contexto | null>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -350,6 +389,7 @@ export default function OrlaCentralNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

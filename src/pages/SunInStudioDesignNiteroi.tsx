@@ -109,6 +109,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { planta?: Planta } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um studio no Sun In Studio Design, em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Rua São Sebastião, no Centro de Niterói (RJ), a poucos passos da UFF (Campus Valonguinho) e do Plaza Shopping. Segundo a incorporadora, o Terminal das Barcas fica a 5 minutos e a Praia das Flechas, a 3 minutos de bicicleta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Sun In Studio Design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Sun In Studio Design é da RDR Engenharia, com financiamento pela CAIXA, sujeito à análise de crédito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a incorporadora do Sun In Studio Design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todas as unidades são studios, de 24,03 m² a 30,32 m²: finais 01 a 04 e 11 a 14 a partir de 24,21 m², finais 05 e 06 a partir de 24,03 m², finais 07 e 08 a partir de 24,80 m² e finais 09 e 10 a partir de 30,32 m²."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são as plantas e metragens dos studios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No rooftop: piscina, deck, sky bar, academia, spa, sauna, espaço coliving e gourmet interno. No térreo: praça, pet place, coworking, sala de reunião, minimercado, lavanderia, espaço delivery e bicicletário."
+      }
+    }
+  ]
+};
+
 export default function SunInStudioDesignNiteroi() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -234,6 +273,7 @@ export default function SunInStudioDesignNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

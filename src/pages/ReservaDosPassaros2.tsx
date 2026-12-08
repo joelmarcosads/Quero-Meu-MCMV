@@ -9,6 +9,45 @@ const imgFachada = '/fachada-da-casa-reserva-dos-passaros.webp';
 const imgPiscina = '/piscina-reserva-dos-passaros-2.webp';
 const imgMapa = '/mapa-reserva-dos-passaros-2.webp';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica localizado o condomínio Reserva dos Pássaros 2?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O condomínio fechado Reserva dos Pássaros 2 está localizado no bairro Retiro São Joaquim (região da Vila Rica), em Itaboraí, RJ. Em apenas 10 minutos você chega ao Centro, com fácil acesso à Avenida 22 de Maio, escolas e comércios estratégicos da Região Metropolitana."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "As casas no Reserva dos Pássaros 2 são geminadas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não, as casas do Reserva dos Pássaros 2 são 100% independentes (não geminadas). Este é o grande diferencial da Realiza Construtora, garantindo que você não sofra com barulhos de parede-meia, em lotes privativos a partir de 150m² com amplo quintal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como comprar casa pelo Minha Casa Minha Vida em Itaboraí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basta usar o programa Minha Casa Minha Vida da Caixa Econômica Federal. O Reserva dos Pássaros 2 é totalmente aprovado pela Caixa, permitindo usar o seu saldo do FGTS, contar com subsídios do governo de até R$ 55 mil e juros reduzidos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais opções de lazer o condomínio clube oferece?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O condomínio oferece estrutura completa de resort: piscinas climatizadas (adulto e infantil), academia, salão de festas com churrasqueira, playground, pet place, quadra de esportes, pomar, redário e minimercado autônomo 24 horas."
+      }
+    }
+  ]
+};
+
 export default function ReservaDosPassaros2() {
   const nomeEmpreendimento = "Reserva dos Pássaros 2";
   return (
@@ -94,6 +133,7 @@ export default function ReservaDosPassaros2() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
       

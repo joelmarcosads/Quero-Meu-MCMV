@@ -8,6 +8,45 @@ import { gerarLinkWhatsApp } from '../utils/whatsapp';
 const imgFachada = '/fachada-solar-trindade.webp';
 const imgMapa = '/mapa-solar-trindade.webp';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica localizado o Solar da Trindade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Solar da Trindade está estrategicamente localizado no bairro de Trindade, em São Gonçalo, RJ, oferecendo fácil acesso à infraestrutura local e tranquilidade para sua família."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apartamentos possuem vaga de garagem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento conta com unidades com vaga de garagem, proporcionando mais segurança e praticidade para o seu veículo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona o financiamento para o Solar da Trindade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O financiamento é facilitado e realizado em parceria com a Caixa Econômica Federal. Nossos corretores estão prontos para ajudar na simulação e nas melhores condições para você."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a construtora responsável?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento é um projeto da Tenda, uma empresa com histórico de qualidade e compromisso com o bem-estar dos moradores."
+      }
+    }
+  ]
+};
+
 export default function SolarDaTrindade() {
   const nomeEmpreendimento = "Solar da Trindade";
   return (
@@ -93,6 +132,7 @@ export default function SolarDaTrindade() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
       

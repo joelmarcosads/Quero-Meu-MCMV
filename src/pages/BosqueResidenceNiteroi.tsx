@@ -235,6 +235,45 @@ function Oferta({ claro = false }: { claro?: boolean }) {
 
 type Modal = { tipo?: Tipo } | null;
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um apartamento no Bosque Residence, em Niterói?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os apartamentos do Meu Crescer Niterói | Bosque Residence partem de R$ 324.000. O valor de cada unidade varia conforme a planta, o andar e a posição. Os valores podem sofrer alterações sem prévio aviso; consulte a disponibilidade com o corretor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde fica o Bosque Residence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Av. Desembargador Lima Castro, 245, no Fonseca, em Niterói (RJ), em frente ao Detran. Segundo o book da incorporadora (tempos aproximados de carro, Google Maps), o Prezunic Fonseca fica a 2 minutos, o Hospital Estadual Azevedo Lima a 4 minutos e a Ponte Rio-Niterói a 8 minutos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a construtora do Bosque Residence e como é o financiamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento é da Crescer Incorporadora e Construtora, com financiamento pela CAIXA, sujeito à análise de crédito. O corretor faz a simulação conforme a sua renda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são as plantas e metragens do Bosque Residence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "São apartamentos de 2 quartos, todos com varanda, de 47 m² a 56,30 m², com opções de suíte (51,27 m² e 52 m²). Há também 3 coberturas com suíte: 116 m² com 3 quartos e 140 m² ou 144 m² com 2 quartos."
+      }
+    }
+  ]
+};
+
 export default function BosqueResidenceNiteroi() {
   const [modal, setModal] = useState<Modal>(null);
   const [foto, setFoto] = useState<{ lista: Foto[]; i: number } | null>(null);
@@ -363,6 +402,7 @@ export default function BosqueResidenceNiteroi() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
 
       <Header />

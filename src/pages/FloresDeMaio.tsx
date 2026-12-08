@@ -8,6 +8,45 @@ import { gerarLinkWhatsApp } from '../utils/whatsapp';
 const imgFachada = '/fachada-flores-de-maio.webp';
 const imgMapa = '/mapa-da-localizacao-flores-de-maio.webp';
 
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica localizado o Flores de Maio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Flores de Maio está estrategicamente localizado no bairro de Santo Expedito, em Itaboraí, RJ, oferecendo fácil acesso à infraestrutura local e tranquilidade para sua família."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apartamentos possuem varanda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Flores de Maio oferece apartamentos de 2 quartos com varanda, trazendo mais ventilação, iluminação natural e um espaço a mais para o seu conforto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona o financiamento para o Flores de Maio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O financiamento é facilitado e realizado em parceria com a Caixa Econômica Federal. Nossos corretores estão prontos para ajudar na simulação e nas melhores condições para você."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem é a construtora responsável?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O empreendimento é um projeto da RJ Incorporadora, uma empresa com histórico de qualidade e compromisso com o bem-estar dos moradores."
+      }
+    }
+  ]
+};
+
 export default function FloresDeMaio() {
   const nomeEmpreendimento = "Flores de Maio";
   return (
@@ -93,6 +132,7 @@ export default function FloresDeMaio() {
             }
           ]
         }</script>
+        <script type="application/ld+json">{JSON.stringify(faqPageSchema)}</script>
       </Helmet>
       <Header />
       
