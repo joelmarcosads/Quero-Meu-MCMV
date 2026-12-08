@@ -726,6 +726,195 @@ export default function ResidencialFlorescer() {
           </div>
         </section>
 
+        {/* ══ GALERIA DE AMBIENTES — DEO · SXO · CRO ══════════════════════ */}
+        <section
+          id="galeria"
+          aria-labelledby="galeria-title"
+          className="py-16 bg-slate-950"
+          itemScope
+          itemType="https://schema.org/ImageGallery"
+        >
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <header className="text-center mb-10">
+              <h2
+                id="galeria-title"
+                className="text-3xl sm:text-4xl font-bold text-white mb-3"
+              >
+                Ambientes Decorados
+              </h2>
+              <p className="text-slate-400 text-lg">
+                Renders exclusivos dos interiores do <strong className="text-white">Residencial Florescer</strong> — acabamento e design que você merece
+              </p>
+            </header>
+
+            {/* Grid principal: 2 colunas no mobile, 3 no desktop */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+              {/* 1 — Suíte master: cabeceira iluminada */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/suite-master-florescer.webp"
+                  alt="Suíte master do Residencial Florescer: cabeceira iluminada com sanca dourada, cama casal e criados-mudos em madeira — acabamento premium"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Suíte Master · Cabeceira iluminada
+                </figcaption>
+              </figure>
+
+              {/* 2 — Suíte master: TV + armário espelhado */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/suite-master-tv-florescer.webp"
+                  alt="Suíte master do Residencial Florescer: painel de TV em mármore, armário com espelho e porta para banheiro — decoração sofisticada"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Suíte Master · Painel TV em mármore
+                </figcaption>
+              </figure>
+
+              {/* 3 — Suíte master: cabeceira ângulo contrário */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/suite-master-cabeceira-florescer.webp"
+                  alt="Suíte master do Residencial Florescer: cabeceira estofada com iluminação indireta, armário espelhado e criado-mudo dourado"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Suíte Master · Iluminação indireta
+                </figcaption>
+              </figure>
+
+              {/* 4 — Sala + varanda gourmet (destaque: ocupa 2 colunas no lg) */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group lg:col-span-2" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/sala-varanda-florescer.webp"
+                  alt="Sala de estar integrada à varanda gourmet do Residencial Florescer, São Gonçalo: sofá, TV e vista panorâmica da cidade"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Sala · Integração com varanda gourmet e vista panorâmica
+                </figcaption>
+              </figure>
+
+              {/* 5 — Banheiro suíte */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/banheiro-suite-florescer.webp"
+                  alt="Banheiro da suíte do Residencial Florescer: revestimento em mármore branco, bancada, torneira e box em acabamento dourado"
+                  width={1400} height={787}
+                  loading="lazy" decoding="async"
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Banheiro Suíte · Revestimento em mármore e acabamento dourado
+                </figcaption>
+              </figure>
+
+              {/* 6 — Sala jantar + living */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/sala-jantar-florescer.webp"
+                  alt="Sala de jantar integrada ao living do Residencial Florescer: mesa de vidro, sala de TV com parede ripada e varanda ao fundo"
+                  width={1400} height={787}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Sala de Jantar · Integrada ao living
+                </figcaption>
+              </figure>
+
+              {/* 7 — Sala parede ripada + varanda */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/sala-ripada-florescer.webp"
+                  alt="Living do Residencial Florescer: parede ripada em madeira com TV, sofá e varanda gourmet com vista para São Gonçalo"
+                  width={1400} height={787}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  Living · Parede ripada e varanda com vista
+                </figcaption>
+              </figure>
+
+              {/* 8 — Quarto 2 geométrico */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/quarto2-florescer.webp"
+                  alt="Segundo quarto do Residencial Florescer: decoração geométrica nas paredes, cama de solteiro e janela com vista"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  2º Quarto · Design moderno com janela panorâmica
+                </figcaption>
+              </figure>
+
+              {/* 9 — Quarto 2 janela + vista */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/quarto2-janela-florescer.webp"
+                  alt="Segundo quarto do Residencial Florescer: cama, quadros decorativos e janela com vista para a cidade de São Gonçalo"
+                  width={1280} height={720}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  2º Quarto · Vista para a cidade
+                </figcaption>
+              </figure>
+
+              {/* 10 — Quarto 3 */}
+              <figure className="rounded-xl overflow-hidden shadow-lg bg-slate-900 group lg:col-span-1" itemScope itemType="https://schema.org/ImageObject">
+                <img
+                  src="/quarto3-florescer.webp"
+                  alt="Terceiro quarto do Residencial Florescer: cama de solteiro, cômoda e janela ampla com vista — ideal para filhos ou home office"
+                  width={1400} height={787}
+                  loading="lazy" decoding="async"
+                  className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                  itemProp="contentUrl"
+                />
+                <figcaption className="px-4 py-3 text-sm text-slate-400" itemProp="description">
+                  3º Quarto · Versátil para filhos ou home office
+                </figcaption>
+              </figure>
+
+            </div>
+
+            {/* CTA abaixo da galeria */}
+            <div className="text-center mt-10">
+              <a
+                href="#contato"
+                className="inline-block bg-primary hover:bg-primary/90 text-white font-bold px-8 py-4 rounded-xl text-lg transition-colors shadow-lg"
+                onClick={(e) => { e.preventDefault(); document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' }); }}
+              >
+                Quero conhecer o apartamento decorado →
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* ══ LAZER — SXO: proposta de valor emocional ════════════════════ */}
         <section
           id="lazer"
