@@ -701,94 +701,94 @@ export default function ResidencialFlorescer() {
               </h3>
 
               {/* Grupo 1 — Frente Rua Carlos Gianelli */}
-              <p className="text-sm font-semibold text-primary uppercase tracking-widest mb-3">
+              <p className="text-xs font-bold text-primary uppercase tracking-widest mb-2">
                 Frente para Rua Carlos Gianelli
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
-                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-slate-200 bg-white">
                   <img
                     src="/planta-apt-1-2-florescer.webp"
-                    alt="Plantas 1 e 2 do Residencial Florescer: apartamentos frente Rua Carlos Gianelli — 73 m² (3 quartos) e 65 m² (2 quartos)"
+                    alt="Plantas 1 e 2 — 73 m² e 65 m² frente Rua Carlos Gianelli, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
-                    Apts 1 e 2 · 73 m² (3 qtos) e 65 m² (2 qtos)
+                  <figcaption className="px-3 py-2 text-xs text-slate-500 font-medium border-t border-slate-100">
+                    Apts 1 e 2 · 73 m² / 65 m²
                   </figcaption>
                 </figure>
-                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-slate-200 bg-white">
                   <img
                     src="/planta-apt-3-4-florescer.webp"
-                    alt="Plantas 3 e 4 do Residencial Florescer: apartamentos frente Rua Carlos Gianelli — 65 m² e 73 m² com suíte e varanda gourmet"
+                    alt="Plantas 3 e 4 — 65 m² e 73 m² frente Rua Carlos Gianelli, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
-                    Apts 3 e 4 · 65 m² e 73 m² com varanda gourmet
+                  <figcaption className="px-3 py-2 text-xs text-slate-500 font-medium border-t border-slate-100">
+                    Apts 3 e 4 · 65 m² / 73 m²
                   </figcaption>
                 </figure>
-              </div>
 
-              {/* Grupo 2 — Frente Área de Lazer */}
-              <p className="text-sm font-semibold text-primary uppercase tracking-widest mb-3">
-                Frente para Área de Lazer (Fundo)
-              </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
-                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                {/* Grupo 2 — Frente Área de Lazer (mesma linha no desktop) */}
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-slate-200 bg-white">
                   <img
                     src="/planta-apt-5-6-florescer.webp"
-                    alt="Plantas 5 e 6 do Residencial Florescer: apartamentos frente área de lazer — 60 m² e 65 m²"
+                    alt="Plantas 5 e 6 — 60 m² e 65 m² frente área de lazer, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
-                    Apts 5 e 6 · 60 m² e 65 m²
+                  <figcaption className="px-3 py-2 text-xs text-slate-500 font-medium border-t border-slate-100">
+                    Apts 5 e 6 · 60 m² / 65 m²
                   </figcaption>
                 </figure>
-                <figure className="rounded-2xl overflow-hidden shadow border border-slate-200 bg-white">
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-slate-200 bg-white">
                   <img
                     src="/planta-apt-7-8-florescer.webp"
-                    alt="Plantas 7 e 8 do Residencial Florescer: apartamentos frente área de lazer — 65 m² e 62 m²"
+                    alt="Plantas 7 e 8 — 65 m² e 62 m² frente área de lazer, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-slate-600 font-medium">
-                    Apts 7 e 8 · 65 m² e 62 m²
+                  <figcaption className="px-3 py-2 text-xs text-slate-500 font-medium border-t border-slate-100">
+                    Apts 7 e 8 · 65 m² / 62 m²
                   </figcaption>
                 </figure>
               </div>
 
+              {/* Label lazer — mobile only (no desktop aparece na mesma linha acima) */}
+              <p className="text-xs font-bold text-primary uppercase tracking-widest mb-2 lg:hidden">
+                Frente para Área de Lazer (Fundo)
+              </p>
+
               {/* Grupo 3 — Coberturas */}
-              <p className="text-sm font-semibold text-accent uppercase tracking-widest mb-3">
+              <p className="text-xs font-bold text-amber-600 uppercase tracking-widest mb-2">
                 ★ Coberturas Exclusivas
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                <figure className="rounded-2xl overflow-hidden shadow border border-amber-200 bg-amber-50">
+              <div className="grid grid-cols-2 gap-3">
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-amber-200 bg-amber-50">
                   <img
                     src="/planta-cobertura-1-2-florescer.webp"
-                    alt="Coberturas 1 e 2 do Residencial Florescer: 165 m² e 109 m² de área privativa com terraço e 2 vagas de garagem"
+                    alt="Coberturas 1 e 2 — 165 m² e 109 m² com terraço e 2 vagas, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-amber-800 font-semibold">
-                    Coberturas 1 e 2 · 165 m² e 109 m² — Terraço + 2 vagas
+                  <figcaption className="px-3 py-2 text-xs text-amber-700 font-semibold border-t border-amber-100">
+                    Cob. 1 e 2 · 165 m² / 109 m² — 2 vagas
                   </figcaption>
                 </figure>
-                <figure className="rounded-2xl overflow-hidden shadow border border-amber-200 bg-amber-50">
+                <figure className="rounded-xl overflow-hidden shadow-sm border border-amber-200 bg-amber-50">
                   <img
                     src="/planta-cobertura-3-4-florescer.webp"
-                    alt="Coberturas 3 e 4 do Residencial Florescer: 162 m² e 140 m² de área privativa com terraço privativo e 2 vagas"
+                    alt="Coberturas 3 e 4 — 162 m² e 140 m² com terraço privativo e 2 vagas, Residencial Florescer"
                     width={600} height={400}
                     loading="lazy" decoding="async"
-                    className="w-full h-auto object-contain"
+                    className="w-full h-36 object-contain p-2"
                   />
-                  <figcaption className="px-4 py-3 text-sm text-amber-800 font-semibold">
-                    Coberturas 3 e 4 · 162 m² e 140 m² — Terraço privativo
+                  <figcaption className="px-3 py-2 text-xs text-amber-700 font-semibold border-t border-amber-100">
+                    Cob. 3 e 4 · 162 m² / 140 m² — terraço privativo
                   </figcaption>
                 </figure>
               </div>
