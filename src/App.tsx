@@ -13,6 +13,7 @@ import FloresDeMaio from './pages/FloresDeMaio';
 import SolarDaTrindade from './pages/SolarDaTrindade';
 import ResidencialFlorescer from './pages/ResidencialFlorescer';
 import ConquistaOceanica from './pages/ConquistaOceanica';
+import MinhaCasaMinhaVida from './pages/MinhaCasaMinhaVida';
 import McmvItaborai from './pages/McmvItaborai';
 import McmvSaoGoncalo from './pages/McmvSaoGoncalo';
 import Financiamento from './pages/Financiamento';
@@ -70,6 +71,7 @@ export function AppRoutes() {
         <Route path="/solar-da-trindade" element={<SolarDaTrindade />} />
         <Route path="/residencial-florescer" element={<ResidencialFlorescer />} />
         <Route path="/conquista-oceanica" element={<ConquistaOceanica />} />
+        <Route path="/minha-casa-minha-vida" element={<MinhaCasaMinhaVida />} />
         <Route path="/minha-casa-minha-vida-itaborai" element={<McmvItaborai />} />
         <Route path="/minha-casa-minha-vida-sao-goncalo" element={<McmvSaoGoncalo />} />
         <Route path="/financiamento-minha-casa-minha-vida" element={<Financiamento />} />

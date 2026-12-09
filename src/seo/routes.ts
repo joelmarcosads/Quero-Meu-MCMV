@@ -7,6 +7,17 @@ import { FAQ_IMPERIO, IMPERIO_AVISO_PRECO, IMPERIO_PRECO_A_PARTIR } from '../dat
 import { FAQ_OPEN, OPEN_AVISO_PRECO, OPEN_PRECO_A_PARTIR } from '../data/niteroiOpen';
 import { FAQ_GREEN, GREEN_AVISO_PRECO, GREEN_PRECO_A_PARTIR } from '../data/greenOpen';
 import { FAQ_GL, GL_AVISO_PRECO, GL_PRECO_A_PARTIR } from '../data/greenLife';
+import {
+  FAQ_MCMV_PROGRAMA,
+  MCMV_DATA_ISO,
+  MCMV_DESCRIPTION,
+  MCMV_FONTE_AGENCIA_GOV,
+  MCMV_FONTE_PORTARIA,
+  MCMV_H1,
+  MCMV_OG_SRC,
+  MCMV_PATH,
+  MCMV_TITLE,
+} from '../data/mcmvPrograma';
 
 export interface FaqItem {
   question: string;
@@ -51,6 +62,12 @@ export interface SeoRoute {
   breadcrumbs?: Array<{ name: string; path: string }>;
   faqs?: FaqItem[];
   development?: DevelopmentDetails;
+  /** Arquivo-chave em scripts/og-images.json para a imagem OG (quando a rota não tem `development.image`) */
+  ogImageSrc?: string;
+  /** Coordenadas e município para as meta geo.* (injetadas no HTML estático pelo prerender) */
+  geo?: { lat: number; lng: number; placename: string };
+  /** Nós JSON-LD adicionais inseridos no @graph da página */
+  extraSchema?: object[];
 }
 
 export const CANONICAL_DOMAIN = 'https://queromeumcmv.com.br';
@@ -158,6 +175,41 @@ export const ROUTES: SeoRoute[] = [
       {
         question: 'Quanto tempo demora a aprovação do banco?',
         answer: 'O tempo de análise costuma ser rápido. Eu ajudo você a organizar tudo. Com a documentação completa em mãos, a análise do crédito pela Caixa Econômica costuma ter a resposta preliminar em até 48 horas úteis (prazo médio que pode variar conforme a demanda do banco).',
+      },
+    ],
+  },
+  {
+    path: MCMV_PATH,
+    title: MCMV_TITLE,
+    description: MCMV_DESCRIPTION,
+    h1: MCMV_H1,
+    schemaType: 'WebPage',
+    priority: '0.9',
+    changefreq: 'monthly',
+    ogImageSrc: MCMV_OG_SRC,
+    geo: { lat: -22.7667, lng: -42.8619, placename: 'Itaboraí' },
+    breadcrumbs: [
+      { name: 'Início', path: '/' },
+      { name: 'Minha Casa Minha Vida', path: MCMV_PATH },
+    ],
+    faqs: FAQ_MCMV_PROGRAMA,
+    extraSchema: [
+      {
+        '@type': 'WebPage',
+        '@id': `${CANONICAL_DOMAIN}${MCMV_PATH}#webpage`,
+        url: `${CANONICAL_DOMAIN}${MCMV_PATH}`,
+        name: MCMV_TITLE,
+        description: MCMV_DESCRIPTION,
+        inLanguage: 'pt-BR',
+        isPartOf: { '@id': `${CANONICAL_DOMAIN}/#website` },
+        about: { '@type': 'Thing', name: 'Programa Minha Casa Minha Vida' },
+        author: { '@id': `${CANONICAL_DOMAIN}/#joel-marcos` },
+        publisher: { '@id': `${CANONICAL_DOMAIN}/#organization` },
+        dateModified: MCMV_DATA_ISO,
+        citation: [
+          { '@type': 'CreativeWork', name: 'Portaria MCID nº 333, de 30 de março de 2026', url: MCMV_FONTE_PORTARIA },
+          { '@type': 'CreativeWork', name: 'Agência Gov: Portaria atualiza limites de renda do Minha Casa, Minha Vida', url: MCMV_FONTE_AGENCIA_GOV },
+        ],
       },
     ],
   },
@@ -1680,6 +1732,11 @@ export function buildSchemaGraph(route: SeoRoute): object {
     }
 
     graph.push(complexObj);
+  }
+
+  // Nós adicionais definidos pela rota (ex.: WebPage com fontes e data de revisão)
+  if (route.extraSchema && route.extraSchema.length > 0) {
+    graph.push(...route.extraSchema);
   }
 
   // FAQPage: single block for the page if FAQs exist (FASE 5.3)

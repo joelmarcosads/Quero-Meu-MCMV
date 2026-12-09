@@ -16,7 +16,7 @@ const OG_DEFAULT_SRC = 'capa-site-quero-meu-mcmv-open-graph.webp';
 function resolveOgImage(route, domain) {
   const src = route.development && route.development.image
     ? String(route.development.image).split('/').pop()
-    : OG_DEFAULT_SRC;
+    : route.ogImageSrc || OG_DEFAULT_SRC;
   const og = OG_IMAGES[src] || OG_IMAGES[OG_DEFAULT_SRC];
   return { url: `${domain}/${og.file}`, width: og.width, height: og.height };
 }
@@ -239,6 +239,19 @@ async function runPrerender() {
       /<\/head>/i,
       () => `  <meta name="robots" content="${robotsContent}" />\n</head>`
     );
+
+    // Meta geo.* (SEO Local): só nas rotas que declaram `geo` em src/seo/routes.ts
+    if (route.geo) {
+      const { lat, lng, placename } = route.geo;
+      pageHtml = pageHtml.replace(
+        /<\/head>/i,
+        () =>
+          `  <meta name="geo.region" content="BR-RJ" />\n` +
+          `  <meta name="geo.placename" content="${escapeAttr(placename)}" />\n` +
+          `  <meta name="geo.position" content="${lat};${lng}" />\n` +
+          `  <meta name="ICBM" content="${lat}, ${lng}" />\n</head>`
+      );
+    }
 
     // JSON-LD Schema.org block
     if (!route.noindex) {

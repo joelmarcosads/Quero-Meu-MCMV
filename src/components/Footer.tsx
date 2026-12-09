@@ -46,6 +46,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <Link to="/minha-casa-minha-vida" className="text-sm hover:text-white transition-colors flex items-center">
+                  <ChevronRight className="w-4 h-4 mr-1 text-slate-400" /> Como funciona o MCMV
+                </Link>
+              </li>
+              <li>
                 <Link to="/minha-casa-minha-vida-itaborai" className="text-sm hover:text-white transition-colors flex items-center">
                   <ChevronRight className="w-4 h-4 mr-1 text-slate-400" /> MCMV Itaboraí
                 </Link>

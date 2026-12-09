@@ -14,6 +14,12 @@
 
   <!-- ── Hubs de Cidade ─────────────────────────────────────────── -->
   <url>
+    <loc>https://queromeumcmv.com.br/minha-casa-minha-vida</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
