@@ -150,6 +150,28 @@ export default function MinhaCasaMinhaVida() {
               <p className="mt-3 text-xs text-blue-200 text-center">
                 Simulação preliminar. Aprovação de crédito e condições dependem da análise da Caixa Econômica Federal.
               </p>
+
+              <div className="hidden lg:block mt-6 rounded-2xl border border-white/15 bg-white/5 p-5">
+                <h2 className="text-base font-bold text-white">O que acontece depois que você envia</h2>
+                <ol className="mt-3 space-y-3 text-sm text-blue-100">
+                  <li className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-orange-300 text-xs font-bold text-slate-900" aria-hidden="true">1</span>
+                    <span>O corretor analisa seu perfil: renda familiar, FGTS e cidade de interesse.</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-orange-300 text-xs font-bold text-slate-900" aria-hidden="true">2</span>
+                    <span>Você recebe a simulação com os imóveis que cabem no seu orçamento.</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-orange-300 text-xs font-bold text-slate-900" aria-hidden="true">3</span>
+                    <span>Se fizer sentido, ele orienta os documentos e os próximos passos com a Caixa.</span>
+                  </li>
+                </ol>
+                <p className="mt-4 flex items-center gap-2 border-t border-white/15 pt-3 text-xs text-blue-200">
+                  <CheckCircle2 className="h-4 w-4 flex-shrink-0 text-orange-300" aria-hidden="true" />
+                  Sem compromisso e sem custo. Seus dados seguem a LGPD.
+                </p>
+              </div>
             </div>
 
             <div className="order-3 lg:col-start-1 lg:row-start-2 self-end">
