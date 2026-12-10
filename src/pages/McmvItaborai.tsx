@@ -5,6 +5,7 @@ import LeadForm from '../components/LeadForm';
 import { CheckCircle2, MapPin, TrendingDown, Home, Clock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AuthorProfile from '../components/AuthorProfile';
+import type { ComponentProps } from 'react';
 
 /* ─────────────────────────────────────────────
    JSON-LD Schema Graph (DEO)
@@ -190,6 +191,13 @@ const empreendimentos = [
     link: '/solar-manilha-itaborai',
   },
 ];
+
+// Solar de Manilha é um HTML estático (public/), fora do React Router:
+// precisa de carregamento completo, senão o <Link> cai na tela de "Página não encontrada".
+const PAGINAS_ESTATICAS = ['/solar-manilha-itaborai'];
+function PaginaLink({ to, ...props }: ComponentProps<typeof Link> & { to: string }) {
+  return PAGINAS_ESTATICAS.includes(to) ? <a href={to} {...props} /> : <Link to={to} {...props} />;
+}
 
 export default function McmvItaborai() {
   return (
@@ -425,9 +433,9 @@ export default function McmvItaborai() {
                       className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}
                     >
                       <td className="p-4 font-bold text-slate-900">
-                        <Link to={e.link} className="hover:text-primary transition-colors">
+                        <PaginaLink to={e.link} className="hover:text-primary transition-colors">
                           {e.nome}
-                        </Link>
+                        </PaginaLink>
                       </td>
                       <td className="p-4 text-slate-600">
                         <span className="flex items-center gap-1">
@@ -444,12 +452,12 @@ export default function McmvItaborai() {
                       </td>
                       <td className="p-4 text-center">
                         <div className="flex flex-col gap-2 items-center">
-                          <Link
+                          <PaginaLink
                             to={e.link}
                             className="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-full hover:bg-blue-700 transition-colors whitespace-nowrap"
                           >
                             Ver detalhes
-                          </Link>
+                          </PaginaLink>
                           <a
                             href="#simulacao"
                             className="bg-accent text-white text-xs font-bold px-3 py-1.5 rounded-full hover:bg-orange-600 transition-colors whitespace-nowrap"
@@ -493,12 +501,12 @@ export default function McmvItaborai() {
                     <p className="text-slate-700 text-sm leading-relaxed">{e.destaque}</p>
                   </div>
                   <div className="p-4 border-t border-slate-100 flex flex-col gap-2">
-                    <Link
+                    <PaginaLink
                       to={e.link}
                       className="bg-primary text-white text-sm font-bold py-2 rounded-xl text-center hover:bg-blue-700 transition-colors"
                     >
                       Ver plantas e condições
-                    </Link>
+                    </PaginaLink>
                     <a
                       href="#simulacao"
                       className="bg-accent text-white text-sm font-bold py-2 rounded-xl text-center hover:bg-orange-600 transition-colors"
@@ -608,9 +616,9 @@ export default function McmvItaborai() {
                   farmácia, escolas e transporte. Opções de apartamento com{' '}
                   <strong>garden exclusivo</strong>.
                 </p>
-                <Link to="/solar-manilha-itaborai" className="text-primary font-semibold text-sm hover:underline">
+                <PaginaLink to="/solar-manilha-itaborai" className="text-primary font-semibold text-sm hover:underline">
                   Ver Solar de Manilha →
-                </Link>
+                </PaginaLink>
               </div>
             </div>
           </div>
