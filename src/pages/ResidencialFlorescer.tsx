@@ -254,11 +254,6 @@ const schemaLD = JSON.stringify({
       description: 'Especialista em Minha Casa Minha Vida em São Gonçalo, Itaboraí e Niterói-RJ.',
       publisher: { '@id': 'https://queromeumcmv.com.br/#corretor' },
       inLanguage: 'pt-BR',
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: 'https://queromeumcmv.com.br/?s={search_term_string}',
-        'query-input': 'required name=search_term_string',
-      },
     },
   ],
 });

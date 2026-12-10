@@ -55,12 +55,7 @@ export default function Home() {
               "name": "Quero Meu MCMV",
               "description": "Especialista em Minha Casa Minha Vida em Itaboraí, São Gonçalo, Niterói e Maricá-RJ",
               "publisher": { "@id": "https://queromeumcmv.com.br/#agent" },
-              "inLanguage": "pt-BR",
-              "potentialAction": {
-                "@type": "SearchAction",
-                "target": { "@type": "EntryPoint", "urlTemplate": "https://queromeumcmv.com.br/?q={search_term_string}" },
-                "query-input": "required name=search_term_string"
-              }
+              "inLanguage": "pt-BR"
             },
             {
               "@type": "RealEstateAgent",
