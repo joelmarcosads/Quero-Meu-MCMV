@@ -56,7 +56,7 @@ export const GOLDEN_VILLE_IMAGES = {
   },
   "planta-2q-a": {
     "width": 1200,
-    "height": 968,
+    "height": 1137,
     "widths": [
       360,
       768,

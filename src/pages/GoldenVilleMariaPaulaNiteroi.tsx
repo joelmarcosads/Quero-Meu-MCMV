@@ -103,6 +103,7 @@ const RESUMO: Array<{ rotulo: string; valor: string }> = [
   { rotulo: 'Incorporação e construção', valor: GV_INCORPORADORA },
   { rotulo: 'Torre', valor: 'Única, com 104 apartamentos (8 por andar) e 2 elevadores' },
   { rotulo: 'Lazer', valor: 'Piscina, academia, espaço gourmet, salão de festas e sala de reunião' },
+  { rotulo: 'Segurança', valor: 'Condomínio fechado com portaria 24h' },
   { rotulo: 'Preço inicial', valor: `A partir de ${GV_PRECO_TEXTO}*` },
 ];
 
@@ -270,6 +271,19 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   </li>
                 </ol>
               </div>
+              <ul className="hidden lg:grid mt-4 grid-cols-2 gap-3 text-sm">
+                {[
+                  ['Torre única', '104 apartamentos'],
+                  ['Garagem', '1 vaga por apartamento'],
+                  ['Lazer', 'Piscina, academia e gourmet'],
+                  ['Incorporação', GV_INCORPORADORA],
+                ].map(([t, v]) => (
+                  <li key={t} className="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
+                    <p className="text-[11px] font-semibold uppercase tracking-wide text-orange-300">{t}</p>
+                    <p className="font-semibold text-white leading-snug">{v}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="order-3 lg:col-start-1 lg:row-start-2 self-end">
@@ -287,15 +301,21 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
         {/* ───────── RESUMO (resposta rápida) ───────── */}
         <section id="resumo" className="py-12 md:py-16" aria-labelledby="titulo-resumo">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-8 lg:gap-12 items-start">
+            <div className="lg:col-span-2">
             <h2 id="titulo-resumo" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
               Golden Ville Residence em resumo
             </h2>
-            <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
+            <p className="mt-3 text-slate-700 leading-relaxed">
               O Golden Ville Residence é um condomínio fechado, em torre única, de 104 apartamentos de 2 quartos, sendo 1 suíte, com varanda e 1 vaga por apartamento, na Rua
               Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói. A incorporação e a construção são do {GV_INCORPORADORA}. Os apartamentos partem de {GV_PRECO_TEXTO}*.
             </p>
-            <dl className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <p className="mt-3 text-xs text-slate-600">{GV_AVISO_PRECO}</p>
+            <a href="#formulario" onClick={() => trackCta('resumo')} className={`${cta} mt-6 px-6 py-3.5`}>
+              Quero consultar as unidades <ArrowRight className="w-5 h-5" aria-hidden="true" />
+            </a>
+            </div>
+            <dl className="lg:col-span-3 grid sm:grid-cols-2 gap-3">
               {RESUMO.map((r) => (
                 <div key={r.rotulo} className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
                   <dt className="text-xs font-semibold uppercase tracking-wide text-slate-600">{r.rotulo}</dt>
@@ -303,10 +323,6 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 </div>
               ))}
             </dl>
-            <p className="mt-3 text-xs text-slate-600">{GV_AVISO_PRECO}</p>
-            <a href="#formulario" onClick={() => trackCta('resumo')} className={`${cta} mt-6 px-6 py-3.5`}>
-              Quero consultar as unidades <ArrowRight className="w-5 h-5" aria-hidden="true" />
-            </a>
           </div>
         </section>
 
@@ -320,7 +336,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Espaço para cada um ter o seu canto e um lugar para a família se reunir. Veja como os apartamentos foram imaginados.
             </p>
 
-            <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
               {DIFERENCIAIS.map(({ icon: Icon, titulo, texto }) => (
                 <li key={titulo} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
                   <Icon className="w-7 h-7 text-accent-dark" aria-hidden="true" />
@@ -423,11 +439,11 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
         {/* ───────── FICHA TÉCNICA ───────── */}
         <section id="ficha-tecnica" className="py-12 md:py-16" aria-labelledby="titulo-ficha">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-ficha" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
               Ficha técnica do Golden Ville Residence
             </h2>
-            <ul className="mt-6 grid sm:grid-cols-2 gap-3 text-slate-800">
+            <ul className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-slate-800">
               {[
                 'Torre única, com 104 apartamentos',
                 '8 apartamentos por andar e 2 elevadores',
@@ -461,7 +477,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Piscina, academia, espaço gourmet, salão de festas e sala de reunião para o fim de semana, a rotina de treino, as comemorações e o trabalho em casa.
             </p>
 
-            <div className="mt-8 grid sm:grid-cols-2 gap-5">
+            <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-6 gap-5">
               {[
                 {
                   icon: Waves,
@@ -498,13 +514,13 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   foto: 'salao-de-festas' as const,
                   alt: 'Salão de festas do Golden Ville Residence, com sofás, poltronas e mesas de madeira (perspectiva ilustrativa)',
                 },
-              ].map(({ icon: Icon, titulo, texto, foto, alt }) => (
-                <article key={titulo} className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+              ].map(({ icon: Icon, titulo, texto, foto, alt }, idx) => (
+                <article key={titulo} className={`rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm ${idx < 3 ? 'lg:col-span-2' : 'lg:col-span-3'}`}>
                   <Foto
                     name={foto}
                     alt={alt}
                     sizes="(min-width: 1024px) 560px, (min-width: 640px) 45vw, calc(100vw - 32px)"
-                    className="w-full h-auto"
+                    className="w-full h-auto aspect-[3/2] object-cover"
                   />
                   <div className="p-5">
                     <h3 className="flex items-center gap-2 font-bold text-slate-900 text-lg">
@@ -516,27 +532,13 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               ))}
             </div>
 
-            <div className="mt-5 grid sm:grid-cols-2 gap-5">
-              <Foto
-                name="espaco-gourmet-mesas"
-                alt="Mesas redondas e cadeiras no espaço gourmet do Golden Ville Residence (perspectiva ilustrativa)"
-                sizes="(min-width: 1024px) 560px, (min-width: 640px) 45vw, calc(100vw - 32px)"
-                className="w-full h-auto rounded-2xl shadow"
-              />
-              <Foto
-                name="salao-vista-playground"
-                alt="Salão do Golden Ville Residence com parede de vidro aberta para a área externa (perspectiva ilustrativa)"
-                sizes="(min-width: 1024px) 560px, (min-width: 640px) 45vw, calc(100vw - 32px)"
-                className="w-full h-auto rounded-2xl shadow"
-              />
-            </div>
             <p className="mt-3 text-xs text-slate-600">Imagens ilustrativas (perspectivas artísticas).</p>
           </div>
         </section>
 
         {/* ───────── LOCALIZAÇÃO ───────── */}
         <section id="localizacao" className="py-12 md:py-16 bg-white" aria-labelledby="titulo-localizacao">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-localizacao" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
               Maria Paula: comércio no trevo, a 10 km da Ponte Rio-Niterói
             </h2>
@@ -631,7 +633,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
         {/* ───────── PERGUNTAS FREQUENTES ───────── */}
         <section id="duvidas" className="py-12 md:py-16 bg-white" aria-labelledby="titulo-duvidas">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-duvidas" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
               Perguntas frequentes sobre o Golden Ville Residence
             </h2>
@@ -668,12 +670,12 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
         {/* ───────── CORRETOR ───────── */}
         <section id="corretor" className="py-12 md:py-16" aria-labelledby="titulo-corretor">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center sm:items-start gap-6">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div className="rounded-2xl border border-slate-200 bg-white p-6 md:p-10 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6 md:gap-10">
             <ResponsivePicture
               name="joel-marcos-corretor"
               alt="Joel Marcos, corretor de imóveis especialista em Minha Casa Minha Vida em Itaboraí-RJ, CRECI 39.583F"
               sizes="160px"
-              className="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl object-cover flex-shrink-0"
+              className="w-32 h-32 sm:w-44 sm:h-44 rounded-2xl object-cover flex-shrink-0"
             />
             <div>
               <h2 id="titulo-corretor" className="text-2xl font-extrabold text-slate-900 tracking-tight">
@@ -690,18 +692,18 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 </Link>
               </p>
             </div>
-          </div>
+          </div></div>
         </section>
 
         {/* ───────── CTA FINAL ───────── */}
         <section id="cta-final" className="py-12 md:py-16 bg-primary-dark text-white" aria-labelledby="titulo-cta-final">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-center">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-center">
             <figure className="order-2 md:order-1">
               <Foto
-                name="fachada"
+                name="fachada-hero"
                 alt="Fachada do Golden Ville Residence, edifício com varandas em Maria Paula, Niterói (perspectiva ilustrativa)"
-                sizes="(min-width: 768px) 320px, 70vw"
-                className="w-full max-w-[18rem] md:max-w-xs h-auto rounded-2xl mx-auto"
+                sizes="(min-width: 768px) 540px, calc(100vw - 32px)"
+                className="w-full h-auto rounded-2xl shadow-lg"
               />
             </figure>
             <div className="order-1 md:order-2">
@@ -721,7 +723,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
         {/* ───────── CONTINUE EXPLORANDO ───────── */}
         <section className="py-10" aria-labelledby="titulo-explorar">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-explorar" className="text-xl font-extrabold text-slate-900 tracking-tight">
               Continue explorando
             </h2>
