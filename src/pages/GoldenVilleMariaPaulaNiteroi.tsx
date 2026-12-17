@@ -194,8 +194,17 @@ export default function GoldenVilleMariaPaulaNiteroi() {
 
       <main id="main-content" className="flex-grow bg-slate-50">
         {/* ───────── 1ª DOBRA ───────── */}
-        <section id="topo-golden" className="bg-primary-dark text-white" aria-labelledby="titulo-principal">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-12 grid lg:grid-cols-2 gap-x-12 gap-y-5 md:gap-y-6">
+        <section id="topo-golden" className="relative overflow-hidden bg-primary-dark text-white" aria-labelledby="titulo-principal">
+          <Foto
+            name="fachada-hero"
+            alt="Fachada do Golden Ville Residence, com varandas e a entrada do condomínio em Maria Paula, Niterói (perspectiva ilustrativa)"
+            sizes="(min-width: 1024px) 100vw, 360px"
+            priority
+            className="max-lg:hidden absolute inset-0 w-full h-full object-cover object-bottom"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary-dark/95 via-primary-dark/75 to-primary-dark/25 max-lg:bg-primary-dark/80" aria-hidden="true" />
+          <p className="absolute bottom-2 right-4 z-10 text-[11px] text-blue-100/80">Perspectiva ilustrativa.</p>
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-12 grid lg:grid-cols-2 gap-x-12 gap-y-5 md:gap-y-6 lg:items-center">
             <div className="order-1 lg:col-start-1 lg:row-start-1">
               <p className="text-xs sm:text-sm font-semibold uppercase tracking-wide text-orange-300 mb-2 sm:mb-3">
                 <span className="sm:hidden">Maria Paula · Niterói-RJ</span>
@@ -234,7 +243,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               </div>
             </div>
 
-            <div id="formulario" className="order-2 lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-24 text-slate-900">
+            <div id="formulario" className="order-2 lg:col-start-2 lg:row-start-1 scroll-mt-24 text-slate-900">
               <LeadForm
                 confirmarGravacao
                 empreendimento={GV_EMPREENDIMENTO}
@@ -250,7 +259,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 Atendimento gratuito e sem compromisso. Aprovação de crédito e condições dependem da análise da Caixa Econômica Federal.
               </p>
 
-              <div className="hidden lg:block mt-6 rounded-2xl border border-white/15 bg-white/5 p-7 text-white">
+              <div className="hidden lg:block mt-6 rounded-2xl border border-white/20 bg-primary-dark/85 backdrop-blur-sm p-7 text-white">
                 <h2 className="text-lg font-bold">O que acontece depois que você envia</h2>
                 <ol className="mt-4 space-y-4 text-base text-blue-100">
                   <li className="flex items-start gap-3">
@@ -267,17 +276,6 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   </li>
                 </ol>
               </div>
-            </div>
-
-            <div className="order-3 lg:col-start-1 lg:row-start-2 self-end">
-              <Foto
-                name="fachada-hero"
-                alt="Fachada do Golden Ville Residence, com varandas e a entrada do condomínio em Maria Paula, Niterói (perspectiva ilustrativa)"
-                sizes="(min-width: 1024px) 560px, calc(100vw - 32px)"
-                priority
-                className="w-full h-auto lg:aspect-[3/2] lg:object-cover lg:object-bottom rounded-2xl shadow-lg"
-              />
-              <p className="mt-1.5 text-[11px] text-blue-200">Perspectiva ilustrativa.</p>
             </div>
           </div>
         </section>
