@@ -1,0 +1,10 @@
+{
+  "slug": "golden-ville",
+  "exportName": "GOLDEN_VILLE_IMAGES",
+  "manifestFile": "src/data/goldenVilleImages.ts",
+  "widths": [360, 768, 1200],
+  "derived": [
+    { "name": "fachada-hero", "from": "fachada.jpg", "ratio": [16, 10], "position": "bottom" }
+  ],
+  "og": { "file": "og/og-golden-ville.jpg", "from": "fachada.jpg", "position": "bottom" }
+}

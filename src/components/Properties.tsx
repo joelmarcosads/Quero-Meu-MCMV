@@ -20,6 +20,7 @@ const imgImperio = '/imperio-do-ouro-sg-portaria-800.webp';
 const imgOpen = '/niteroi-open-residencial-fachada-800.webp';
 const imgGreen = '/green-open-residencial-niteroi-fachada-800.webp';
 const imgGreenLife = '/green-life-niteroi-fachada-800.webp';
+const imgGoldenVille = '/img/golden-ville/fachada-hero-768.webp';
 
 type Property = {
   id: number;
@@ -216,6 +217,17 @@ const PROPERTIES: Property[] = [
     features: { bed: 2, bedText: "2 Quartos — com e sem suíte; garden", car: 1, carText: "Consulte vaga disponível", leisure: true, security: true },
     priceCondition: "A partir de R$ 350 mil* — consulte disponibilidade",
     slug: "/green-life-niteroi"
+  },
+  {
+    id: 19,
+    name: "Golden Ville Residence",
+    location: "Maria Paula, Niterói - RJ",
+    image: imgGoldenVille,
+    imageAlt: "Fachada do Golden Ville Residence, em Maria Paula, Niterói — apartamentos de 2 quartos com suíte e varanda (perspectiva ilustrativa)",
+    badges: ["104 unidades", "Condomínio fechado"],
+    features: { bed: 2, bedText: "2 Quartos c/ Suíte e Varanda", car: 0, carText: "Consulte as vagas", leisure: true, security: true },
+    priceCondition: "A partir de R$ 297 mil* — consulte disponibilidade",
+    slug: "/golden-ville-maria-paula-niteroi"
   },
   {
     id: 8,

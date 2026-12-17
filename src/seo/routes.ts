@@ -8,6 +8,17 @@ import { FAQ_OPEN, OPEN_AVISO_PRECO, OPEN_PRECO_A_PARTIR } from '../data/niteroi
 import { FAQ_GREEN, GREEN_AVISO_PRECO, GREEN_PRECO_A_PARTIR } from '../data/greenOpen';
 import { FAQ_GL, GL_AVISO_PRECO, GL_PRECO_A_PARTIR } from '../data/greenLife';
 import {
+  FAQ_GV,
+  GV_AMENIDADES,
+  GV_AVISO_PRECO,
+  GV_DESCRIPTION,
+  GV_H1,
+  GV_OG_IMAGE,
+  GV_PATH,
+  GV_PRECO_A_PARTIR,
+  GV_TITLE,
+} from '../data/goldenVille';
+import {
   FAQ_MCMV_PROGRAMA,
   MCMV_DATA_ISO,
   MCMV_DESCRIPTION,
@@ -822,6 +833,35 @@ export const ROUTES: SeoRoute[] = [
       ],
     },
     faqs: FAQ_GL.map((f) => ({ question: f.pergunta, answer: f.resposta })),
+  },
+  {
+    path: GV_PATH,
+    title: GV_TITLE,
+    description: GV_DESCRIPTION,
+    h1: GV_H1,
+    schemaType: 'ApartmentComplex',
+    priority: '0.9',
+    changefreq: 'weekly',
+    breadcrumbs: [
+      { name: 'Início', path: '/' },
+      { name: 'Imóveis em Niterói', path: '/niteroirj' },
+      { name: 'Golden Ville Residence', path: GV_PATH },
+    ],
+    development: {
+      name: 'Golden Ville Residence',
+      addressLocality: 'Niterói',
+      addressRegion: 'RJ',
+      neighborhood: 'Rua Frederico Malesherbes Figueredo, Maria Paula',
+      numberOfBedrooms: 2,
+      image: GV_OG_IMAGE,
+      commercialCondition: 'Preço a partir de R$ 297.000 · consulte a disponibilidade com o corretor',
+      url: `https://queromeumcmv.com.br${GV_PATH}`,
+      priceFrom: GV_PRECO_A_PARTIR,
+      priceNote: GV_AVISO_PRECO,
+      numberOfUnits: 104,
+      amenities: GV_AMENIDADES,
+    },
+    faqs: FAQ_GV.map((f) => ({ question: f.pergunta, answer: f.resposta })),
   },
   {
     path: '/mirante-boa-vista',

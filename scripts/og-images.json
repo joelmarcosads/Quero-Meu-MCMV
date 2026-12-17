@@ -98,5 +98,10 @@
     "file": "og/og-mcmv-programa.jpg",
     "width": 1200,
     "height": 630
+  },
+  "og-golden-ville.jpg": {
+    "file": "og/og-golden-ville.jpg",
+    "width": 1200,
+    "height": 630
   }
 }
