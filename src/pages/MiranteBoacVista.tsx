@@ -658,10 +658,10 @@ export default function MiranteBoacVista() {
           <div className="flex flex-wrap justify-center gap-3">
             {[
               { href: '/minha-casa-minha-vida-sao-goncalo', label: 'MCMV Rio de Janeiro' },
-              { href: '/subsidio-mcmv', label: 'Como funciona o subsídio' },
-              { href: '/fgts-mcmv', label: 'Usar FGTS na entrada' },
-              { href: '/documentos-mcmv', label: 'Documentos necessários' },
-              { href: '/financiamento-mcmv', label: 'Simulação de financiamento' },
+              { href: '/subsidio-minha-casa-minha-vida', label: 'Como funciona o subsídio' },
+              { href: '/fgts-minha-casa-minha-vida', label: 'Usar FGTS na entrada' },
+              { href: '/documentos-minha-casa-minha-vida', label: 'Documentos necessários' },
+              { href: '/financiamento-minha-casa-minha-vida', label: 'Simulação de financiamento' },
             ].map((link) => (
               <a key={link.href} href={link.href}
                 className="text-sm bg-slate-100 hover:bg-primary hover:text-white text-slate-700 font-medium px-4 py-2 rounded-full border border-slate-200 transition-colors">

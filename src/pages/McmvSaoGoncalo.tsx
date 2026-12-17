@@ -75,7 +75,7 @@ export default function McmvSaoGoncalo() {
               "@type": "Apartment",
               "name": "Minha Casa Minha Vida em São Gonçalo",
               "description": "Apartamentos Minha Casa Minha Vida em São Gonçalo-RJ. Entrada facilitada, subsídio e financiamento CEF.",
-              "url": "https://queromeumcmv.com.br/mcmv-sao-goncalo",
+              "url": "https://queromeumcmv.com.br/minha-casa-minha-vida-sao-goncalo",
               "image": "https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp",
               "numberOfRooms": "2 quartos",
               "floorSize": {
@@ -118,7 +118,7 @@ export default function McmvSaoGoncalo() {
               "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
                 {"@type": "ListItem", "position": 2, "name": "São Gonçalo", "item": "https://queromeumcmv.com.br/"},
-                {"@type": "ListItem", "position": 3, "name": "Minha Casa Minha Vida em São Gonçalo", "item": "https://queromeumcmv.com.br/mcmv-sao-goncalo"}
+                {"@type": "ListItem", "position": 3, "name": "Minha Casa Minha Vida em São Gonçalo", "item": "https://queromeumcmv.com.br/minha-casa-minha-vida-sao-goncalo"}
               ]
             }
           ]

@@ -82,7 +82,7 @@ export default function CaptacaoDeImoveis() {
             },
             {
               "@type": "BreadcrumbList",
-              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Captação de Imóveis","item":"https://queromeumcmv.com.br/captacao-de-imoveis"}]
+              "itemListElement": [{"@type":"ListItem","position":1,"name":"Início","item":"https://queromeumcmv.com.br/"}, {"@type":"ListItem","position":2,"name":"Captação de Imóveis","item":"https://queromeumcmv.com.br/captacaodeimoveis"}]
             }
           ]
         })}</script>
