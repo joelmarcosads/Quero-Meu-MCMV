@@ -7,7 +7,7 @@ const WHATSAPP_URL =
 const FAQS = [
   {
     id: 1,
-    q: "Qual a renda mínima para comprar pelo Minha Casa Minha Vida em 2026?",
+    q: "Qual a renda mínima para comprar pelo Minha Casa Minha Vida em 2027?",
     a: "O programa atende famílias com renda bruta mensal a partir de R$ 2.500 (Faixa 1) até R$ 13.000 (Faixa 4). Quanto menor a renda, maior o subsídio — que pode chegar a R$ 55 mil, valor que você recebe e não precisa devolver. Se você tem dúvida sobre em qual faixa se encaixa, faça a simulação gratuita: Joel Marcos calcula na hora."
   },
   {

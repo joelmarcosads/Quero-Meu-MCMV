@@ -31,7 +31,7 @@ export default function McmvHighlights() {
         
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-4 tracking-tight">
-            Por que o <span className="text-orange-300 underline decoration-4 underline-offset-4">Minha Casa Minha Vida</span> é a melhor decisão financeira que sua família pode tomar em 2026
+            Por que o <span className="text-orange-300 underline decoration-4 underline-offset-4">Minha Casa Minha Vida</span> é a melhor decisão financeira que sua família pode tomar em 2027
           </h2>
           <p className="text-lg text-blue-100 text-center">
             As regras ampliadas colocam o apartamento próprio ao alcance de quem parecia longe. Veja o que mudou — e como isso beneficia você.

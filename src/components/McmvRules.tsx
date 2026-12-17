@@ -29,7 +29,7 @@ export default function McmvRules() {
           >
             {/* H2 — AEO: pergunta que o comprador digita (ou fala) */}
             <h2 className="text-3xl md:text-4xl font-extrabold mb-6 tracking-tight leading-tight">
-              Quem pode comprar pelo Minha Casa Minha Vida em 2026?{' '}
+              Quem pode comprar pelo Minha Casa Minha Vida em 2027?{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-orange-400">Sua família pode se qualificar</span>
             </h2>
 
@@ -41,7 +41,7 @@ export default function McmvRules() {
             {/* Prova social + urgência */}
             <div className="bg-slate-800/80 border border-slate-700/50 rounded-2xl p-6 mb-8 shadow-inner shadow-slate-900/50">
               <p className="text-slate-200 leading-relaxed">
-                Com as <strong className="text-white">regras ampliadas de 2026</strong>, famílias com renda de até R$ 13.000 mensais podem participar. Quanto antes você simular, mais tempo tem para aproveitar os lotes disponíveis nos lançamentos de São Gonçalo, Niterói e Maricá — <strong className="text-orange-300">as unidades se esgotam antes da entrega das chaves.</strong>
+                Com as <strong className="text-white">regras ampliadas de 2027</strong>, famílias com renda de até R$ 13.000 mensais podem participar. Quanto antes você simular, mais tempo tem para aproveitar os lotes disponíveis nos lançamentos de São Gonçalo, Niterói e Maricá — <strong className="text-orange-300">as unidades se esgotam antes da entrega das chaves.</strong>
               </p>
             </div>
 
