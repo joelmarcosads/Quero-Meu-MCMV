@@ -433,7 +433,7 @@ export default function NiteroiRJ() {
               <div className="p-6 md:p-8">
                 <p className="text-xs font-bold tracking-widest text-orange-300">MARIA PAULA · CONDOMÍNIO FECHADO</p>
                 <h2 className="text-2xl font-bold mt-2">Golden Ville Residence — 2 quartos com suíte e varanda em Maria Paula</h2>
-                <p className="text-slate-300 mt-3">104 unidades, piscina, academia, espaço gourmet, salão de festas e portaria 24h. A partir de R$ 297 mil*.</p>
+                <p className="text-slate-300 mt-3">104 unidades em torre única, 1 vaga por apartamento, piscina, academia, espaço gourmet, salão de festas e portaria 24h. A partir de R$ 297 mil*.</p>
                 <p className="text-xs text-slate-400 mt-2">*Os valores podem sofrer alterações sem prévio aviso. Consulte a disponibilidade com o corretor.</p>
                 <span className="inline-block mt-4 font-bold text-orange-300">Ver o Golden Ville →</span>
               </div>

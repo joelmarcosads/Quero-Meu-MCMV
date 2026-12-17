@@ -6,7 +6,9 @@ import {
   BedDouble,
   CheckCircle2,
   ChevronDown,
+  Car,
   Dumbbell,
+  Presentation,
   FileText,
   Home,
   KeyRound,
@@ -30,6 +32,9 @@ import {
   GV_DESCRIPTION,
   GV_EMPREENDIMENTO,
   GV_ENDERECO,
+  GV_AVISO_IMAGENS,
+  GV_INCORPORADORA,
+  GV_REGISTRO,
   GV_FORM_NAME,
   GV_H1,
   GV_OG_IMAGE,
@@ -94,9 +99,10 @@ body.qm-hero-visible a[aria-label="Falar com Joel no WhatsApp"]{display:none!imp
 const RESUMO: Array<{ rotulo: string; valor: string }> = [
   { rotulo: 'Empreendimento', valor: 'Golden Ville Residence' },
   { rotulo: 'Onde fica', valor: 'Rua Frederico Malesherbes Figueredo, Maria Paula, Niterói (RJ)' },
-  { rotulo: 'Apartamentos', valor: '2 quartos com suíte e varanda' },
-  { rotulo: 'Unidades', valor: '104, em condomínio fechado com portaria 24h' },
-  { rotulo: 'Lazer', valor: 'Piscina, academia, espaço gourmet e salão de festas' },
+  { rotulo: 'Apartamentos', valor: '2 quartos, sendo 1 suíte, com varanda e 1 vaga' },
+  { rotulo: 'Incorporação e construção', valor: GV_INCORPORADORA },
+  { rotulo: 'Torre', valor: 'Única, com 104 apartamentos (8 por andar) e 2 elevadores' },
+  { rotulo: 'Lazer', valor: 'Piscina, academia, espaço gourmet, salão de festas e sala de reunião' },
   { rotulo: 'Preço inicial', valor: `A partir de ${GV_PRECO_TEXTO}*` },
 ];
 
@@ -115,6 +121,11 @@ const DIFERENCIAIS = [
     icon: Sun,
     titulo: 'Varanda no apartamento',
     texto: 'Um espaço para o café da manhã ou para relaxar no fim do dia.',
+  },
+  {
+    icon: Car,
+    titulo: '1 vaga por apartamento',
+    texto: 'Garagem para o seu carro, sem disputar vaga na rua.',
   },
   {
     icon: ShieldCheck,
@@ -281,8 +292,8 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Golden Ville Residence em resumo
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              O Golden Ville Residence é um condomínio fechado de 104 apartamentos de 2 quartos com suíte e varanda, na Rua
-              Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói. Os apartamentos partem de {GV_PRECO_TEXTO}*.
+              O Golden Ville Residence é um condomínio fechado, em torre única, de 104 apartamentos de 2 quartos, sendo 1 suíte, com varanda e 1 vaga por apartamento, na Rua
+              Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói. A incorporação e a construção são do {GV_INCORPORADORA}. Os apartamentos partem de {GV_PRECO_TEXTO}*.
             </p>
             <dl className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {RESUMO.map((r) => (
@@ -370,17 +381,73 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Imagens ilustrativas (perspectivas artísticas). Mobiliário e decoração são sugestões e podem não acompanhar a unidade.
             </p>
 
+            <h3 className="mt-10 text-xl font-bold text-slate-900">Plantas dos apartamentos</h3>
+            <p className="mt-1 text-sm text-slate-700">
+              Duas opções de planta de 2 quartos, sendo 1 suíte, com varanda. As metragens são enviadas pelo corretor.
+            </p>
+            <div className="mt-4 grid sm:grid-cols-2 gap-5">
+              <figure>
+                <Foto
+                  name="planta-2q-a"
+                  alt="Planta humanizada do apartamento de 2 quartos com suíte e varanda do Golden Ville Residence, opção A (ilustrativa)"
+                  sizes="(min-width: 1024px) 540px, (min-width: 640px) 45vw, calc(100vw - 32px)"
+                  className="w-full h-auto rounded-2xl shadow"
+                />
+                <figcaption className="mt-1.5 text-xs text-slate-600">Planta opção A</figcaption>
+              </figure>
+              <figure>
+                <Foto
+                  name="planta-2q-b"
+                  alt="Planta humanizada do apartamento de 2 quartos com suíte e varanda do Golden Ville Residence, opção B (ilustrativa)"
+                  sizes="(min-width: 1024px) 540px, (min-width: 640px) 45vw, calc(100vw - 32px)"
+                  className="w-full h-auto rounded-2xl shadow"
+                />
+                <figcaption className="mt-1.5 text-xs text-slate-600">Planta opção B</figcaption>
+              </figure>
+            </div>
+            <p className="mt-3 text-xs text-slate-600">{GV_AVISO_IMAGENS}</p>
+
             <div className="mt-8 rounded-2xl border border-slate-200 bg-blue-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
               <div>
-                <h3 className="font-bold text-slate-900 text-lg">Quer ver as plantas e as metragens?</h3>
+                <h3 className="font-bold text-slate-900 text-lg">Quer saber as metragens e as unidades disponíveis?</h3>
                 <p className="mt-1 text-sm text-slate-700">
-                  O corretor envia a planta, a metragem e a disponibilidade atualizada das unidades.
+                  O corretor envia as metragens e a disponibilidade atualizada das unidades.
                 </p>
               </div>
               <a href="#formulario" onClick={() => trackCta('plantas')} className={`${cta} px-6 py-3.5 flex-shrink-0`}>
-                Receber as plantas <ArrowRight className="w-5 h-5" aria-hidden="true" />
+                Consultar metragens <ArrowRight className="w-5 h-5" aria-hidden="true" />
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ───────── FICHA TÉCNICA ───────── */}
+        <section id="ficha-tecnica" className="py-12 md:py-16" aria-labelledby="titulo-ficha">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 id="titulo-ficha" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
+              Ficha técnica do Golden Ville Residence
+            </h2>
+            <ul className="mt-6 grid sm:grid-cols-2 gap-3 text-slate-800">
+              {[
+                'Torre única, com 104 apartamentos',
+                '8 apartamentos por andar e 2 elevadores',
+                '2 quartos, sendo 1 suíte, e varanda',
+                '1 vaga por apartamento',
+                'Piso em laminado de madeira nos quartos, na sala e na circulação',
+                'Cerâmica na cozinha, no banheiro e na varanda',
+                'Previsão para ar-condicionado nos quartos',
+                'Previsão para medição individualizada de água (medidor não entregue; aquisição e instalação por conta do adquirente)',
+                'Piscina, espaço gourmet, espaço fitness, salão de festas e sala de reunião',
+              ].map((t) => (
+                <li key={t} className="flex gap-2 rounded-xl border border-slate-200 bg-white p-4 shadow-sm leading-snug">
+                  <CheckCircle2 className="w-5 h-5 text-success flex-shrink-0 mt-0.5" aria-hidden="true" />
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm text-slate-700">
+              Incorporação e construção: <strong>{GV_INCORPORADORA}</strong>. {GV_REGISTRO}.
+            </p>
           </div>
         </section>
 
@@ -391,7 +458,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Lazer completo, sem sair do condomínio
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              Piscina, academia, espaço gourmet e salão de festas para o fim de semana, a rotina de treino e as comemorações da família.
+              Piscina, academia, espaço gourmet, salão de festas e sala de reunião para o fim de semana, a rotina de treino, as comemorações e o trabalho em casa.
             </p>
 
             <div className="mt-8 grid sm:grid-cols-2 gap-5">
@@ -416,6 +483,13 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   texto: 'Cozinha e área de mesas para receber amigos e família.',
                   foto: 'espaco-gourmet' as const,
                   alt: 'Espaço gourmet do Golden Ville Residence, com bancada, cozinha e mesas ao ar livre (perspectiva ilustrativa)',
+                },
+                {
+                  icon: Presentation,
+                  titulo: 'Sala de reunião',
+                  texto: 'Um espaço reservado para reuniões e trabalho, sem sair do prédio.',
+                  foto: 'sala-de-reuniao' as const,
+                  alt: 'Sala de reunião do Golden Ville Residence com mesa de mármore, cadeiras e painel ripado (perspectiva ilustrativa)',
                 },
                 {
                   icon: PartyPopper,
@@ -464,11 +538,10 @@ export default function GoldenVilleMariaPaulaNiteroi() {
         <section id="localizacao" className="py-12 md:py-16 bg-white" aria-labelledby="titulo-localizacao">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-localizacao" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-              Maria Paula: perto dos centros e das praias da Região Oceânica
+              Maria Paula: comércio no trevo, a 10 km da Ponte Rio-Niterói
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              O Golden Ville Residence fica na {GV_ENDERECO}. Morar em Maria Paula deixa o centro de Niterói, o centro de São
-              Gonçalo e as praias da Região Oceânica a uma distância curta.
+              O Golden Ville Residence fica na {GV_ENDERECO}. O bairro reúne comércio e escolas no Trevo de Maria Paula e dá acesso à Ponte Rio-Niterói e às praias da Região Oceânica.
             </p>
             <ul className="mt-6 grid sm:grid-cols-3 gap-4">
               <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
@@ -476,8 +549,8 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 <p className="mt-1 text-sm text-slate-700">dos centros de Niterói e de São Gonçalo</p>
               </li>
               <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-                <p className="text-3xl font-extrabold text-primary">14 km</p>
-                <p className="mt-1 text-sm text-slate-700">das praias da Região Oceânica</p>
+                <p className="text-3xl font-extrabold text-primary">16 a 18 km</p>
+                <p className="mt-1 text-sm text-slate-700">das praias de Itaipu, Piratinga e Itacoatiara</p>
               </li>
               <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
                 <MapPin className="w-7 h-7 text-accent-dark" aria-hidden="true" />
@@ -485,7 +558,30 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 <p className="text-sm text-slate-700">Maria Paula, Niterói (RJ)</p>
               </li>
             </ul>
-            <p className="mt-3 text-xs text-slate-600">Tempos e distâncias aproximados; variam conforme o trânsito.</p>
+            <div className="mt-6 grid md:grid-cols-2 gap-5">
+              <div className="rounded-xl border border-slate-200 p-5">
+                <h3 className="font-bold text-slate-900">No dia a dia</h3>
+                <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
+                  <li>Posto BR 24 horas, Lojas Americanas e Supermercado Real: Trevo de Maria Paula</li>
+                  <li>Colégio Pendotiba: Trevo de Maria Paula</li>
+                  <li>Colégio Lázares: junto e ao lado do trevo</li>
+                  <li>Colégio Barão de São Gonçalo: rua paralela ao prédio</li>
+                  <li>Área de preservação ambiental (APA) na região</li>
+                </ul>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-5">
+                <h3 className="font-bold text-slate-900">Distâncias</h3>
+                <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
+                  <li>Acesso à Ponte Rio-Niterói: 10 km</li>
+                  <li>Shopping Multicenter: 11 km</li>
+                  <li>Estação Catamarã Charitas: 12 km</li>
+                  <li>Rua Ator Paulo Gustavo (antiga Moreira César): 13 km</li>
+                  <li>Plaza Shopping: 15 km</li>
+                  <li>Praias de Itaipu e Piratinga: 16 km · Itacoatiara: 18 km</li>
+                </ul>
+              </div>
+            </div>
+            <p className="mt-3 text-xs text-slate-600">Tempos e distâncias aproximados, conforme o book do empreendimento; variam conforme o trânsito.</p>
             <a
               href={MAPS_URL}
               target="_blank"

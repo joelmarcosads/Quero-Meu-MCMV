@@ -54,6 +54,24 @@ export const GOLDEN_VILLE_IMAGES = {
       1200
     ]
   },
+  "planta-2q-a": {
+    "width": 1200,
+    "height": 968,
+    "widths": [
+      360,
+      768,
+      1200
+    ]
+  },
+  "planta-2q-b": {
+    "width": 1200,
+    "height": 1149,
+    "widths": [
+      360,
+      768,
+      1200
+    ]
+  },
   "quarto-casal": {
     "width": 1200,
     "height": 675,
@@ -66,6 +84,15 @@ export const GOLDEN_VILLE_IMAGES = {
   "quarto-infantil": {
     "width": 1200,
     "height": 675,
+    "widths": [
+      360,
+      768,
+      1200
+    ]
+  },
+  "sala-de-reuniao": {
+    "width": 1200,
+    "height": 1034,
     "widths": [
       360,
       768,

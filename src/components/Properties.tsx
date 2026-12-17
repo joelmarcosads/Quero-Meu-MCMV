@@ -225,7 +225,7 @@ const PROPERTIES: Property[] = [
     image: imgGoldenVille,
     imageAlt: "Fachada do Golden Ville Residence, em Maria Paula, Niterói — apartamentos de 2 quartos com suíte e varanda (perspectiva ilustrativa)",
     badges: ["104 unidades", "Condomínio fechado"],
-    features: { bed: 2, bedText: "2 Quartos c/ Suíte e Varanda", car: 0, carText: "Consulte as vagas", leisure: true, security: true },
+    features: { bed: 2, bedText: "2 Quartos c/ Suíte e Varanda", car: 1, carText: "1 vaga por apartamento", leisure: true, security: true },
     priceCondition: "A partir de R$ 297 mil* — consulte disponibilidade",
     slug: "/golden-ville-maria-paula-niteroi"
   },

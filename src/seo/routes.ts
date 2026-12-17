@@ -852,6 +852,7 @@ export const ROUTES: SeoRoute[] = [
       addressLocality: 'Niterói',
       addressRegion: 'RJ',
       neighborhood: 'Rua Frederico Malesherbes Figueredo, Maria Paula',
+      developer: 'Grupo Natus',
       numberOfBedrooms: 2,
       image: GV_OG_IMAGE,
       commercialCondition: 'Preço a partir de R$ 297.000 · consulte a disponibilidade com o corretor',
