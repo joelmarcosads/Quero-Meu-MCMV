@@ -54,7 +54,7 @@ export const FAQ_GV = [
   {
     pergunta: 'Onde fica o Golden Ville Residence?',
     resposta:
-      'O Golden Ville Residence fica na Rua Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói (RJ). O bairro tem o Trevo de Maria Paula, com posto BR 24 horas, Lojas Americanas e Supermercado Real, e fica a cerca de 10 minutos dos centros de Niterói e de São Gonçalo. O acesso à Ponte Rio-Niterói é de 10 km e as praias de Itaipu e Piratinga ficam a 16 km (Itacoatiara, a 18 km). Distâncias aproximadas; os tempos variam conforme o trânsito.',
+      'O Golden Ville Residence fica na Rua Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói (RJ). Maria Paula é um bairro residencial na divisa entre Niterói e São Gonçalo, com o Trevo de Maria Paula (posto BR 24 horas, Lojas Americanas e Supermercado Real) a poucos passos do prédio. O acesso à Ponte Rio-Niterói é de 10 km e as praias de Itaipu e Piratinga ficam a 16 km (Itacoatiara, a 18 km). Distâncias aproximadas; os tempos variam conforme o trânsito.',
   },
   {
     pergunta: 'Quais são os apartamentos do Golden Ville Residence?',
@@ -64,12 +64,7 @@ export const FAQ_GV = [
   {
     pergunta: 'Quais itens de lazer o Golden Ville Residence oferece?',
     resposta:
-      'O condomínio tem piscina, academia (espaço fitness), espaço gourmet, salão de festas e sala de reunião, em um condomínio fechado com portaria 24h.',
-  },
-  {
-    pergunta: 'O Golden Ville Residence tem portaria 24h e é condomínio fechado?',
-    resposta:
-      'Sim. O empreendimento é um condomínio fechado, em torre única com 104 unidades, e conta com portaria 24h.',
+      'O condomínio tem piscina, academia (espaço fitness), espaço gourmet, salão de festas e sala de reunião. Ele é fechado e tem portaria 24h.',
   },
   {
     pergunta: 'Quem constrói o Golden Ville Residence?',

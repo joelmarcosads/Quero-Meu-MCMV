@@ -9,6 +9,9 @@ import {
   Car,
   Dumbbell,
   Presentation,
+  Route,
+  ShoppingCart,
+  TreePine,
   FileText,
   Home,
   KeyRound,
@@ -97,13 +100,11 @@ body.qm-hero-visible a[aria-label="Falar com Joel no WhatsApp"]{display:none!imp
 `;
 
 const RESUMO: Array<{ rotulo: string; valor: string }> = [
-  { rotulo: 'Empreendimento', valor: 'Golden Ville Residence' },
+  { rotulo: 'Empreendimento', valor: 'Golden Ville Residence, Grupo Natus' },
   { rotulo: 'Onde fica', valor: 'Rua Frederico Malesherbes Figueredo, Maria Paula, Niterói (RJ)' },
-  { rotulo: 'Apartamentos', valor: '2 quartos, sendo 1 suíte, com varanda e 1 vaga' },
-  { rotulo: 'Incorporação e construção', valor: GV_INCORPORADORA },
-  { rotulo: 'Torre', valor: 'Única, com 104 apartamentos (8 por andar) e 2 elevadores' },
-  { rotulo: 'Lazer', valor: 'Piscina, academia, espaço gourmet, salão de festas e sala de reunião' },
-  { rotulo: 'Segurança', valor: 'Condomínio fechado com portaria 24h' },
+  { rotulo: 'Torre', valor: 'Única, com 104 apartamentos e 2 elevadores' },
+  { rotulo: 'Apartamentos', valor: '2 quartos, sendo 1 suíte, varanda e 1 vaga' },
+  { rotulo: 'Condomínio', valor: 'Fechado, com portaria 24h e 5 espaços de lazer' },
   { rotulo: 'Preço inicial', valor: `A partir de ${GV_PRECO_TEXTO}*` },
 ];
 
@@ -127,11 +128,6 @@ const DIFERENCIAIS = [
     icon: Car,
     titulo: '1 vaga por apartamento',
     texto: 'Garagem para o seu carro, sem disputar vaga na rua.',
-  },
-  {
-    icon: ShieldCheck,
-    titulo: 'Condomínio fechado, portaria 24h',
-    texto: 'Mais tranquilidade para quem tem criança em casa ou chega tarde do trabalho.',
   },
 ];
 
@@ -209,9 +205,9 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 {GV_H1}
               </h1>
               <p className="mt-3 sm:mt-4 text-base sm:text-lg text-blue-100 leading-snug sm:leading-relaxed">
-                <span className="sm:hidden">Suíte, varanda e lazer completo em condomínio fechado.</span>
+                <span className="sm:hidden">Suíte, varanda, vaga e lazer completo.</span>
                 <span className="hidden sm:inline">
-                  Suíte, varanda e lazer completo em um condomínio fechado com portaria 24h. Receba valores, plantas e as unidades disponíveis.
+                  Suíte, varanda, vaga de garagem e lazer completo. Receba valores, plantas e as unidades disponíveis.
                 </span>
               </p>
               <ul className="mt-3 sm:mt-5 space-y-2 sm:space-y-2.5 text-sm sm:text-base">
@@ -221,7 +217,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-orange-300 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                  <span>Piscina, academia, espaço gourmet e salão de festas</span>
+                  <span>Piscina, academia e espaço gourmet no condomínio</span>
                 </li>
                 <li className="hidden sm:flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-orange-300 flex-shrink-0 mt-0.5" aria-hidden="true" />
@@ -254,9 +250,9 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 Atendimento gratuito e sem compromisso. Aprovação de crédito e condições dependem da análise da Caixa Econômica Federal.
               </p>
 
-              <div className="hidden lg:block mt-6 rounded-2xl border border-white/15 bg-white/5 p-5 text-white">
-                <h2 className="text-base font-bold">O que acontece depois que você envia</h2>
-                <ol className="mt-3 space-y-3 text-sm text-blue-100">
+              <div className="hidden lg:block mt-6 rounded-2xl border border-white/15 bg-white/5 p-7 text-white">
+                <h2 className="text-lg font-bold">O que acontece depois que você envia</h2>
+                <ol className="mt-4 space-y-4 text-base text-blue-100">
                   <li className="flex items-start gap-3">
                     <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-orange-300 text-xs font-bold text-slate-900" aria-hidden="true">1</span>
                     <span>O corretor recebe seu perfil e separa as unidades que combinam com ele.</span>
@@ -271,19 +267,6 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   </li>
                 </ol>
               </div>
-              <ul className="hidden lg:grid mt-4 grid-cols-2 gap-3 text-sm">
-                {[
-                  ['Torre única', '104 apartamentos'],
-                  ['Garagem', '1 vaga por apartamento'],
-                  ['Lazer', 'Piscina, academia e gourmet'],
-                  ['Incorporação', GV_INCORPORADORA],
-                ].map(([t, v]) => (
-                  <li key={t} className="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
-                    <p className="text-[11px] font-semibold uppercase tracking-wide text-orange-300">{t}</p>
-                    <p className="font-semibold text-white leading-snug">{v}</p>
-                  </li>
-                ))}
-              </ul>
             </div>
 
             <div className="order-3 lg:col-start-1 lg:row-start-2 self-end">
@@ -292,7 +275,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 alt="Fachada do Golden Ville Residence, com varandas e a entrada do condomínio em Maria Paula, Niterói (perspectiva ilustrativa)"
                 sizes="(min-width: 1024px) 560px, calc(100vw - 32px)"
                 priority
-                className="w-full h-auto rounded-2xl shadow-lg"
+                className="w-full h-auto lg:aspect-[3/2] lg:object-cover lg:object-bottom rounded-2xl shadow-lg"
               />
               <p className="mt-1.5 text-[11px] text-blue-200">Perspectiva ilustrativa.</p>
             </div>
@@ -307,9 +290,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Golden Ville Residence em resumo
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed">
-              O Golden Ville Residence é um condomínio fechado, em torre única, de 104 apartamentos de 2 quartos, sendo 1 suíte, com varanda e 1 vaga por apartamento, na Rua
-              Frederico Malesherbes Figueredo, no bairro Maria Paula, em Niterói. A incorporação e a construção são do {GV_INCORPORADORA}. Os apartamentos partem de {GV_PRECO_TEXTO}*.
-            </p>
+              Antes de pedir a tabela, veja o essencial: o empreendimento, os apartamentos e o valor inicial.</p>
             <p className="mt-3 text-xs text-slate-600">{GV_AVISO_PRECO}</p>
             <a href="#formulario" onClick={() => trackCta('resumo')} className={`${cta} mt-6 px-6 py-3.5`}>
               Quero consultar as unidades <ArrowRight className="w-5 h-5" aria-hidden="true" />
@@ -333,10 +314,10 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               2 quartos com suíte e varanda para a rotina da sua família
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              Espaço para cada um ter o seu canto e um lugar para a família se reunir. Veja como os apartamentos foram imaginados.
+              Espaço para cada um ter o seu canto e um lugar para a família se reunir.
             </p>
 
-            <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {DIFERENCIAIS.map(({ icon: Icon, titulo, texto }) => (
                 <li key={titulo} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
                   <Icon className="w-7 h-7 text-accent-dark" aria-hidden="true" />
@@ -445,15 +426,12 @@ export default function GoldenVilleMariaPaulaNiteroi() {
             </h2>
             <ul className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-slate-800">
               {[
-                'Torre única, com 104 apartamentos',
-                '8 apartamentos por andar e 2 elevadores',
-                '2 quartos, sendo 1 suíte, e varanda',
-                '1 vaga por apartamento',
+                'Torre única, com 104 apartamentos, 8 por andar e 2 elevadores',
+                'Condomínio fechado com portaria 24h',
                 'Piso em laminado de madeira nos quartos, na sala e na circulação',
                 'Cerâmica na cozinha, no banheiro e na varanda',
                 'Previsão para ar-condicionado nos quartos',
                 'Previsão para medição individualizada de água (medidor não entregue; aquisição e instalação por conta do adquirente)',
-                'Piscina, espaço gourmet, espaço fitness, salão de festas e sala de reunião',
               ].map((t) => (
                 <li key={t} className="flex gap-2 rounded-xl border border-slate-200 bg-white p-4 shadow-sm leading-snug">
                   <CheckCircle2 className="w-5 h-5 text-success flex-shrink-0 mt-0.5" aria-hidden="true" />
@@ -474,7 +452,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
               Lazer completo, sem sair do condomínio
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              Piscina, academia, espaço gourmet, salão de festas e sala de reunião para o fim de semana, a rotina de treino, as comemorações e o trabalho em casa.
+              Cinco espaços para o fim de semana, a rotina de treino, as comemorações e o trabalho em casa.
             </p>
 
             <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-6 gap-5">
@@ -540,25 +518,24 @@ export default function GoldenVilleMariaPaulaNiteroi() {
         <section id="localizacao" className="py-12 md:py-16 bg-white" aria-labelledby="titulo-localizacao">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 id="titulo-localizacao" className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-              Maria Paula: comércio no trevo, a 10 km da Ponte Rio-Niterói
+              Por que morar em Maria Paula
             </h2>
             <p className="mt-3 text-slate-700 leading-relaxed max-w-3xl">
-              O Golden Ville Residence fica na {GV_ENDERECO}. O bairro reúne comércio e escolas no Trevo de Maria Paula e dá acesso à Ponte Rio-Niterói e às praias da Região Oceânica.
+              Maria Paula é um bairro residencial na divisa entre Niterói e São Gonçalo. O Golden Ville fica na {GV_ENDERECO}.
             </p>
-            <ul className="mt-6 grid sm:grid-cols-3 gap-4">
-              <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-                <p className="text-3xl font-extrabold text-primary">10 min</p>
-                <p className="mt-1 text-sm text-slate-700">dos centros de Niterói e de São Gonçalo</p>
-              </li>
-              <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-                <p className="text-3xl font-extrabold text-primary">16 a 18 km</p>
-                <p className="mt-1 text-sm text-slate-700">das praias de Itaipu, Piratinga e Itacoatiara</p>
-              </li>
-              <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-                <MapPin className="w-7 h-7 text-accent-dark" aria-hidden="true" />
-                <p className="mt-2 text-sm font-semibold text-slate-900">Rua Frederico Malesherbes Figueredo</p>
-                <p className="text-sm text-slate-700">Maria Paula, Niterói (RJ)</p>
-              </li>
+            <ul className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                { icon: Home, t: 'Bairro residencial e mais calmo', d: 'Rotina mais tranquila, longe do agito dos grandes centros comerciais.' },
+                { icon: TreePine, t: 'Entorno verde', d: 'Cercado por encostas e vegetação, com área de preservação ambiental (APA) na região.' },
+                { icon: Route, t: 'Acesso às duas cidades', d: 'Boa ligação com a Região Oceânica, a Ponte Rio-Niterói e os centros de Niterói e São Gonçalo (cerca de 10 minutos).' },
+                { icon: ShoppingCart, t: 'Comércio e escolas por perto', d: 'Mercado, posto 24 horas e colégios no Trevo de Maria Paula, a poucos passos do prédio.' },
+              ].map(({ icon: Icon, t, d }) => (
+                <li key={t} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+                  <Icon className="w-7 h-7 text-accent-dark" aria-hidden="true" />
+                  <h3 className="mt-2 font-bold text-slate-900 leading-snug">{t}</h3>
+                  <p className="mt-1 text-sm text-slate-700 leading-relaxed">{d}</p>
+                </li>
+              ))}
             </ul>
             <div className="mt-6 grid md:grid-cols-2 gap-5">
               <div className="rounded-xl border border-slate-200 p-5">
@@ -568,7 +545,6 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                   <li>Colégio Pendotiba: Trevo de Maria Paula</li>
                   <li>Colégio Lázares: junto e ao lado do trevo</li>
                   <li>Colégio Barão de São Gonçalo: rua paralela ao prédio</li>
-                  <li>Área de preservação ambiental (APA) na região</li>
                 </ul>
               </div>
               <div className="rounded-xl border border-slate-200 p-5">
@@ -583,7 +559,7 @@ export default function GoldenVilleMariaPaulaNiteroi() {
                 </ul>
               </div>
             </div>
-            <p className="mt-3 text-xs text-slate-600">Tempos e distâncias aproximados, conforme o book do empreendimento; variam conforme o trânsito.</p>
+            <p className="mt-3 text-xs text-slate-600">Distâncias conforme o book do empreendimento; tempos variam conforme o trânsito.</p>
             <a
               href={MAPS_URL}
               target="_blank"
