@@ -243,14 +243,16 @@ async function runPrerender() {
     // Meta geo.* (SEO Local): só nas rotas que declaram `geo` em src/seo/routes.ts
     if (route.geo) {
       const { lat, lng, placename } = route.geo;
-      pageHtml = pageHtml.replace(
-        /<\/head>/i,
-        () =>
-          `  <meta name="geo.region" content="BR-RJ" />\n` +
-          `  <meta name="geo.placename" content="${escapeAttr(placename)}" />\n` +
+      let geoTags =
+        `  <meta name="geo.region" content="BR-RJ" />\n` +
+        `  <meta name="geo.placename" content="${escapeAttr(placename)}" />\n`;
+      // Coordenadas só quando verificadas; sem elas, publica apenas região e localidade.
+      if (typeof lat === 'number' && typeof lng === 'number') {
+        geoTags +=
           `  <meta name="geo.position" content="${lat};${lng}" />\n` +
-          `  <meta name="ICBM" content="${lat}, ${lng}" />\n</head>`
-      );
+          `  <meta name="ICBM" content="${lat}, ${lng}" />\n`;
+      }
+      pageHtml = pageHtml.replace(/<\/head>/i, () => geoTags + '</head>');
     }
 
     // JSON-LD Schema.org block

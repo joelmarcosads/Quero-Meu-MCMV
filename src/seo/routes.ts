@@ -86,7 +86,7 @@ export interface SeoRoute {
   /** Arquivo-chave em scripts/og-images.json para a imagem OG (quando a rota não tem `development.image`) */
   ogImageSrc?: string;
   /** Coordenadas e município para as meta geo.* (injetadas no HTML estático pelo prerender) */
-  geo?: { lat: number; lng: number; placename: string };
+  geo?: { lat?: number; lng?: number; placename: string };
   /** Nós JSON-LD adicionais inseridos no @graph da página */
   extraSchema?: object[];
 }
@@ -800,6 +800,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Green Life da Novolar no Centro de Niterói: 2 quartos, suíte e varanda, lazer com mais de 30 itens e rooftop gourmet. A partir de R$ 350 mil. Entregas jul/2027 e ago/2028.',
     h1: 'Green Life Niterói: 2 quartos com suíte, varanda e lazer de clube no Centro de Niterói',
+    geo: { placename: 'Fonseca, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -1053,6 +1054,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Residencial Mar de Trindade MRV: 2 Quartos MCMV em Alcântara',
     description: '2 quartos de 42 a 75,9 m² com suíte, varanda e garden em Alcântara, São Gonçalo, a partir de R$ 270.990. Veja as plantas e simule a sua parcela.',
     h1: 'Residencial Mar de Trindade — o primeiro de Alcântara com suíte, varanda e garden',
+    geo: { placename: 'Alcântara, São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -1643,6 +1645,8 @@ export const ROUTES: SeoRoute[] = [
     title: 'Política de Privacidade (LGPD) | Quero Meu MCMV',
     description: 'Como tratamos seus dados pessoais conforme a LGPD (Lei 13.709/2018).',
     h1: 'Política de Privacidade',
+    noindex: true,
+    nofollow: true,
     schemaType: 'WebPage',
     priority: '0.5',
     changefreq: 'monthly',
@@ -1656,6 +1660,8 @@ export const ROUTES: SeoRoute[] = [
     title: 'Termos de Uso | Quero Meu MCMV',
     description: 'Termos e condições de uso do site Quero Meu MCMV.',
     h1: 'Termos de Uso',
+    noindex: true,
+    nofollow: true,
     schemaType: 'WebPage',
     priority: '0.5',
     changefreq: 'monthly',
@@ -1702,6 +1708,7 @@ export const ROUTES: SeoRoute[] = [
     h1: 'Página não encontrada',
     schemaType: 'WebPage',
     noindex: true,
+    nofollow: true,
     outputFile: '404.html',
   },
 ];
