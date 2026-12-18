@@ -56,6 +56,8 @@ export interface DevelopmentDetails {
   addressLocality: string;
   addressRegion: string;
   neighborhood?: string;
+  streetAddress?: string;
+  postalCode?: string;
   numberOfBedrooms: number | string;
   image: string;
   commercialCondition: string;
@@ -239,6 +241,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
     description: 'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita.',
     h1: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027',
+    geo: { placename: 'Itaboraí, Rio de Janeiro' },
     schemaType: 'CollectionPage',
     priority: '0.9',
     changefreq: 'weekly',
@@ -323,6 +326,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'MCMV São Gonçalo 2027: Apartamentos 2 Quartos com Subsídio até R$ 55 mil',
     description: 'Apartamentos em Alcântara, Vila Iara e Trindade. Entrada parcelada, subsídio do governo e aprovação pela Caixa. Veja qual empreendimento está disponível hoje.',
     h1: 'Minha Casa Minha Vida em São Gonçalo - RJ',
+    geo: { placename: 'São Gonçalo, Rio de Janeiro' },
     schemaType: 'CollectionPage',
     priority: '0.9',
     changefreq: 'weekly',
@@ -351,6 +355,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Lançamento Domma em São Gonçalo-RJ: 360 apartamentos de 2 quartos com varanda, piscina rooftop e condomínio de R$ 450. Financiamento Caixa MCMV. Simule já.',
     h1: 'Unic São Gonçalo — Apartamentos 2 Quartos com Lazer Rooftop',
+    geo: { placename: 'São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -415,6 +420,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Orla Central, da Cury, no Centro de Niterói: 1 a 3 quartos com varanda, rooftop com vista para a Baía e lazer completo. A partir de R$ 331 mil.',
     h1: 'Orla Central Niterói: apartamentos de 1 a 3 quartos com varanda no Centro, perto do Caminho Niemeyer',
+    geo: { placename: 'Centro, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -468,6 +474,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Bosque Residence, da Crescer, no Fonseca (Niterói): 2 quartos com varanda, 8.000 m² de bosque privativo e piscina no rooftop. A partir de R$ 324 mil.',
     h1: 'Bosque Residence, no Fonseca: 2 quartos com varanda e 8.000 m² de bosque privativo em Niterói',
+    geo: { placename: 'Fonseca, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -521,6 +528,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Orla Guanabara, da Emccamp, perto do Caminho Niemeyer: 2 quartos com varanda, rooftop com vista para a Baía e Minha Casa Minha Vida. A partir de R$ 299 mil.',
     h1: 'Orla Guanabara: 2 quartos com varanda e rooftop com vista definitiva para a Baía de Guanabara, em Niterói',
+    geo: { placename: 'Centro, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -570,6 +578,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Sun In Studio Design, da RDR Engenharia, no Centro de Niterói: studios de 24 a 30 m² perto da UFF, rooftop com piscina e sky bar. A partir de R$ 295 mil.',
     h1: 'Sun In Studio Design: studios no Centro de Niterói com piscina e sky bar no rooftop, a poucos passos da UFF',
+    geo: { placename: 'Centro, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -616,6 +625,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Caminhos da Guanabara, da Cury, no Caminho Niemeyer, Niterói: 1 e 2 quartos com varanda, lazer completo e rooftop com vista para a Baía. A partir de R$ 340 mil.',
     h1: 'Caminhos da Guanabara: 1 e 2 quartos no Caminho Niemeyer, com rooftop de frente para a Baía de Guanabara',
+    geo: { placename: 'Centro, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -664,6 +674,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Império do Ouro, da MRV, no Rio do Ouro em São Gonçalo: 2 quartos pronto para morar, com opção de suíte e varanda, piscina e lazer. A partir de R$ 259 mil.',
     h1: 'Império do Ouro: apartamento de 2 quartos pronto para morar no Rio do Ouro, em São Gonçalo',
+    geo: { placename: 'Rio do Ouro, São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -709,6 +720,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Niterói Open Residencial, da GPCON, no Fonseca: lofts e 2 quartos prontos para morar, piscina com prainha e coworking. Últimas unidades a partir de R$ 287 mil.',
     h1: 'Niterói Open Residencial: lofts e 2 quartos prontos para morar no Fonseca, perto de tudo e longe do aluguel',
+    geo: { placename: 'Fonseca, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -754,6 +766,7 @@ export const ROUTES: SeoRoute[] = [
     description:
       'Green Open Residencial, da GPCON, no Fonseca: studios, 2 quartos e gardens com inovação e sustentabilidade e piscina no rooftop. A partir de R$ 272 mil.',
     h1: 'Green Open Residencial: viva ao lado do Horto do Fonseca, com inovação e sustentabilidade em Niterói',
+    geo: { placename: 'Fonseca, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -850,6 +863,7 @@ export const ROUTES: SeoRoute[] = [
     title: CP_TITLE,
     description: CP_DESCRIPTION,
     h1: CP_H1,
+    geo: { placename: 'Pacheco, São Gonçalo, Rio de Janeiro' },
     schemaType: 'WebPage',
     priority: '0.9',
     changefreq: 'weekly',
@@ -899,6 +913,7 @@ export const ROUTES: SeoRoute[] = [
     title: GV_TITLE,
     description: GV_DESCRIPTION,
     h1: GV_H1,
+    geo: { placename: 'Maria Paula, Niterói, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -998,6 +1013,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Vert Alcântara Direcional: Apartamentos MCMV em São Gonçalo',
     description: 'Studio, 1 e 2 quartos de 36 a 77 m² no coração de Alcântara, com +15 itens de lazer e unidades garden. Descubra a sua parcela no Minha Casa Minha Vida.',
     h1: 'Direcional Vert Alcântara — Apartamentos MCMV em São Gonçalo com Padrão de Condomínio Clube',
+    geo: { placename: 'Alcântara, São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -1110,6 +1126,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Minha Casa Minha Vida em Niterói RJ 2027: Apartamentos com Subsídio',
     description: 'Morar em Niterói com parcela de MCMV é possível. Veja apartamentos com subsídio de até R$ 55 mil, faixas de renda e como aprovar seu financiamento pela Caixa.',
     h1: 'Minha Casa Minha Vida em Niterói - RJ',
+    geo: { placename: 'Niterói, Rio de Janeiro' },
     schemaType: 'CollectionPage',
     priority: '0.8',
     changefreq: 'weekly',
@@ -1328,6 +1345,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Reserva dos Pássaros 2 Itaboraí 2027: Casa 2 Quartos com Quintal | MCMV',
     description: 'Casa 100% independente, sem vizinho em cima — 2 quartos, quintal, condomínio clube e parcelas a partir de R$ 650*. Financiamento Caixa. Consulte disponibilidade.',
     h1: 'Reserva dos Pássaros 2: Casas 2 Quartos em Condomínio Clube',
+    geo: { placename: 'Retiro São Joaquim, Itaboraí, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.8',
     changefreq: 'weekly',
@@ -1380,6 +1398,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Prime Clube Itaboraí 2027: Apt 2 Quartos com Piscina e Varanda | MCMV',
     description: 'Apartamento com varanda, piscina e churrasqueira no MCMV. Entrada parcelada em até 72x e subsídio de até R$ 55 mil. Descubra se você tem renda para aprovar.',
     h1: 'Prime Club Itaboraí: Apartamentos 2 Quartos com Lazer Completo',
+    geo: { placename: 'Itaboraí, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.8',
     changefreq: 'weekly',
@@ -1428,6 +1447,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Flores de Maio, Itaboraí: Apartamentos 2 Quartos MCMV',
     description: 'A 5 minutos do Centro de Itaboraí, em Santo Expedito: 2 quartos com varanda, vaga e lazer em condomínio. Descubra quanto o subsídio reduz a sua entrada.',
     h1: 'Flores de Maio: Apartamentos 2 Quartos com Varanda em Condomínio',
+    geo: { placename: 'Santo Expedito, Itaboraí, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.8',
     changefreq: 'weekly',
@@ -1479,6 +1499,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Residencial Florescer São Gonçalo 2025: 2 e 3 Quartos MCMV | Vila Iara',
     description: 'Residencial Florescer: aptos 2 e 3 quartos com suíte e varanda gourmet em Vila Iara, São Gonçalo. Coberturas até 165 m². Subsídio até R$ 55 mil. Construtora RJ Engenharia. Simule grátis.',
     h1: 'Residencial Florescer: Apartamentos 2 e 3 Quartos com Suíte em São Gonçalo',
+    geo: { placename: 'Vila Iara, São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.9',
     changefreq: 'weekly',
@@ -1545,6 +1566,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Solar da Trindade, São Gonçalo: MCMV Perto da Universo',
     description: 'A 300 m da Universo, em Trindade: 2 quartos com vaga em condomínio clube e entrada parcelada em até 100x. Veja se a parcela cabe no seu bolso.',
     h1: 'Solar da Trindade: Apartamentos 2 Quartos em Condomínio Clube',
+    geo: { placename: 'Trindade, São Gonçalo, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.8',
     changefreq: 'weekly',
@@ -1595,6 +1617,7 @@ export const ROUTES: SeoRoute[] = [
     title: 'Conquista Oceânica, Maricá: Lançamento MCMV 1 e 2 Quartos',
     description: 'Lançamento em Maricá, a minutos das praias: 1 e 2 quartos com garden, vaga e lazer entregue equipado. Descubra a sua condição no Minha Casa Minha Vida.',
     h1: 'Conquista Oceânica: 1 e 2 Quartos a Minutos das Praias de Niterói',
+    geo: { placename: 'Maricá, Rio de Janeiro' },
     schemaType: 'ApartmentComplex',
     priority: '0.8',
     changefreq: 'weekly',
