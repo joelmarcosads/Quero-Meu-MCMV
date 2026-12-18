@@ -210,6 +210,31 @@ export default function McmvSaoGoncalo() {
           </div>
         </section>
 
+        <section className="pb-12 bg-white">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <Link
+              to="/casa-venda-pacheco-sg"
+              className="grid md:grid-cols-2 gap-6 items-center bg-[#2F4B3A] text-white rounded-2xl overflow-hidden hover:shadow-xl transition-shadow"
+            >
+              <img
+                src="/img/casa-pacheco-sg/fachada-hero-768.webp"
+                alt="Fachada verde da casa de 2 quartos à venda no Pacheco, em São Gonçalo, com varanda gradeada"
+                width={768}
+                height={480}
+                loading="lazy"
+                className="w-full h-56 md:h-full object-cover"
+              />
+              <div className="p-6 md:p-8">
+                <p className="text-xs font-bold tracking-widest text-amber-300">CASA PRONTA PARA MORAR · PACHECO</p>
+                <h2 className="text-2xl font-bold mt-2">Casa de 2 quartos com área gourmet e churrasqueira no Pacheco</h2>
+                <p className="text-white/90 mt-3">Casa linear em condomínio na Estrada São Pedro, com banheiro modernizado e rua interna asfaltada. Valor de venda R$ 175 mil*.</p>
+                <p className="text-xs text-white/70 mt-2">*Os valores podem sofrer alterações sem prévio aviso. Consulte a disponibilidade com o corretor.</p>
+                <span className="inline-block mt-4 font-bold text-amber-300">Ver a casa →</span>
+              </div>
+            </Link>
+          </div>
+        </section>
+
         <section className="py-12 bg-slate-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">

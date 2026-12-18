@@ -21,6 +21,7 @@ const imgOpen = '/niteroi-open-residencial-fachada-800.webp';
 const imgGreen = '/green-open-residencial-niteroi-fachada-800.webp';
 const imgGreenLife = '/green-life-niteroi-fachada-800.webp';
 const imgGoldenVille = '/img/golden-ville/fachada-hero-768.webp';
+const imgCasaPacheco = '/img/casa-pacheco-sg/fachada-hero-768.webp';
 
 type Property = {
   id: number;
@@ -228,6 +229,17 @@ const PROPERTIES: Property[] = [
     features: { bed: 2, bedText: "2 Quartos c/ Suíte e Varanda", car: 1, carText: "1 vaga por apartamento", leisure: true, security: true },
     priceCondition: "A partir de R$ 297 mil* — consulte disponibilidade",
     slug: "/golden-ville-maria-paula-niteroi"
+  },
+  {
+    id: 20,
+    name: "Casa 2 quartos com área gourmet",
+    location: "Pacheco, São Gonçalo - RJ",
+    image: imgCasaPacheco,
+    imageAlt: "Fachada verde da casa de 2 quartos à venda no Pacheco, em São Gonçalo, com varanda gradeada",
+    badges: ["Pronta para morar", "Churrasqueira"],
+    features: { bed: 2, bedText: "2 Quartos e área gourmet", car: 0, carText: "Consulte as vagas", leisure: false, security: true },
+    priceCondition: "R$ 175 mil* — agende sua visita",
+    slug: "/casa-venda-pacheco-sg"
   },
   {
     id: 8,

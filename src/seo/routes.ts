@@ -29,6 +29,16 @@ import {
   MCMV_PATH,
   MCMV_TITLE,
 } from '../data/mcmvPrograma';
+import {
+  CP_DESCRIPTION,
+  CP_H1,
+  CP_OG_IMAGE,
+  CP_PATH,
+  CP_PRECO,
+  CP_TITLE,
+  CP_FEATURES,
+  FAQ_CP,
+} from '../data/casaPachecoSG';
 
 export interface FaqItem {
   question: string;
@@ -833,6 +843,55 @@ export const ROUTES: SeoRoute[] = [
       ],
     },
     faqs: FAQ_GL.map((f) => ({ question: f.pergunta, answer: f.resposta })),
+  },
+  {
+    path: CP_PATH,
+    title: CP_TITLE,
+    description: CP_DESCRIPTION,
+    h1: CP_H1,
+    schemaType: 'WebPage',
+    priority: '0.9',
+    changefreq: 'weekly',
+    noindex: false,
+    ogImageSrc: 'og-casa-pacheco-sg.jpg',
+    breadcrumbs: [
+      { name: 'Início', path: '/' },
+      { name: 'Imóveis em São Gonçalo', path: '/minha-casa-minha-vida-sao-goncalo' },
+      { name: 'Casa 2 quartos no Pacheco', path: CP_PATH },
+    ],
+    extraSchema: [
+      {
+        '@type': ['Product', 'SingleFamilyResidence'],
+        '@id': `https://queromeumcmv.com.br${CP_PATH}#casa`,
+        name: 'Casa de 2 quartos com área gourmet no Pacheco, São Gonçalo',
+        description: CP_DESCRIPTION,
+        url: `https://queromeumcmv.com.br${CP_PATH}`,
+        image: CP_OG_IMAGE,
+        numberOfBedrooms: 2,
+        numberOfBathroomsTotal: 1,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Estrada São Pedro',
+          addressLocality: 'São Gonçalo',
+          addressRegion: 'RJ',
+          addressCountry: 'BR',
+        },
+        amenityFeature: CP_FEATURES.map((f) => ({
+          '@type': 'LocationFeatureSpecification',
+          name: f.name,
+          value: f.value,
+        })),
+        offers: {
+          '@type': 'Offer',
+          price: CP_PRECO,
+          priceCurrency: 'BRL',
+          availability: 'https://schema.org/InStock',
+          seller: { '@id': 'https://queromeumcmv.com.br/#organization' },
+          description: 'Valor de venda; sujeito a alteração sem prévio aviso e à disponibilidade.',
+        },
+      },
+    ],
+    faqs: FAQ_CP.map((f) => ({ question: f.pergunta, answer: f.resposta })),
   },
   {
     path: GV_PATH,

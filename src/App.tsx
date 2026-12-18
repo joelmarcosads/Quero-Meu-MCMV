@@ -40,6 +40,7 @@ import NiteroiOpenResidence from './pages/NiteroiOpenResidence';
 import GreenOpenResidencialNiteroi from './pages/GreenOpenResidencialNiteroi';
 import GreenLifeNiteroi from './pages/GreenLifeNiteroi';
 import GoldenVilleMariaPaulaNiteroi from './pages/GoldenVilleMariaPaulaNiteroi';
+import CasaVendaPachecoSG from './pages/CasaVendaPachecoSG';
 
 export function AppRoutes() {
   return (
@@ -102,6 +103,8 @@ export function AppRoutes() {
         <Route path="/green-life-niteroi/" element={<GreenLifeNiteroi />} />
         <Route path="/golden-ville-maria-paula-niteroi" element={<GoldenVilleMariaPaulaNiteroi />} />
         <Route path="/golden-ville-maria-paula-niteroi/" element={<GoldenVilleMariaPaulaNiteroi />} />
+        <Route path="/casa-venda-pacheco-sg" element={<CasaVendaPachecoSG />} />
+        <Route path="/casa-venda-pacheco-sg/" element={<CasaVendaPachecoSG />} />
         <Route path="/mirante-boa-vista" element={<MiranteBoacVista />} />
         <Route path="/vert-alcantara" element={<VertAlcantara />} />
         <Route path="/apartamentos-mar-de-trindade" element={<MarDeTrindade />} />

@@ -1,0 +1,10 @@
+{
+  "slug": "casa-pacheco-sg",
+  "exportName": "CASA_PACHECO_IMAGES",
+  "manifestFile": "src/data/casaPachecoImages.ts",
+  "widths": [360, 768, 1200],
+  "derived": [
+    { "name": "fachada-hero", "from": "fachada.png", "ratio": [16, 10], "position": "center" }
+  ],
+  "og": { "file": "og/og-casa-pacheco-sg.jpg", "from": "fachada.png", "position": "center" }
+}

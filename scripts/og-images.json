@@ -103,5 +103,10 @@
     "file": "og/og-golden-ville.jpg",
     "width": 1200,
     "height": 630
+  },
+  "og-casa-pacheco-sg.jpg": {
+    "file": "og/og-casa-pacheco-sg.jpg",
+    "width": 1200,
+    "height": 630
   }
 }
