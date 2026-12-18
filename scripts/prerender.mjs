@@ -230,6 +230,13 @@ async function runPrerender() {
       `<meta name="twitter:image" content="${ogImg.url}" />`
     );
 
+    // fb:app_id (Facebook Sharing Debugger) em todas as páginas, sem duplicar
+    pageHtml = pageHtml.replace(/<meta(?=[^>]*\bproperty\s*=\s*["']fb:app_id["'])[^>]*\/?>\s*/gi, '');
+    pageHtml = pageHtml.replace(
+      /<\/head>/i,
+      () => `  <meta property="fb:app_id" content="966242223397117" />\n</head>`
+    );
+
     // Robots meta tag
     // Páginas indexáveis: libera imagens grandes no Google Discover/Imagens e snippets completos.
     const robotsContent = route.noindex
