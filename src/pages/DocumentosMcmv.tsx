@@ -10,23 +10,23 @@ export default function DocumentosMcmv() {
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-accent selection:text-white">
       <Helmet>
-        <title>Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)</title>
+        <title>Documentos Minha Casa Minha Vida 2027: Lista Completa (Caixa)</title>
         <meta name="author" content="Market Local Digital" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
-        <meta name="description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
+        <meta name="description" content="Quais documentos a Caixa pede no MCMV? Lista completa para CLT, autônomo, MEI e renda composta, para sua análise de crédito não travar." />
         <link rel="canonical" href="https://queromeumcmv.com.br/documentos-minha-casa-minha-vida" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)" />
-        <meta property="og:description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
+        <meta property="og:title" content="Documentos Minha Casa Minha Vida 2027: Lista Completa (Caixa)" />
+        <meta property="og:description" content="Quais documentos a Caixa pede no MCMV? Lista completa para CLT, autônomo, MEI e renda composta, para sua análise de crédito não travar." />
         <meta property="og:url" content="https://queromeumcmv.com.br/documentos-minha-casa-minha-vida" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)" />
-        <meta name="twitter:description" content="CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito." />
+        <meta name="twitter:title" content="Documentos Minha Casa Minha Vida 2027: Lista Completa (Caixa)" />
+        <meta name="twitter:description" content="Quais documentos a Caixa pede no MCMV? Lista completa para CLT, autônomo, MEI e renda composta, para sua análise de crédito não travar." />
         <meta name="twitter:image" content="https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",

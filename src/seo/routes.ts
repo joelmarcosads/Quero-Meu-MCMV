@@ -323,8 +323,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/minha-casa-minha-vida-sao-goncalo',
-    title: 'MCMV São Gonçalo 2027: Apartamentos 2 Quartos com Subsídio até R$ 55 mil',
-    description: 'Apartamentos em Alcântara, Vila Iara e Trindade. Entrada parcelada, subsídio do governo e aprovação pela Caixa. Veja qual empreendimento está disponível hoje.',
+    title: 'Minha Casa Minha Vida São Gonçalo 2027 | Apartamentos',
+    description: 'Apartamentos MCMV em São Gonçalo com subsídio de até R$ 55 mil. Veja os lançamentos em Alcântara, Vila Iara e Trindade e simule sua parcela grátis.',
     h1: 'Minha Casa Minha Vida em São Gonçalo - RJ',
     geo: { placename: 'São Gonçalo, Rio de Janeiro' },
     schemaType: 'CollectionPage',
@@ -1123,8 +1123,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/niteroirj',
-    title: 'Minha Casa Minha Vida em Niterói RJ 2027: Apartamentos com Subsídio',
-    description: 'Morar em Niterói com parcela de MCMV é possível. Veja apartamentos com subsídio de até R$ 55 mil, faixas de renda e como aprovar seu financiamento pela Caixa.',
+    title: 'Minha Casa Minha Vida Niterói 2027 | Apartamentos MCMV',
+    description: 'Apartamentos Minha Casa Minha Vida em Niterói com subsídio de até R$ 55 mil. Veja os lançamentos, descubra sua faixa de renda e simule grátis.',
     h1: 'Minha Casa Minha Vida em Niterói - RJ',
     geo: { placename: 'Niterói, Rio de Janeiro' },
     schemaType: 'CollectionPage',
@@ -1271,8 +1271,8 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/documentos-minha-casa-minha-vida',
-    title: 'Documentos para o Minha Casa Minha Vida: Lista 2027 (Caixa)',
-    description: 'CLT, autônomo, MEI ou renda composta: a lista completa de documentos que a Caixa pede no MCMV, para você não travar na análise de crédito.',
+    title: 'Documentos Minha Casa Minha Vida 2027: Lista Completa (Caixa)',
+    description: 'Quais documentos a Caixa pede no MCMV? Lista completa para CLT, autônomo, MEI e renda composta, para sua análise de crédito não travar.',
     h1: 'Documentos para o Minha Casa Minha Vida: a lista completa de 2027',
     schemaType: 'Article',
     priority: '0.8',
