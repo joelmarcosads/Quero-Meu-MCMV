@@ -279,7 +279,7 @@ export const ROUTES: SeoRoute[] = [
   {
     path: '/solar-manilha-itaborai',
     title: 'Solar de Manilha Itaboraí: Apartamentos 2 Quartos MCMV com Garden',
-    description: 'Solar de Manilha em Itaboraí, bairro de Manilha: apartamentos 2 quartos e opções com garden, na BR-101 sentido Niterói. Subsídio até R$ 55 mil. Simule já.',
+    description: 'Solar de Manilha, novo lançamento Minha Casa Minha Vida em Itaboraí: apartamentos de 2 quartos e opções com garden, perto do Plaza Itaboraí. Simule já.',
     h1: 'Solar de Manilha: Apartamentos 2 Quartos e Garden em Itaboraí',
     schemaType: 'ApartmentComplex',
     priority: '0.8',
@@ -297,7 +297,7 @@ export const ROUTES: SeoRoute[] = [
       neighborhood: 'Santo Antônio (Manilha)',
       numberOfBedrooms: 2,
       image: `${CANONICAL_DOMAIN}/capa-site-quero-meu-mcmv-open-graph.webp`,
-      commercialCondition: 'Subsídio de até R$ 55 mil — Caixa Econômica Federal, Minha Casa Minha Vida',
+      commercialCondition: 'Financiamento Caixa Econômica Federal — Minha Casa Minha Vida',
       amenities: [
         { name: 'Apartamentos com garden', value: 'Sim' },
         { name: 'Condomínio Fechado', value: 'Sim' },
@@ -317,7 +317,7 @@ export const ROUTES: SeoRoute[] = [
       },
       {
         question: 'O Solar de Manilha é pelo Minha Casa Minha Vida?',
-        answer: 'Sim. O Solar de Manilha é financiado pela Caixa Econômica Federal pelo programa Minha Casa Minha Vida. Famílias com renda a partir de R$ 2.500/mês podem ter direito a subsídio de até R$ 55 mil e uso do FGTS na entrada.',
+        answer: 'Sim. O Solar de Manilha é financiado pela Caixa Econômica Federal pelo programa Minha Casa Minha Vida. Faça uma simulação gratuita para saber se a sua renda se encaixa e quais condições você pode ter, inclusive o uso do FGTS.',
       },
     ],
   },
