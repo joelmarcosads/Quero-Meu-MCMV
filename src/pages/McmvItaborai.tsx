@@ -42,7 +42,7 @@ const schemaGraph = {
       url: 'https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai',
       name: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
       description:
-        'Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
+        'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
       inLanguage: 'pt-BR',
       author: { '@id': 'https://queromeumcmv.com.br/#agent' },
       breadcrumb: {
@@ -138,7 +138,7 @@ const schemaGraph = {
           name: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
+            text: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge) e Flores de Maio (Santo Expedito). O Solar de Manilha (Santo Antônio/Manilha) é um breve lançamento. Todos com financiamento pela Caixa Econômica Federal.',
           },
         },
       ],
@@ -184,7 +184,7 @@ const empreendimentos = [
     nome: 'Solar de Manilha',
     bairro: 'Santo Antônio (Manilha)',
     tipo: 'Apartamento 2 quartos e opções com garden',
-    destaque: 'Na porta da BR-101 sentido Niterói/Rio e polo comercial completo',
+    destaque: 'BREVE LANÇAMENTO: na porta da BR-101 sentido Niterói/Rio e polo comercial completo',
     parcela: 'Consulte',
     subsidio: 'Até R$ 55 mil',
     fgts: true,
@@ -206,7 +206,7 @@ export default function McmvItaborai() {
         <title>Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação</title>
         <meta
           name="description"
-          content="Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
+          content="Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
         />
         <link rel="canonical" href="https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
@@ -217,7 +217,7 @@ export default function McmvItaborai() {
         />
         <meta
           property="og:description"
-          content="Compare os 4 lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
+          content="Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
         />
         <meta property="og:type" content="website" />
         <meta
@@ -238,7 +238,7 @@ export default function McmvItaborai() {
         />
         <meta
           name="twitter:description"
-          content="4 lançamentos MCMV em Itaboraí 2027. Renda a partir de R$ 2.500, subsídio até R$ 55 mil. Simulação gratuita."
+          content="3 lançamentos MCMV em Itaboraí 2027 e 1 breve lançamento. Renda a partir de R$ 2.500, subsídio até R$ 55 mil. Simulação gratuita."
         />
         <meta
           name="twitter:image"
@@ -282,7 +282,7 @@ export default function McmvItaborai() {
             <p className="text-lg text-slate-300 max-w-3xl leading-relaxed mb-8">
               Troque o aluguel perdido pela chave de um apartamento seu — em condomínio fechado, com
               lazer e parcelas que a partir de R$ 650/mês com subsídio do Governo Federal de até
-              R$ 55 mil. Compare os 4 lançamentos disponíveis em Itaboraí-RJ e descubra qual cabe
+              R$ 55 mil. Compare os 3 lançamentos disponíveis em Itaboraí-RJ (e veja o breve lançamento Solar de Manilha) e descubra qual cabe
               na sua renda.
             </p>
 
@@ -292,7 +292,7 @@ export default function McmvItaborai() {
                 { icon: <TrendingDown className="w-5 h-5" />, label: 'Subsídio', value: 'Até R$ 55 mil' },
                 { icon: <Home className="w-5 h-5" />, label: 'Renda mínima', value: 'R$ 2.500/mês' },
                 { icon: <Clock className="w-5 h-5" />, label: 'Entrada', value: 'Parcelada em até 72x' },
-                { icon: <MapPin className="w-5 h-5" />, label: 'Lançamentos', value: '4 em Itaboraí' },
+                { icon: <MapPin className="w-5 h-5" />, label: 'Lançamentos', value: '3 + 1 breve lançamento' },
               ].map((item) => (
                 <div key={item.label} className="bg-white/10 rounded-xl p-4 text-center">
                   <div className="text-accent flex justify-center mb-1">{item.icon}</div>
@@ -406,7 +406,7 @@ export default function McmvItaborai() {
         <section className="py-16 bg-white" id="comparativo">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-slate-900 mb-3 text-center">
-              Compare os 4 Lançamentos MCMV em Itaboraí
+              Compare os Lançamentos MCMV em Itaboraí
             </h2>
             <p className="text-slate-500 text-center max-w-2xl mx-auto mb-10">
               Todos financiados pela Caixa Econômica Federal com possibilidade de subsídio do
@@ -483,7 +483,7 @@ export default function McmvItaborai() {
         <section className="py-16 bg-slate-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-slate-900 mb-10 text-center">
-              Lançamentos MCMV disponíveis em Itaboraí agora
+              Lançamentos MCMV em Itaboraí: disponíveis e em breve
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {empreendimentos.map((e) => (
@@ -697,7 +697,7 @@ export default function McmvItaborai() {
                 },
                 {
                   q: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
-                  a: 'Os 4 lançamentos ativos são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Faça a simulação gratuita abaixo para saber qual cabe na sua renda.',
+                  a: 'Os 3 lançamentos ativos são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge) e Flores de Maio (Santo Expedito). O Solar de Manilha (Santo Antônio/Manilha) é um breve lançamento. Faça a simulação gratuita abaixo para saber qual cabe na sua renda.',
                 },
                 {
                   q: 'Qual a documentação necessária para financiar pelo MCMV em Itaboraí?',
