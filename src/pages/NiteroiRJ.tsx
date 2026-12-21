@@ -82,7 +82,7 @@ export default function NiteroiRJ() {
               "@type": "Apartment",
               "name": "Minha Casa Minha Vida em Niterói",
               "description": "Apartamentos Minha Casa Minha Vida em Niterói-RJ. Subsídio, FGTS e financiamento CEF. Corretor Joel Marcos.",
-              "url": "https://queromeumcmv.com.br/niteroi-rj",
+              "url": "https://queromeumcmv.com.br/niteroirj",
               "image": "https://queromeumcmv.com.br/capa-site-quero-meu-mcmv-open-graph.webp",
               "numberOfRooms": "2 quartos",
               "floorSize": {
@@ -125,7 +125,7 @@ export default function NiteroiRJ() {
               "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://queromeumcmv.com.br/"},
                 {"@type": "ListItem", "position": 2, "name": "Niterói", "item": "https://queromeumcmv.com.br/"},
-                {"@type": "ListItem", "position": 3, "name": "Minha Casa Minha Vida em Niterói", "item": "https://queromeumcmv.com.br/niteroi-rj"}
+                {"@type": "ListItem", "position": 3, "name": "Minha Casa Minha Vida em Niterói", "item": "https://queromeumcmv.com.br/niteroirj"}
               ]
             }
           ]

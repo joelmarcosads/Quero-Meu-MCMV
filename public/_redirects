@@ -3,3 +3,19 @@
 
 /solar-manilha-itaborai   /solar-manilha-itaborai/index.html   200
 /solar-manilha-itaborai/  /solar-manilha-itaborai/index.html   200
+
+# 301: URLs antigas que retornavam 404 no Google Search Console -> páginas atuais
+/fgts-mcmv             /fgts-minha-casa-minha-vida            301
+/fgts-mcmv/            /fgts-minha-casa-minha-vida            301
+/financiamento-mcmv    /financiamento-minha-casa-minha-vida   301
+/financiamento-mcmv/   /financiamento-minha-casa-minha-vida   301
+/subsidio-mcmv         /subsidio-minha-casa-minha-vida        301
+/subsidio-mcmv/        /subsidio-minha-casa-minha-vida        301
+/documentos-mcmv       /documentos-minha-casa-minha-vida      301
+/documentos-mcmv/      /documentos-minha-casa-minha-vida      301
+/mcmv-sao-goncalo      /minha-casa-minha-vida-sao-goncalo     301
+/mcmv-sao-goncalo/     /minha-casa-minha-vida-sao-goncalo     301
+/niteroi-rj            /niteroirj                             301
+/niteroi-rj/           /niteroirj                             301
+/captacao-de-imoveis   /captacaodeimoveis                     301
+/captacao-de-imoveis/  /captacaodeimoveis                     301
