@@ -42,7 +42,7 @@ const schemaGraph = {
       url: 'https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai',
       name: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
       description:
-        'Compare os Lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
+        'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda mínima, subsídio, FGTS e simulação gratuita.',
       inLanguage: 'pt-BR',
       author: { '@id': 'https://queromeumcmv.com.br/#agent' },
       breadcrumb: {
@@ -206,7 +206,7 @@ export default function McmvItaborai() {
         <title>Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação</title>
         <meta
           name="description"
-          content="Compare os Lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
+          content="Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita."
         />
         <link rel="canonical" href="https://queromeumcmv.com.br/minha-casa-minha-vida-itaborai" />
         <meta property="og:site_name" content="Quero Meu MCMV" />
@@ -217,7 +217,7 @@ export default function McmvItaborai() {
         />
         <meta
           property="og:description"
-          content="Compare os Lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
+          content="Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil."
         />
         <meta property="og:type" content="website" />
         <meta
