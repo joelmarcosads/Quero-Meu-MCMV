@@ -239,7 +239,7 @@ export const ROUTES: SeoRoute[] = [
   {
     path: '/minha-casa-minha-vida-itaborai',
     title: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027 | Lançamentos e Simulação',
-    description: 'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita.',
+    description: 'Compare os lançamentos MCMV em Itaboraí 2027: Prime Club, Reserva dos Pássaros 2, Flores de Maio e o breve lançamento Solar de Manilha. Renda a partir de R$ 2.500, subsídio até R$ 55 mil e simulação gratuita.',
     h1: 'Apartamentos Minha Casa Minha Vida em Itaboraí 2027',
     geo: { placename: 'Itaboraí, Rio de Janeiro' },
     schemaType: 'CollectionPage',
@@ -268,7 +268,7 @@ export const ROUTES: SeoRoute[] = [
       },
       {
         question: 'Quais imóveis MCMV estão disponíveis em Itaboraí em 2027?',
-        answer: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge), Flores de Maio (Santo Expedito) e Solar de Manilha (Santo Antônio/Manilha). Todos com financiamento pela Caixa Econômica Federal.',
+        answer: 'Em 2027, os lançamentos MCMV em Itaboraí disponíveis são: Prime Club Itaboraí (Outeiro das Pedras), Reserva dos Pássaros 2 (Caluge) e Flores de Maio (Santo Expedito). O Solar de Manilha (Santo Antônio/Manilha) é um breve lançamento. Todos com financiamento pela Caixa Econômica Federal.',
       },
       {
         question: 'Qual a documentação necessária para financiar pelo MCMV em Itaboraí?',
