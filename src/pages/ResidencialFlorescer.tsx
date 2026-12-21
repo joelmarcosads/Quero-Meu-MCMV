@@ -33,7 +33,7 @@ const schemaLD = JSON.stringify({
       '@type': 'WebPage',
       '@id': `${CANONICAL}#webpage`,
       url: CANONICAL,
-      name: 'Residencial Florescer São Gonçalo 2025: Apartamentos 2 e 3 Quartos MCMV | Vila Iara',
+      name: 'Residencial Florescer São Gonçalo 2027: Apartamentos 2 e 3 Quartos MCMV | Vila Iara',
       description: 'Residencial Florescer: aptos 2 e 3 quartos com suíte e varanda gourmet em Vila Iara, São Gonçalo. Coberturas até 165 m². Subsídio até R$ 55 mil. Construtora RJ Engenharia.',
       inLanguage: 'pt-BR',
       isPartOf: { '@id': 'https://queromeumcmv.com.br/#website' },
@@ -336,7 +336,7 @@ export default function ResidencialFlorescer() {
       {/* ══ <head> completo ════════════════════════════════════════════════ */}
       <Helmet>
         {/* ── SEO On-Page: title e description com keyword + localidade + ano + CTA ── */}
-        <title>Residencial Florescer São Gonçalo 2025: Apartamentos 2 e 3 Quartos MCMV | Vila Iara</title>
+        <title>Residencial Florescer São Gonçalo 2027: Apartamentos 2 e 3 Quartos MCMV | Vila Iara</title>
         <meta
           name="description"
           content="Residencial Florescer: aptos 2 e 3 quartos com suíte e varanda gourmet em Vila Iara, São Gonçalo. Coberturas até 165 m². Subsídio até R$ 55 mil. Construtora RJ Engenharia. Simule grátis."
@@ -365,7 +365,7 @@ export default function ResidencialFlorescer() {
         <meta property="og:url" content={CANONICAL} />
         <meta property="og:site_name" content="Quero Meu MCMV" />
         <meta property="og:locale" content="pt_BR" />
-        <meta property="og:title" content="Residencial Florescer São Gonçalo 2025: 2 e 3 Quartos MCMV | Vila Iara" />
+        <meta property="og:title" content="Residencial Florescer São Gonçalo 2027: 2 e 3 Quartos MCMV | Vila Iara" />
         <meta property="og:description" content="Suíte, varanda gourmet e piscina. Subsídio Caixa até R$ 55 mil. Coberturas exclusivas até 165 m². Simule grátis com Joel Marcos, CRECI 39.583F." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:alt" content="Fachada do Residencial Florescer em Vila Iara, São Gonçalo-RJ" />
