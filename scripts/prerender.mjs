@@ -264,7 +264,7 @@ async function runPrerender() {
 
     // JSON-LD Schema.org block
     if (!route.noindex) {
-      const jsonLdContent = JSON.stringify(buildSchemaGraph(route));
+      const jsonLdContent = JSON.stringify((() => { const g = buildSchemaGraph(route); if (g && Array.isArray(g['@graph'])) { g['@graph'].push({ '@type': 'ImageObject', '@id': canonicalUrl + '#primaryimage', url: ogImg.url, contentUrl: ogImg.url, width: ogImg.width, height: ogImg.height, caption: route.title, creator: { '@type': 'Organization', name: 'Market Local Digital', url: 'https://marketlocal.com.br' }, creditText: 'Market Local Digital', copyrightNotice: '© 2026 Joel Marcos | Quero Meu MCMV', license: CANONICAL_DOMAIN + '/termos-de-uso/', acquireLicensePage: CANONICAL_DOMAIN + '/termos-de-uso/' }); } return g; })());
       pageHtml = pageHtml.replace(
         /<\/head>/i,
         () => `  <script type="application/ld+json">${jsonLdContent}</script>\n</head>`
