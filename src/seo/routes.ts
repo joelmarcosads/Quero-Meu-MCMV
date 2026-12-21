@@ -1496,7 +1496,7 @@ export const ROUTES: SeoRoute[] = [
   },
   {
     path: '/residencial-florescer',
-    title: 'Residencial Florescer São Gonçalo 2025: 2 e 3 Quartos MCMV | Vila Iara',
+    title: 'Residencial Florescer São Gonçalo 2027: 2 e 3 Quartos MCMV | Vila Iara',
     description: 'Residencial Florescer: aptos 2 e 3 quartos com suíte e varanda gourmet em Vila Iara, São Gonçalo. Coberturas até 165 m². Subsídio até R$ 55 mil. Construtora RJ Engenharia. Simule grátis.',
     h1: 'Residencial Florescer: Apartamentos 2 e 3 Quartos com Suíte em São Gonçalo',
     geo: { placename: 'Vila Iara, São Gonçalo, Rio de Janeiro' },
